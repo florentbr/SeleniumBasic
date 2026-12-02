@@ -67,10 +67,13 @@ foreach ($t in $asm.GetExportedTypes()) {
             }
         }
     } else {
-        # GenerateProgIdForType refuses classes COM cannot create, so the
-        # ProgID is asked only of those and the rest report none.
+        # The ProgID the class declares is what the installer registers, so
+        # that is read first; GenerateProgIdForType (which refuses classes COM
+        # cannot create) only fills in for creatable classes that declare none.
+        $declared = AttrOf $t ([Runtime.InteropServices.ProgIdAttribute])
         $progId = '-'
-        if ($ri::IsTypeVisibleFromCom($t) -and $t.GetConstructor([Type[]]@()) -ne $null -and -not $t.IsAbstract) {
+        if ($declared) { $progId = $declared.Value }
+        elseif ($t.GetConstructor([Type[]]@()) -ne $null -and -not $t.IsAbstract) {
             try { $progId = $ri::GenerateProgIdForType($t) } catch { $progId = '-' }
         }
         $ci = AttrOf $t ([Runtime.InteropServices.ClassInterfaceAttribute])
