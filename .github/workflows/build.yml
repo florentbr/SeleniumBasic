@@ -1,0 +1,60 @@
+name: build
+
+on:
+  push:
+    branches: [master]
+  pull_request:
+  workflow_dispatch:
+
+jobs:
+  build:
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: microsoft/setup-msbuild@v2
+
+      - name: Build Selenium.dll (.NET Framework 4.8)
+        run: msbuild Selenium\Selenium.csproj /p:Configuration=Release /p:Platform=AnyCPU /v:minimal
+
+      - name: Export the type library
+        shell: pwsh
+        run: |
+          $tlbexp = Get-ChildItem 'C:\Program Files (x86)\Microsoft SDKs\Windows' -Recurse -Filter TlbExp.exe |
+            Where-Object { $_.FullName -match 'NETFX 4\.8' } | Select-Object -First 1
+          if (-not $tlbexp) { throw 'TlbExp.exe for .NET 4.8 not found' }
+          & $tlbexp.FullName Selenium\bin\Release\Selenium.dll /out:Selenium\bin\Release\Selenium.tlb /silent
+          if ($LASTEXITCODE -ne 0) { throw "tlbexp failed: $LASTEXITCODE" }
+
+      # Existing macros bind to the COM surface of the released 2.0.9.0, so the
+      # new build is compared with that binary, not with a hand-kept list.
+      - name: Unpack the released 2.0.9.0
+        shell: pwsh
+        run: |
+          choco install innoextract -y --no-progress | Out-Null
+          Invoke-WebRequest https://github.com/florentbr/SeleniumBasic/releases/download/v2.0.9.0/SeleniumBasic-2.0.9.0.exe -OutFile orig.exe
+          innoextract -s -d orig orig.exe
+          $dll = Get-ChildItem orig -Recurse -Filter Selenium.dll | Select-Object -First 1
+          if (-not $dll) { throw 'Selenium.dll not found in the 2.0.9.0 installer' }
+          Copy-Item $dll.FullName orig-Selenium.dll
+
+      - name: Compare the COM surface with 2.0.9.0
+        shell: pwsh
+        run: |
+          powershell -NoProfile -File tools\com-surface.ps1 -Dll orig-Selenium.dll -Out surface-2.0.9.0.txt
+          powershell -NoProfile -File tools\com-surface.ps1 -Dll Selenium\bin\Release\Selenium.dll -Out surface-new.txt
+          $diff = Compare-Object (Get-Content surface-2.0.9.0.txt) (Get-Content surface-new.txt)
+          if ($diff) {
+            $diff | ForEach-Object { "{0} {1}" -f $_.SideIndicator, $_.InputObject }
+            throw 'The COM surface differs from 2.0.9.0 (<= only in 2.0.9.0, => only in this build)'
+          }
+          Write-Host "COM surface identical to 2.0.9.0: $((Get-Content surface-new.txt).Count) lines"
+
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: selenium-net48
+          path: |
+            Selenium/bin/Release/Selenium.dll
+            Selenium/bin/Release/Selenium.tlb
+            surface-*.txt
