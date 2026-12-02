@@ -67,7 +67,12 @@ foreach ($t in $asm.GetExportedTypes()) {
             }
         }
     } else {
-        $progId = $ri::GenerateProgIdForType($t)
+        # GenerateProgIdForType refuses classes COM cannot create, so the
+        # ProgID is asked only of those and the rest report none.
+        $progId = '-'
+        if ($ri::IsTypeVisibleFromCom($t) -and $t.GetConstructor([Type[]]@()) -ne $null -and -not $t.IsAbstract) {
+            try { $progId = $ri::GenerateProgIdForType($t) } catch { $progId = '-' }
+        }
         $ci = AttrOf $t ([Runtime.InteropServices.ClassInterfaceAttribute])
         $def = AttrOf $t ([Runtime.InteropServices.ComDefaultInterfaceAttribute])
         $src = AttrOf $t ([Runtime.InteropServices.ComSourceInterfacesAttribute])

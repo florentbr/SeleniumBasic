@@ -42,7 +42,9 @@ jobs:
         shell: pwsh
         run: |
           powershell -NoProfile -File tools\com-surface.ps1 -Dll orig-Selenium.dll -Out surface-2.0.9.0.txt
+          if ($LASTEXITCODE -ne 0) { throw "dump of 2.0.9.0 failed" }
           powershell -NoProfile -File tools\com-surface.ps1 -Dll Selenium\bin\Release\Selenium.dll -Out surface-new.txt
+          if ($LASTEXITCODE -ne 0) { throw "dump of the new build failed" }
           $diff = Compare-Object (Get-Content surface-2.0.9.0.txt) (Get-Content surface-new.txt)
           if ($diff) {
             $diff | ForEach-Object { "{0} {1}" -f $_.SideIndicator, $_.InputObject }
