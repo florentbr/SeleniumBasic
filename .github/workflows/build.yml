@@ -17,6 +17,19 @@ jobs:
       - name: Build Selenium.dll (.NET Framework 4.8)
         run: msbuild Selenium\Selenium.csproj /p:Configuration=Release /p:Platform=AnyCPU /v:minimal
 
+      - name: Build vbsc.exe (.NET Framework 4.8)
+        run: msbuild VbsConsole\VbsConsole.csproj /p:Configuration=Release /v:minimal
+
+      # com-surface.ps1 below compares sorted reflection data, so it cannot see
+      # the order of the members of an interface, which is the vtable layout
+      # that early-bound macros (Tools > References) call through. This step
+      # exports Selenium32.tlb and Selenium64.tlb and compares them, in order
+      # and with vtable offsets, with the type libraries of the 2.0.9.0
+      # installer (baseline in compat/, see compat/README.md).
+      - name: Compare the 32/64-bit type libraries with 2.0.9.0
+        shell: powershell
+        run: ./tools/check-compat.ps1
+
       - name: Export the type library
         shell: pwsh
         run: |
@@ -59,4 +72,8 @@ jobs:
           path: |
             Selenium/bin/Release/Selenium.dll
             Selenium/bin/Release/Selenium.tlb
+            Selenium/bin/Release/Selenium32.tlb
+            Selenium/bin/Release/Selenium64.tlb
+            Selenium/bin/Release/compat/
+            VbsConsole/bin/Release/vbsc.exe
             surface-*.txt

@@ -1,0 +1,1741 @@
+library Selenium {0277FC34-FD1B-4616-BB19-A9AABCAF2A70} v2.0 lcid=0 syskind=SYS_WIN64 flags=LIBFLAG_FHASDISKIMAGE
+
+TKIND_COCLASS Actions {0277FC34-FD1B-4616-BB19-FB8601D6B166} flags=0 cbVft=0 cbSize=8 align=4
+  implements _Object flags=0
+  implements _Actions flags=IMPLTYPEFLAG_FDEFAULT
+
+TKIND_COCLASS Alert {0277FC34-FD1B-4616-BB19-2845E23A4514} flags=0 cbVft=0 cbSize=8 align=4
+  implements _Object flags=0
+  implements _Alert flags=IMPLTYPEFLAG_FDEFAULT
+
+TKIND_COCLASS Application {0277FC34-FD1B-4616-BB19-E9AAFA695FFB} flags=TYPEFLAG_FCANCREATE cbVft=0 cbSize=8 align=4
+  implements _Object flags=0
+  implements _Application flags=IMPLTYPEFLAG_FDEFAULT
+
+TKIND_COCLASS Assert {0277FC34-FD1B-4616-BB19-6AAF7EDD33D6} flags=TYPEFLAG_FCANCREATE cbVft=0 cbSize=8 align=4
+  implements _Object flags=0
+  implements _Assert flags=IMPLTYPEFLAG_FDEFAULT
+
+TKIND_COCLASS By {0277FC34-FD1B-4616-BB19-80B2B91F0D44} flags=TYPEFLAG_FCANCREATE cbVft=0 cbSize=8 align=4
+  implements _Object flags=0
+  implements _By flags=IMPLTYPEFLAG_FDEFAULT
+
+TKIND_COCLASS ChromeDriver {0277FC34-FD1B-4616-BB19-5D556733E8C9} flags=TYPEFLAG_FCANCREATE cbVft=0 cbSize=8 align=4
+  implements _Object flags=0
+  implements _WebDriver flags=IMPLTYPEFLAG_FDEFAULT
+  implements IDisposable flags=0
+
+TKIND_COCLASS Cookie {0277FC34-FD1B-4616-BB19-2762FC4A1BF5} flags=0 cbVft=0 cbSize=8 align=4
+  implements _Object flags=0
+  implements _Cookie flags=IMPLTYPEFLAG_FDEFAULT
+
+TKIND_COCLASS Cookies {0277FC34-FD1B-4616-BB19-313080DBB4DA} flags=0 cbVft=0 cbSize=8 align=4
+  implements _Object flags=0
+  implements _List flags=0
+  implements IList flags=0
+  implements ICollection flags=0
+  implements IEnumerable flags=0
+  implements _Cookies flags=IMPLTYPEFLAG_FDEFAULT
+
+TKIND_COCLASS Dictionary {0277FC34-FD1B-4616-BB19-CEA7D8FD6954} flags=TYPEFLAG_FCANCREATE cbVft=0 cbSize=8 align=4
+  implements _Object flags=0
+  implements _Dictionary flags=IMPLTYPEFLAG_FDEFAULT
+  implements IEnumerable flags=0
+
+TKIND_COCLASS DictionaryItem {0277FC34-FD1B-4616-BB19-92FC0C76E59B} flags=0 cbVft=0 cbSize=8 align=4
+  implements _Object flags=0
+  implements _DictionaryItem flags=IMPLTYPEFLAG_FDEFAULT
+  implements IEnumerable flags=0
+
+TKIND_COCLASS EdgeDriver {0277FC34-FD1B-4616-BB19-3C406728F1A2} flags=TYPEFLAG_FCANCREATE cbVft=0 cbSize=8 align=4
+  implements _Object flags=0
+  implements _WebDriver flags=IMPLTYPEFLAG_FDEFAULT
+  implements IDisposable flags=0
+
+TKIND_COCLASS FirefoxDriver {0277FC34-FD1B-4616-BB19-14DB1E4916D4} flags=TYPEFLAG_FCANCREATE cbVft=0 cbSize=8 align=4
+  implements _Object flags=0
+  implements _WebDriver flags=IMPLTYPEFLAG_FDEFAULT
+  implements IDisposable flags=0
+
+TKIND_COCLASS IEDriver {0277FC34-FD1B-4616-BB19-EED04A1E4CD1} flags=TYPEFLAG_FCANCREATE cbVft=0 cbSize=8 align=4
+  implements _Object flags=0
+  implements _WebDriver flags=IMPLTYPEFLAG_FDEFAULT
+  implements IDisposable flags=0
+
+TKIND_COCLASS Image {0277FC34-FD1B-4616-BB19-2853F52DAD14} flags=0 cbVft=0 cbSize=8 align=4
+  implements _Object flags=0
+  implements _Image flags=IMPLTYPEFLAG_FDEFAULT
+  implements IDisposable flags=0
+
+TKIND_COCLASS Keyboard {0277FC34-FD1B-4616-BB19-988CE6BB6E1F} flags=0 cbVft=0 cbSize=8 align=4
+  implements _Object flags=0
+  implements _Keyboard flags=IMPLTYPEFLAG_FDEFAULT
+
+TKIND_COCLASS Keys {0277FC34-FD1B-4616-BB19-BE75D14E7B41} flags=TYPEFLAG_FCANCREATE cbVft=0 cbSize=8 align=4
+  implements _Object flags=0
+  implements _Keys flags=IMPLTYPEFLAG_FDEFAULT
+
+TKIND_COCLASS List {0277FC34-FD1B-4616-BB19-5DB46A739EEA} flags=TYPEFLAG_FCANCREATE cbVft=0 cbSize=8 align=4
+  implements _Object flags=0
+  implements _List flags=IMPLTYPEFLAG_FDEFAULT
+  implements IList flags=0
+  implements ICollection flags=0
+  implements IEnumerable flags=0
+
+TKIND_COCLASS Manage {0277FC34-FD1B-4616-BB19-AC0E93DB0DE2} flags=0 cbVft=0 cbSize=8 align=4
+  implements _Object flags=0
+  implements _Manage flags=IMPLTYPEFLAG_FDEFAULT
+
+TKIND_COCLASS Mouse {0277FC34-FD1B-4616-BB19-94EBFCC1BAFC} flags=0 cbVft=0 cbSize=8 align=4
+  implements _Object flags=0
+  implements _Mouse flags=IMPLTYPEFLAG_FDEFAULT
+
+TKIND_COCLASS OperaDriver {0277FC34-FD1B-4616-BB19-9E7F9EF1D002} flags=TYPEFLAG_FCANCREATE cbVft=0 cbSize=8 align=4
+  implements _Object flags=0
+  implements _WebDriver flags=IMPLTYPEFLAG_FDEFAULT
+  implements IDisposable flags=0
+
+TKIND_COCLASS PdfFile {0277FC34-FD1B-4616-BB19-CDCD9EB97FD6} flags=TYPEFLAG_FCANCREATE cbVft=0 cbSize=8 align=4
+  implements _Object flags=0
+  implements _PdfFile flags=IMPLTYPEFLAG_FDEFAULT
+  implements IDisposable flags=0
+
+TKIND_COCLASS PhantomJSDriver {0277FC34-FD1B-4616-BB19-0809389E78C4} flags=TYPEFLAG_FCANCREATE cbVft=0 cbSize=8 align=4
+  implements _Object flags=0
+  implements _WebDriver flags=IMPLTYPEFLAG_FDEFAULT
+  implements IDisposable flags=0
+
+TKIND_COCLASS Point {0277FC34-FD1B-4616-BB19-E1305CCF61EC} flags=0 cbVft=0 cbSize=8 align=4
+  implements _Object flags=0
+  implements _Point flags=IMPLTYPEFLAG_FDEFAULT
+
+TKIND_COCLASS Proxy {0277FC34-FD1B-4616-BB19-8FEA46200810} flags=0 cbVft=0 cbSize=8 align=4
+  implements _Object flags=0
+  implements _Proxy flags=IMPLTYPEFLAG_FDEFAULT
+
+TKIND_COCLASS SelectElement {0277FC34-FD1B-4616-BB19-336CEF3B4EFC} flags=0 cbVft=0 cbSize=8 align=4
+  implements _Object flags=0
+  implements _SelectElement flags=IMPLTYPEFLAG_FDEFAULT
+
+TKIND_COCLASS Size {0277FC34-FD1B-4616-BB19-2108C1FE2EE9} flags=0 cbVft=0 cbSize=8 align=4
+  implements _Object flags=0
+  implements _Size flags=IMPLTYPEFLAG_FDEFAULT
+
+TKIND_COCLASS Storage {0277FC34-FD1B-4616-BB19-4425731F2305} flags=0 cbVft=0 cbSize=8 align=4
+  implements _Object flags=0
+  implements _Storage flags=IMPLTYPEFLAG_FDEFAULT
+
+TKIND_COCLASS Table {0277FC34-FD1B-4616-BB19-B719752452AA} flags=TYPEFLAG_FCANCREATE cbVft=0 cbSize=8 align=4
+  implements _Object flags=0
+  implements _Table flags=IMPLTYPEFLAG_FDEFAULT
+  implements IEnumerable flags=0
+  implements IDisposable flags=0
+
+TKIND_COCLASS TableElement {0277FC34-FD1B-4616-BB19-851CEFB2F7B6} flags=0 cbVft=0 cbSize=8 align=4
+  implements _Object flags=0
+  implements _TableElement flags=IMPLTYPEFLAG_FDEFAULT
+
+TKIND_COCLASS TableRow {0277FC34-FD1B-4616-BB19-760FA0360E53} flags=0 cbVft=0 cbSize=8 align=4
+  implements _Object flags=0
+  implements _TableRow flags=IMPLTYPEFLAG_FDEFAULT
+
+TKIND_COCLASS Timeouts {0277FC34-FD1B-4616-BB19-44A424DB3F50} flags=TYPEFLAG_FCANCREATE cbVft=0 cbSize=8 align=4
+  implements _Object flags=0
+  implements _Timeouts flags=IMPLTYPEFLAG_FDEFAULT
+
+TKIND_COCLASS TouchActions {0277FC34-FD1B-4616-BB19-0308BDD409AE} flags=0 cbVft=0 cbSize=8 align=4
+  implements _Object flags=0
+  implements _TouchActions flags=IMPLTYPEFLAG_FDEFAULT
+
+TKIND_COCLASS TouchScreen {0277FC34-FD1B-4616-BB19-15D881CFBB7E} flags=0 cbVft=0 cbSize=8 align=4
+  implements _Object flags=0
+  implements _TouchScreen flags=IMPLTYPEFLAG_FDEFAULT
+
+TKIND_COCLASS Utils {0277FC34-FD1B-4616-BB19-A34FCBA29598} flags=TYPEFLAG_FCANCREATE cbVft=0 cbSize=8 align=4
+  implements _Object flags=0
+  implements _Utils flags=IMPLTYPEFLAG_FDEFAULT
+
+TKIND_COCLASS Verify {0277FC34-FD1B-4616-BB19-B0C8C528C673} flags=TYPEFLAG_FCANCREATE cbVft=0 cbSize=8 align=4
+  implements _Object flags=0
+  implements _Verify flags=IMPLTYPEFLAG_FDEFAULT
+
+TKIND_COCLASS Waiter {0277FC34-FD1B-4616-BB19-7D30CBC3F6BB} flags=TYPEFLAG_FCANCREATE cbVft=0 cbSize=8 align=4
+  implements _Object flags=0
+  implements _Waiter flags=IMPLTYPEFLAG_FDEFAULT
+
+TKIND_COCLASS WebDriver {0277FC34-FD1B-4616-BB19-E3CCFFAB4234} flags=TYPEFLAG_FCANCREATE cbVft=0 cbSize=8 align=4
+  implements _Object flags=0
+  implements _WebDriver flags=IMPLTYPEFLAG_FDEFAULT
+  implements IDisposable flags=0
+
+TKIND_COCLASS WebElement {0277FC34-FD1B-4616-BB19-A693991646BE} flags=0 cbVft=0 cbSize=8 align=4
+  implements _Object flags=0
+  implements _WebElement flags=IMPLTYPEFLAG_FDEFAULT
+
+TKIND_COCLASS WebElements {0277FC34-FD1B-4616-BB19-460D25F4D2B3} flags=0 cbVft=0 cbSize=8 align=4
+  implements _Object flags=0
+  implements _List flags=0
+  implements IList flags=0
+  implements ICollection flags=0
+  implements IEnumerable flags=0
+  implements _WebElements flags=IMPLTYPEFLAG_FDEFAULT
+
+TKIND_COCLASS Window {0277FC34-FD1B-4616-BB19-BC4304C23087} flags=0 cbVft=0 cbSize=8 align=4
+  implements _Object flags=0
+  implements _Window flags=IMPLTYPEFLAG_FDEFAULT
+
+TKIND_DISPATCH _Actions {0277FC34-FD1B-4616-BB19-BBE48A6D09DB} flags=TYPEFLAG_FDISPATCHABLE cbVft=56 cbSize=8 align=4
+  implements IDispatch flags=0
+  func Wait memid=0x00000191 INVOKE_FUNC FUNC_DISPATCH call=CC_STDCALL vft=0 flags=0 opt=0 -> Selenium._Actions*
+    param timems I4 flags=PARAMFLAG_FIN
+  func Click memid=0x00000193 INVOKE_FUNC FUNC_DISPATCH call=CC_STDCALL vft=0 flags=0 opt=0 -> Selenium._Actions*
+    param element Selenium._WebElement* flags=PARAMFLAG_FIN, PARAMFLAG_FOPT, PARAMFLAG_FHASDEFAULT = UNKNOWN:null
+  func ClickAndHold memid=0x00000197 INVOKE_FUNC FUNC_DISPATCH call=CC_STDCALL vft=0 flags=0 opt=0 -> Selenium._Actions*
+    param element Selenium._WebElement* flags=PARAMFLAG_FIN, PARAMFLAG_FOPT, PARAMFLAG_FHASDEFAULT = UNKNOWN:null
+  func ClickContext memid=0x00000199 INVOKE_FUNC FUNC_DISPATCH call=CC_STDCALL vft=0 flags=0 opt=0 -> Selenium._Actions*
+    param element Selenium._WebElement* flags=PARAMFLAG_FIN, PARAMFLAG_FOPT, PARAMFLAG_FHASDEFAULT = UNKNOWN:null
+  func ClickDouble memid=0x0000019C INVOKE_FUNC FUNC_DISPATCH call=CC_STDCALL vft=0 flags=0 opt=0 -> Selenium._Actions*
+    param element Selenium._WebElement* flags=PARAMFLAG_FIN, PARAMFLAG_FOPT, PARAMFLAG_FHASDEFAULT = UNKNOWN:null
+  func DragAndDrop memid=0x000001A1 INVOKE_FUNC FUNC_DISPATCH call=CC_STDCALL vft=0 flags=0 opt=0 -> Selenium._Actions*
+    param elementSource Selenium._WebElement* flags=PARAMFLAG_FIN
+    param elementTarget Selenium._WebElement* flags=PARAMFLAG_FIN
+  func DragAndDropByOffset memid=0x000001A3 INVOKE_FUNC FUNC_DISPATCH call=CC_STDCALL vft=0 flags=0 opt=0 -> Selenium._Actions*
+    param elementSource Selenium._WebElement* flags=PARAMFLAG_FIN
+    param offsetX I4 flags=PARAMFLAG_FIN
+    param offsetY I4 flags=PARAMFLAG_FIN
+  func KeyDown memid=0x000001A5 INVOKE_FUNC FUNC_DISPATCH call=CC_STDCALL vft=0 flags=0 opt=0 -> Selenium._Actions*
+    param modifierKeys BSTR flags=PARAMFLAG_FIN
+    param element Selenium._WebElement* flags=PARAMFLAG_FIN, PARAMFLAG_FOPT, PARAMFLAG_FHASDEFAULT = UNKNOWN:null
+  func KeyUp memid=0x000001A7 INVOKE_FUNC FUNC_DISPATCH call=CC_STDCALL vft=0 flags=0 opt=0 -> Selenium._Actions*
+    param modifierKeys BSTR flags=PARAMFLAG_FIN
+  func MoveByOffset memid=0x000001A9 INVOKE_FUNC FUNC_DISPATCH call=CC_STDCALL vft=0 flags=0 opt=0 -> Selenium._Actions*
+    param offsetX I4 flags=PARAMFLAG_FIN
+    param offsetY I4 flags=PARAMFLAG_FIN
+  func MoveToElement memid=0x000001AB INVOKE_FUNC FUNC_DISPATCH call=CC_STDCALL vft=0 flags=0 opt=0 -> Selenium._Actions*
+    param element Selenium._WebElement* flags=PARAMFLAG_FIN
+  func Release memid=0x000001AE INVOKE_FUNC FUNC_DISPATCH call=CC_STDCALL vft=0 flags=0 opt=0 -> Selenium._Actions*
+    param element Selenium._WebElement* flags=PARAMFLAG_FIN, PARAMFLAG_FOPT, PARAMFLAG_FHASDEFAULT = UNKNOWN:null
+  func SendKeys memid=0x000001B1 INVOKE_FUNC FUNC_DISPATCH call=CC_STDCALL vft=0 flags=0 opt=0 -> Selenium._Actions*
+    param Keys BSTR flags=PARAMFLAG_FIN
+    param element Selenium._WebElement* flags=PARAMFLAG_FIN, PARAMFLAG_FOPT, PARAMFLAG_FHASDEFAULT = UNKNOWN:null
+  func Perform memid=0x000001B3 INVOKE_FUNC FUNC_DISPATCH call=CC_STDCALL vft=0 flags=0 opt=0 -> VOID
+
+TKIND_DISPATCH _Alert {0277FC34-FD1B-4616-BB19-B51CB7C5A694} flags=TYPEFLAG_FDISPATCHABLE cbVft=56 cbSize=8 align=4
+  implements IDispatch flags=0
+  func Dismiss memid=0x0000000A INVOKE_FUNC FUNC_DISPATCH call=CC_STDCALL vft=0 flags=0 opt=0 -> VOID
+  func Accept memid=0x0000000E INVOKE_FUNC FUNC_DISPATCH call=CC_STDCALL vft=0 flags=0 opt=0 -> VOID
+  func SendKeys memid=0x00000018 INVOKE_FUNC FUNC_DISPATCH call=CC_STDCALL vft=0 flags=0 opt=0 -> VOID
+    param keysToSend BSTR flags=PARAMFLAG_FIN
+  func text memid=0x0000002B INVOKE_PROPERTYGET FUNC_DISPATCH call=CC_STDCALL vft=0 flags=0 opt=0 -> BSTR
+  func SetCredentials memid=0x00000036 INVOKE_FUNC FUNC_DISPATCH call=CC_STDCALL vft=0 flags=0 opt=0 -> Selenium._Alert*
+    param user BSTR flags=PARAMFLAG_FIN
+    param password BSTR flags=PARAMFLAG_FIN
+
+TKIND_DISPATCH _Application {0277FC34-FD1B-4616-BB19-6E0522EA435E} flags=TYPEFLAG_FDISPATCHABLE cbVft=56 cbSize=8 align=4
+  implements IDispatch flags=0
+  func Assert memid=0x0000000A INVOKE_PROPERTYGET FUNC_DISPATCH call=CC_STDCALL vft=0 flags=0 opt=0 -> Selenium._Assert*
+  func Verify memid=0x00000012 INVOKE_PROPERTYGET FUNC_DISPATCH call=CC_STDCALL vft=0 flags=0 opt=0 -> Selenium._Verify*
+  func Waiter memid=0x00000017 INVOKE_PROPERTYGET FUNC_DISPATCH call=CC_STDCALL vft=0 flags=0 opt=0 -> Selenium._Waiter*
+  func Utils memid=0x0000001B INVOKE_PROPERTYGET FUNC_DISPATCH call=CC_STDCALL vft=0 flags=0 opt=0 -> Selenium._Utils*
+  func By memid=0x0000002A INVOKE_PROPERTYGET FUNC_DISPATCH call=CC_STDCALL vft=0 flags=0 opt=0 -> Selenium._By*
+  func Keys memid=0x0000002E INVOKE_PROPERTYGET FUNC_DISPATCH call=CC_STDCALL vft=0 flags=0 opt=0 -> Selenium._Keys*
+  func WebDriver memid=0x0000003F INVOKE_FUNC FUNC_DISPATCH call=CC_STDCALL vft=0 flags=0 opt=0 -> Selenium._WebDriver*
+  func ChromeDriver memid=0x00000041 INVOKE_FUNC FUNC_DISPATCH call=CC_STDCALL vft=0 flags=0 opt=0 -> Selenium._WebDriver*
+  func FirefoxDriver memid=0x00000044 INVOKE_FUNC FUNC_DISPATCH call=CC_STDCALL vft=0 flags=0 opt=0 -> Selenium._WebDriver*
+  func IEDriver memid=0x00000048 INVOKE_FUNC FUNC_DISPATCH call=CC_STDCALL vft=0 flags=0 opt=0 -> Selenium._WebDriver*
+  func OperaDriver memid=0x0000004B INVOKE_FUNC FUNC_DISPATCH call=CC_STDCALL vft=0 flags=0 opt=0 -> Selenium._WebDriver*
+  func PhantomJSDriver memid=0x0000004E INVOKE_FUNC FUNC_DISPATCH call=CC_STDCALL vft=0 flags=0 opt=0 -> Selenium._WebDriver*
+  func Dictionary memid=0x0000005C INVOKE_FUNC FUNC_DISPATCH call=CC_STDCALL vft=0 flags=0 opt=0 -> Selenium._Dictionary*
+  func List memid=0x0000005F INVOKE_FUNC FUNC_DISPATCH call=CC_STDCALL vft=0 flags=0 opt=0 -> Selenium._List*
+  func Point memid=0x00000061 INVOKE_FUNC FUNC_DISPATCH call=CC_STDCALL vft=0 flags=0 opt=0 -> Selenium._Point*
+    param X I4 flags=PARAMFLAG_FIN
+    param Y I4 flags=PARAMFLAG_FIN
+  func Size memid=0x00000066 INVOKE_FUNC FUNC_DISPATCH call=CC_STDCALL vft=0 flags=0 opt=0 -> Selenium._Size*
+    param Width I4 flags=PARAMFLAG_FIN
+    param Height I4 flags=PARAMFLAG_FIN
+  func Table memid=0x00000069 INVOKE_FUNC FUNC_DISPATCH call=CC_STDCALL vft=0 flags=0 opt=0 -> Selenium._Table*
+  func PdfFile memid=0x00000078 INVOKE_FUNC FUNC_DISPATCH call=CC_STDCALL vft=0 flags=0 opt=0 -> Selenium._PdfFile*
+
+TKIND_DISPATCH _Assert {0277FC34-FD1B-4616-BB19-0EA52ACB97D1} flags=TYPEFLAG_FDISPATCHABLE cbVft=56 cbSize=8 align=4
+  implements IDispatch flags=0
+  func True memid=0x00000234 INVOKE_FUNC FUNC_DISPATCH call=CC_STDCALL vft=0 flags=0 opt=0 -> VOID
+    param value BOOL flags=PARAMFLAG_FIN
+    param failmessage BSTR flags=PARAMFLAG_FIN, PARAMFLAG_FOPT, PARAMFLAG_FHASDEFAULT = BSTR:null
+  func False memid=0x00000237 INVOKE_FUNC FUNC_DISPATCH call=CC_STDCALL vft=0 flags=0 opt=0 -> VOID
+    param value BOOL flags=PARAMFLAG_FIN
+    param failmessage BSTR flags=PARAMFLAG_FIN, PARAMFLAG_FOPT, PARAMFLAG_FHASDEFAULT = BSTR:null
+  func Equals memid=0x0000023E INVOKE_FUNC FUNC_DISPATCH call=CC_STDCALL vft=0 flags=0 opt=0 -> VOID
+    param expected VARIANT flags=PARAMFLAG_FIN
+    param input VARIANT flags=PARAMFLAG_FIN
+    param failmessage BSTR flags=PARAMFLAG_FIN, PARAMFLAG_FOPT, PARAMFLAG_FHASDEFAULT = BSTR:null
+  func NotEquals memid=0x00000243 INVOKE_FUNC FUNC_DISPATCH call=CC_STDCALL vft=0 flags=0 opt=0 -> VOID
+    param expected VARIANT flags=PARAMFLAG_FIN
+    param input VARIANT flags=PARAMFLAG_FIN
+    param failmessage BSTR flags=PARAMFLAG_FIN, PARAMFLAG_FOPT, PARAMFLAG_FHASDEFAULT = BSTR:null
+  func Matches memid=0x00000247 INVOKE_FUNC FUNC_DISPATCH call=CC_STDCALL vft=0 flags=0 opt=0 -> VOID
+    param pattern BSTR flags=PARAMFLAG_FIN
+    param input BSTR flags=PARAMFLAG_FIN
+    param failmessage BSTR flags=PARAMFLAG_FIN, PARAMFLAG_FOPT, PARAMFLAG_FHASDEFAULT = BSTR:null
+  func NotMatches memid=0x0000024B INVOKE_FUNC FUNC_DISPATCH call=CC_STDCALL vft=0 flags=0 opt=0 -> VOID
+    param pattern BSTR flags=PARAMFLAG_FIN
+    param input BSTR flags=PARAMFLAG_FIN
+    param failmessage BSTR flags=PARAMFLAG_FIN, PARAMFLAG_FOPT, PARAMFLAG_FHASDEFAULT = BSTR:null
+  func Contains memid=0x0000024D INVOKE_FUNC FUNC_DISPATCH call=CC_STDCALL vft=0 flags=0 opt=0 -> VOID
+    param value BSTR flags=PARAMFLAG_FIN
+    param input BSTR flags=PARAMFLAG_FIN
+    param failmessage BSTR flags=PARAMFLAG_FIN, PARAMFLAG_FOPT, PARAMFLAG_FHASDEFAULT = BSTR:null
+  func Fail memid=0x00000260 INVOKE_FUNC FUNC_DISPATCH call=CC_STDCALL vft=0 flags=0 opt=0 -> VOID
+    param message BSTR flags=PARAMFLAG_FIN, PARAMFLAG_FOPT, PARAMFLAG_FHASDEFAULT = BSTR:null
+
+TKIND_DISPATCH _By {0277FC34-FD1B-4616-BB19-A3DE5685A27E} flags=TYPEFLAG_FDISPATCHABLE cbVft=56 cbSize=8 align=4
+  implements IDispatch flags=0
+  func Strategy memid=0x00000005 INVOKE_PROPERTYGET FUNC_DISPATCH call=CC_STDCALL vft=0 flags=0 opt=0 -> BSTR
+  func value memid=0x00000007 INVOKE_PROPERTYGET FUNC_DISPATCH call=CC_STDCALL vft=0 flags=0 opt=0 -> BSTR
+  func Class memid=0x00000014 INVOKE_FUNC FUNC_DISPATCH call=CC_STDCALL vft=0 flags=0 opt=0 -> Selenium._By*
+    param classname BSTR flags=PARAMFLAG_FIN
+  func Css memid=0x00000015 INVOKE_FUNC FUNC_DISPATCH call=CC_STDCALL vft=0 flags=0 opt=0 -> Selenium._By*
+    param cssselector BSTR flags=PARAMFLAG_FIN
+  func id memid=0x00000016 INVOKE_FUNC FUNC_DISPATCH call=CC_STDCALL vft=0 flags=0 opt=0 -> Selenium._By*
+    param id BSTR flags=PARAMFLAG_FIN
+  func linktext memid=0x00000017 INVOKE_FUNC FUNC_DISPATCH call=CC_STDCALL vft=0 flags=0 opt=0 -> Selenium._By*
+    param linktext BSTR flags=PARAMFLAG_FIN
+  func name memid=0x00000018 INVOKE_FUNC FUNC_DISPATCH call=CC_STDCALL vft=0 flags=0 opt=0 -> Selenium._By*
+    param name BSTR flags=PARAMFLAG_FIN
+  func partiallinktext memid=0x00000019 INVOKE_FUNC FUNC_DISPATCH call=CC_STDCALL vft=0 flags=0 opt=0 -> Selenium._By*
+    param partiallinktext BSTR flags=PARAMFLAG_FIN
+  func Tag memid=0x0000001A INVOKE_FUNC FUNC_DISPATCH call=CC_STDCALL vft=0 flags=0 opt=0 -> Selenium._By*
+    param tagname BSTR flags=PARAMFLAG_FIN
+  func xpath memid=0x0000001B INVOKE_FUNC FUNC_DISPATCH call=CC_STDCALL vft=0 flags=0 opt=0 -> Selenium._By*
+    param xpath BSTR flags=PARAMFLAG_FIN
+  func Any memid=0x00000032 INVOKE_FUNC FUNC_DISPATCH call=CC_STDCALL vft=0 flags=0 opt=0 -> Selenium._By*
+    param by1 Selenium._By* flags=PARAMFLAG_FIN
+    param by2 Selenium._By* flags=PARAMFLAG_FIN
+    param by3 Selenium._By* flags=PARAMFLAG_FIN, PARAMFLAG_FOPT, PARAMFLAG_FHASDEFAULT = UNKNOWN:null
+    param by4 Selenium._By* flags=PARAMFLAG_FIN, PARAMFLAG_FOPT, PARAMFLAG_FHASDEFAULT = UNKNOWN:null
+    param by5 Selenium._By* flags=PARAMFLAG_FIN, PARAMFLAG_FOPT, PARAMFLAG_FHASDEFAULT = UNKNOWN:null
+    param by6 Selenium._By* flags=PARAMFLAG_FIN, PARAMFLAG_FOPT, PARAMFLAG_FHASDEFAULT = UNKNOWN:null
+
+TKIND_DISPATCH _Cookie {0277FC34-FD1B-4616-BB19-2276E80F5CF7} flags=TYPEFLAG_FDISPATCHABLE cbVft=56 cbSize=8 align=4
+  implements IDispatch flags=0
+  func name memid=0x0000001E INVOKE_PROPERTYGET FUNC_DISPATCH call=CC_STDCALL vft=0 flags=0 opt=0 -> BSTR
+  func value memid=0x00000020 INVOKE_PROPERTYGET FUNC_DISPATCH call=CC_STDCALL vft=0 flags=0 opt=0 -> BSTR
+  func path memid=0x00000022 INVOKE_PROPERTYGET FUNC_DISPATCH call=CC_STDCALL vft=0 flags=0 opt=0 -> BSTR
+  func Domain memid=0x00000024 INVOKE_PROPERTYGET FUNC_DISPATCH call=CC_STDCALL vft=0 flags=0 opt=0 -> BSTR
+  func Secure memid=0x00000026 INVOKE_PROPERTYGET FUNC_DISPATCH call=CC_STDCALL vft=0 flags=0 opt=0 -> BOOL
+  func Expiry memid=0x00000028 INVOKE_PROPERTYGET FUNC_DISPATCH call=CC_STDCALL vft=0 flags=0 opt=0 -> BSTR
+  func Delete memid=0x000000F5 INVOKE_FUNC FUNC_DISPATCH call=CC_STDCALL vft=0 flags=0 opt=0 -> VOID
+
+TKIND_DISPATCH _Cookies {0277FC34-FD1B-4616-BB19-E6E7ED329824} flags=TYPEFLAG_FDISPATCHABLE cbVft=56 cbSize=8 align=4
+  implements IDispatch flags=0
+  func Item memid=0x00000000 INVOKE_PROPERTYGET FUNC_DISPATCH call=CC_STDCALL vft=0 flags=0 opt=0 -> Selenium._Cookie*
+    param identifier VARIANT flags=PARAMFLAG_FIN
+  func Count memid=0x00000080 INVOKE_PROPERTYGET FUNC_DISPATCH call=CC_STDCALL vft=0 flags=0 opt=0 -> I4
+  func _NewEnum memid=0xFFFFFFFC INVOKE_FUNC FUNC_DISPATCH call=CC_STDCALL vft=0 flags=0 opt=0 -> stdole.IEnumVARIANT*
+
+TKIND_DISPATCH _Dictionary {0277FC34-FD1B-4616-BB19-1456C48D8E5C} flags=TYPEFLAG_FDUAL, TYPEFLAG_FDISPATCHABLE cbVft=56 cbSize=8 align=4
+  implements IDispatch flags=0
+  func QueryInterface memid=0x60000000 INVOKE_FUNC FUNC_DISPATCH call=CC_STDCALL vft=0 flags=1 opt=0 -> VOID
+    param riid stdole.GUID* flags=PARAMFLAG_FIN
+    param ppvObj VOID** flags=PARAMFLAG_FOUT
+  func AddRef memid=0x60000001 INVOKE_FUNC FUNC_DISPATCH call=CC_STDCALL vft=4 flags=1 opt=0 -> UI4
+  func Release memid=0x60000002 INVOKE_FUNC FUNC_DISPATCH call=CC_STDCALL vft=8 flags=1 opt=0 -> UI4
+  func GetTypeInfoCount memid=0x60010000 INVOKE_FUNC FUNC_DISPATCH call=CC_STDCALL vft=12 flags=1 opt=0 -> VOID
+    param pctinfo UINT* flags=PARAMFLAG_FOUT
+  func GetTypeInfo memid=0x60010001 INVOKE_FUNC FUNC_DISPATCH call=CC_STDCALL vft=16 flags=1 opt=0 -> VOID
+    param itinfo UINT flags=PARAMFLAG_FIN
+    param lcid UI4 flags=PARAMFLAG_FIN
+    param pptinfo VOID** flags=PARAMFLAG_FOUT
+  func GetIDsOfNames memid=0x60010002 INVOKE_FUNC FUNC_DISPATCH call=CC_STDCALL vft=20 flags=1 opt=0 -> VOID
+    param riid stdole.GUID* flags=PARAMFLAG_FIN
+    param rgszNames I1** flags=PARAMFLAG_FIN
+    param cNames UINT flags=PARAMFLAG_FIN
+    param lcid UI4 flags=PARAMFLAG_FIN
+    param rgdispid I4* flags=PARAMFLAG_FOUT
+  func Invoke memid=0x60010003 INVOKE_FUNC FUNC_DISPATCH call=CC_STDCALL vft=24 flags=1 opt=0 -> VOID
+    param dispidMember I4 flags=PARAMFLAG_FIN
+    param riid stdole.GUID* flags=PARAMFLAG_FIN
+    param lcid UI4 flags=PARAMFLAG_FIN
+    param wFlags UI2 flags=PARAMFLAG_FIN
+    param pdispparams stdole.DISPPARAMS* flags=PARAMFLAG_FIN
+    param pvarResult VARIANT* flags=PARAMFLAG_FOUT
+    param pexcepinfo stdole.EXCEPINFO* flags=PARAMFLAG_FOUT
+    param puArgErr UINT* flags=PARAMFLAG_FOUT
+  func Item memid=0x00000000 INVOKE_PROPERTYGET FUNC_DISPATCH call=CC_STDCALL vft=56 flags=0 opt=0 -> VARIANT
+    param key BSTR flags=PARAMFLAG_FIN
+  func Item memid=0x00000000 INVOKE_PROPERTYPUTREF FUNC_DISPATCH call=CC_STDCALL vft=64 flags=0 opt=0 -> VOID
+    param key BSTR flags=PARAMFLAG_FIN
+    param ? VARIANT flags=PARAMFLAG_FIN
+  func Count memid=0x00000080 INVOKE_PROPERTYGET FUNC_DISPATCH call=CC_STDCALL vft=72 flags=0 opt=0 -> I4
+  func Get memid=0x00000159 INVOKE_FUNC FUNC_DISPATCH call=CC_STDCALL vft=80 flags=0 opt=0 -> VARIANT
+    param key BSTR flags=PARAMFLAG_FIN
+    param defaultValue VARIANT flags=PARAMFLAG_FIN
+  func Set memid=0x0000015A INVOKE_FUNC FUNC_DISPATCH call=CC_STDCALL vft=88 flags=0 opt=0 -> VOID
+    param key BSTR flags=PARAMFLAG_FIN
+    param value VARIANT flags=PARAMFLAG_FIN
+  func Add memid=0x00000164 INVOKE_FUNC FUNC_DISPATCH call=CC_STDCALL vft=96 flags=0 opt=0 -> VOID
+    param key BSTR flags=PARAMFLAG_FIN
+    param value VARIANT flags=PARAMFLAG_FIN
+  func clear memid=0x0000016F INVOKE_FUNC FUNC_DISPATCH call=CC_STDCALL vft=104 flags=0 opt=0 -> VOID
+  func Keys memid=0x000001DE INVOKE_FUNC FUNC_DISPATCH call=CC_STDCALL vft=112 flags=0 opt=0 -> SAFEARRAY(BSTR)
+  func Values memid=0x000001E9 INVOKE_FUNC FUNC_DISPATCH call=CC_STDCALL vft=120 flags=0 opt=0 -> SAFEARRAY(VARIANT)
+  func ContainsKey memid=0x000001F1 INVOKE_FUNC FUNC_DISPATCH call=CC_STDCALL vft=128 flags=0 opt=0 -> BOOL
+    param key BSTR flags=PARAMFLAG_FIN
+  func ToExcel memid=0x00000226 INVOKE_FUNC FUNC_DISPATCH call=CC_STDCALL vft=136 flags=0 opt=0 -> VOID
+    param target VARIANT flags=PARAMFLAG_FIN, PARAMFLAG_FOPT, PARAMFLAG_FHASDEFAULT = UNKNOWN:null
+    param clear BOOL flags=PARAMFLAG_FIN, PARAMFLAG_FOPT, PARAMFLAG_FHASDEFAULT = BOOL:False
+  func _NewEnum memid=0xFFFFFFFC INVOKE_FUNC FUNC_DISPATCH call=CC_STDCALL vft=144 flags=0 opt=0 -> stdole.IEnumVARIANT*
+  | TKIND_INTERFACE _Dictionary {0277FC34-FD1B-4616-BB19-1456C48D8E5C} flags=TYPEFLAG_FDUAL, TYPEFLAG_FOLEAUTOMATION, TYPEFLAG_FDISPATCHABLE cbVft=152 cbSize=8 align=4
+  | implements IDispatch flags=0
+  | func Item memid=0x00000000 INVOKE_PROPERTYGET FUNC_PUREVIRTUAL call=CC_STDCALL vft=56 flags=0 opt=0 -> HRESULT
+  | param key BSTR flags=PARAMFLAG_FIN
+  | param pRetVal VARIANT* flags=PARAMFLAG_FOUT, PARAMFLAG_FRETVAL
+  | func Item memid=0x00000000 INVOKE_PROPERTYPUTREF FUNC_PUREVIRTUAL call=CC_STDCALL vft=64 flags=0 opt=0 -> HRESULT
+  | param key BSTR flags=PARAMFLAG_FIN
+  | param pRetVal VARIANT flags=PARAMFLAG_FIN
+  | func Count memid=0x00000080 INVOKE_PROPERTYGET FUNC_PUREVIRTUAL call=CC_STDCALL vft=72 flags=0 opt=0 -> HRESULT
+  | param pRetVal I4* flags=PARAMFLAG_FOUT, PARAMFLAG_FRETVAL
+  | func Get memid=0x00000159 INVOKE_FUNC FUNC_PUREVIRTUAL call=CC_STDCALL vft=80 flags=0 opt=0 -> HRESULT
+  | param key BSTR flags=PARAMFLAG_FIN
+  | param defaultValue VARIANT flags=PARAMFLAG_FIN
+  | param pRetVal VARIANT* flags=PARAMFLAG_FOUT, PARAMFLAG_FRETVAL
+  | func Set memid=0x0000015A INVOKE_FUNC FUNC_PUREVIRTUAL call=CC_STDCALL vft=88 flags=0 opt=0 -> HRESULT
+  | param key BSTR flags=PARAMFLAG_FIN
+  | param value VARIANT flags=PARAMFLAG_FIN
+  | func Add memid=0x00000164 INVOKE_FUNC FUNC_PUREVIRTUAL call=CC_STDCALL vft=96 flags=0 opt=0 -> HRESULT
+  | param key BSTR flags=PARAMFLAG_FIN
+  | param value VARIANT flags=PARAMFLAG_FIN
+  | func clear memid=0x0000016F INVOKE_FUNC FUNC_PUREVIRTUAL call=CC_STDCALL vft=104 flags=0 opt=0 -> HRESULT
+  | func Keys memid=0x000001DE INVOKE_FUNC FUNC_PUREVIRTUAL call=CC_STDCALL vft=112 flags=0 opt=0 -> HRESULT
+  | param pRetVal SAFEARRAY(BSTR)* flags=PARAMFLAG_FOUT, PARAMFLAG_FRETVAL
+  | func Values memid=0x000001E9 INVOKE_FUNC FUNC_PUREVIRTUAL call=CC_STDCALL vft=120 flags=0 opt=0 -> HRESULT
+  | param pRetVal SAFEARRAY(VARIANT)* flags=PARAMFLAG_FOUT, PARAMFLAG_FRETVAL
+  | func ContainsKey memid=0x000001F1 INVOKE_FUNC FUNC_PUREVIRTUAL call=CC_STDCALL vft=128 flags=0 opt=0 -> HRESULT
+  | param key BSTR flags=PARAMFLAG_FIN
+  | param pRetVal BOOL* flags=PARAMFLAG_FOUT, PARAMFLAG_FRETVAL
+  | func ToExcel memid=0x00000226 INVOKE_FUNC FUNC_PUREVIRTUAL call=CC_STDCALL vft=136 flags=0 opt=0 -> HRESULT
+  | param target VARIANT flags=PARAMFLAG_FIN, PARAMFLAG_FOPT, PARAMFLAG_FHASDEFAULT = UNKNOWN:null
+  | param clear BOOL flags=PARAMFLAG_FIN, PARAMFLAG_FOPT, PARAMFLAG_FHASDEFAULT = BOOL:False
+  | func _NewEnum memid=0xFFFFFFFC INVOKE_FUNC FUNC_PUREVIRTUAL call=CC_STDCALL vft=144 flags=0 opt=0 -> HRESULT
+  | param pRetVal stdole.IEnumVARIANT** flags=PARAMFLAG_FOUT, PARAMFLAG_FRETVAL
+
+TKIND_DISPATCH _DictionaryItem {0277FC34-FD1B-4616-BB19-A398E67A519B} flags=TYPEFLAG_FDUAL, TYPEFLAG_FDISPATCHABLE cbVft=56 cbSize=8 align=4
+  implements IDispatch flags=0
+  func QueryInterface memid=0x60000000 INVOKE_FUNC FUNC_DISPATCH call=CC_STDCALL vft=0 flags=1 opt=0 -> VOID
+    param riid stdole.GUID* flags=PARAMFLAG_FIN
+    param ppvObj VOID** flags=PARAMFLAG_FOUT
+  func AddRef memid=0x60000001 INVOKE_FUNC FUNC_DISPATCH call=CC_STDCALL vft=4 flags=1 opt=0 -> UI4
+  func Release memid=0x60000002 INVOKE_FUNC FUNC_DISPATCH call=CC_STDCALL vft=8 flags=1 opt=0 -> UI4
+  func GetTypeInfoCount memid=0x60010000 INVOKE_FUNC FUNC_DISPATCH call=CC_STDCALL vft=12 flags=1 opt=0 -> VOID
+    param pctinfo UINT* flags=PARAMFLAG_FOUT
+  func GetTypeInfo memid=0x60010001 INVOKE_FUNC FUNC_DISPATCH call=CC_STDCALL vft=16 flags=1 opt=0 -> VOID
+    param itinfo UINT flags=PARAMFLAG_FIN
+    param lcid UI4 flags=PARAMFLAG_FIN
+    param pptinfo VOID** flags=PARAMFLAG_FOUT
+  func GetIDsOfNames memid=0x60010002 INVOKE_FUNC FUNC_DISPATCH call=CC_STDCALL vft=20 flags=1 opt=0 -> VOID
+    param riid stdole.GUID* flags=PARAMFLAG_FIN
+    param rgszNames I1** flags=PARAMFLAG_FIN
+    param cNames UINT flags=PARAMFLAG_FIN
+    param lcid UI4 flags=PARAMFLAG_FIN
+    param rgdispid I4* flags=PARAMFLAG_FOUT
+  func Invoke memid=0x60010003 INVOKE_FUNC FUNC_DISPATCH call=CC_STDCALL vft=24 flags=1 opt=0 -> VOID
+    param dispidMember I4 flags=PARAMFLAG_FIN
+    param riid stdole.GUID* flags=PARAMFLAG_FIN
+    param lcid UI4 flags=PARAMFLAG_FIN
+    param wFlags UI2 flags=PARAMFLAG_FIN
+    param pdispparams stdole.DISPPARAMS* flags=PARAMFLAG_FIN
+    param pvarResult VARIANT* flags=PARAMFLAG_FOUT
+    param pexcepinfo stdole.EXCEPINFO* flags=PARAMFLAG_FOUT
+    param puArgErr UINT* flags=PARAMFLAG_FOUT
+  func key memid=0x00000032 INVOKE_PROPERTYGET FUNC_DISPATCH call=CC_STDCALL vft=56 flags=0 opt=0 -> BSTR
+  func value memid=0x00000039 INVOKE_PROPERTYGET FUNC_DISPATCH call=CC_STDCALL vft=64 flags=0 opt=0 -> VARIANT
+  | TKIND_INTERFACE _DictionaryItem {0277FC34-FD1B-4616-BB19-A398E67A519B} flags=TYPEFLAG_FDUAL, TYPEFLAG_FOLEAUTOMATION, TYPEFLAG_FDISPATCHABLE cbVft=72 cbSize=8 align=4
+  | implements IDispatch flags=0
+  | func key memid=0x00000032 INVOKE_PROPERTYGET FUNC_PUREVIRTUAL call=CC_STDCALL vft=56 flags=0 opt=0 -> HRESULT
+  | param pRetVal BSTR* flags=PARAMFLAG_FOUT, PARAMFLAG_FRETVAL
+  | func value memid=0x00000039 INVOKE_PROPERTYGET FUNC_PUREVIRTUAL call=CC_STDCALL vft=64 flags=0 opt=0 -> HRESULT
+  | param pRetVal VARIANT* flags=PARAMFLAG_FOUT, PARAMFLAG_FRETVAL
+
+TKIND_DISPATCH _Image {0277FC34-FD1B-4616-BB19-54BA7C175990} flags=TYPEFLAG_FDISPATCHABLE cbVft=56 cbSize=8 align=4
+  implements IDispatch flags=0
+  func Load memid=0x000000CE INVOKE_FUNC FUNC_DISPATCH call=CC_STDCALL vft=0 flags=0 opt=0 -> Selenium._Image*
+    param filePath BSTR flags=PARAMFLAG_FIN
+  func Resize memid=0x000000D3 INVOKE_FUNC FUNC_DISPATCH call=CC_STDCALL vft=0 flags=0 opt=0 -> Selenium._Image*
+    param Width R4 flags=PARAMFLAG_FIN, PARAMFLAG_FOPT, PARAMFLAG_FHASDEFAULT = R4:0
+    param Height R4 flags=PARAMFLAG_FIN, PARAMFLAG_FOPT, PARAMFLAG_FHASDEFAULT = R4:0
+  func Width memid=0x000000D6 INVOKE_PROPERTYGET FUNC_DISPATCH call=CC_STDCALL vft=0 flags=0 opt=0 -> I2
+  func Height memid=0x000000DA INVOKE_PROPERTYGET FUNC_DISPATCH call=CC_STDCALL vft=0 flags=0 opt=0 -> I2
+  func DiffCount memid=0x000000DC INVOKE_PROPERTYGET FUNC_DISPATCH call=CC_STDCALL vft=0 flags=0 opt=0 -> I4
+  func CRC memid=0x000000E6 INVOKE_PROPERTYGET FUNC_DISPATCH call=CC_STDCALL vft=0 flags=0 opt=0 -> BSTR
+  func CompareTo memid=0x0000012C INVOKE_FUNC FUNC_DISPATCH call=CC_STDCALL vft=0 flags=0 opt=0 -> Selenium._Image*
+    param Image VARIANT flags=PARAMFLAG_FIN
+    param autoCenter BOOL flags=PARAMFLAG_FIN, PARAMFLAG_FOPT, PARAMFLAG_FHASDEFAULT = BOOL:False
+    param offsetX I4 flags=PARAMFLAG_FIN, PARAMFLAG_FOPT, PARAMFLAG_FHASDEFAULT = I4:0
+    param offsetY I4 flags=PARAMFLAG_FIN, PARAMFLAG_FOPT, PARAMFLAG_FHASDEFAULT = I4:0
+    param autoDispose BOOL flags=PARAMFLAG_FIN, PARAMFLAG_FOPT, PARAMFLAG_FHASDEFAULT = BOOL:True
+  func Copy memid=0x00000140 INVOKE_FUNC FUNC_DISPATCH call=CC_STDCALL vft=0 flags=0 opt=0 -> VOID
+    param autoDispose BOOL flags=PARAMFLAG_FIN, PARAMFLAG_FOPT, PARAMFLAG_FHASDEFAULT = BOOL:True
+  func SaveAs memid=0x0000014A INVOKE_FUNC FUNC_DISPATCH call=CC_STDCALL vft=0 flags=0 opt=0 -> BSTR
+    param filePath BSTR flags=PARAMFLAG_FIN
+    param autoDispose BOOL flags=PARAMFLAG_FIN, PARAMFLAG_FOPT, PARAMFLAG_FHASDEFAULT = BOOL:True
+  func ToExcel memid=0x0000015E INVOKE_FUNC FUNC_DISPATCH call=CC_STDCALL vft=0 flags=0 opt=0 -> Excel.Range*
+    param target VARIANT flags=PARAMFLAG_FIN, PARAMFLAG_FOPT, PARAMFLAG_FHASDEFAULT = UNKNOWN:null
+    param autoDispose BOOL flags=PARAMFLAG_FIN, PARAMFLAG_FOPT, PARAMFLAG_FHASDEFAULT = BOOL:True
+  func GetPicture memid=0x00000185 INVOKE_FUNC FUNC_DISPATCH call=CC_STDCALL vft=0 flags=0 opt=0 -> stdole.Picture*
+    param autoDispose BOOL flags=PARAMFLAG_FIN, PARAMFLAG_FOPT, PARAMFLAG_FHASDEFAULT = BOOL:True
+  func Dispose memid=0x0000270F INVOKE_FUNC FUNC_DISPATCH call=CC_STDCALL vft=0 flags=0 opt=0 -> VOID
+
+TKIND_DISPATCH _Keyboard {0277FC34-FD1B-4616-BB19-61DAD6C51012} flags=TYPEFLAG_FDISPATCHABLE cbVft=56 cbSize=8 align=4
+  implements IDispatch flags=0
+  func Keys memid=0x000002D8 INVOKE_PROPERTYGET FUNC_DISPATCH call=CC_STDCALL vft=0 flags=0 opt=0 -> Selenium._Keys*
+  func SendKeys memid=0x000002DA INVOKE_FUNC FUNC_DISPATCH call=CC_STDCALL vft=0 flags=0 opt=0 -> Selenium._Keyboard*
+    param keysOrModifiers BSTR flags=PARAMFLAG_FIN
+    param Keys BSTR flags=PARAMFLAG_FIN, PARAMFLAG_FOPT, PARAMFLAG_FHASDEFAULT = BSTR:null
+  func KeyDown memid=0x000002DC INVOKE_FUNC FUNC_DISPATCH call=CC_STDCALL vft=0 flags=0 opt=0 -> Selenium._Keyboard*
+    param modifiers BSTR flags=PARAMFLAG_FIN
+  func KeyUp memid=0x000002DE INVOKE_FUNC FUNC_DISPATCH call=CC_STDCALL vft=0 flags=0 opt=0 -> Selenium._Keyboard*
+    param modifiers BSTR flags=PARAMFLAG_FIN
+
+TKIND_DISPATCH _Keys {0277FC34-FD1B-4616-BB19-637431245D48} flags=TYPEFLAG_FDUAL, TYPEFLAG_FDISPATCHABLE cbVft=56 cbSize=8 align=4
+  implements IDispatch flags=0
+  func QueryInterface memid=0x60000000 INVOKE_FUNC FUNC_DISPATCH call=CC_STDCALL vft=0 flags=1 opt=0 -> VOID
+    param riid stdole.GUID* flags=PARAMFLAG_FIN
+    param ppvObj VOID** flags=PARAMFLAG_FOUT
+  func AddRef memid=0x60000001 INVOKE_FUNC FUNC_DISPATCH call=CC_STDCALL vft=4 flags=1 opt=0 -> UI4
+  func Release memid=0x60000002 INVOKE_FUNC FUNC_DISPATCH call=CC_STDCALL vft=8 flags=1 opt=0 -> UI4
+  func GetTypeInfoCount memid=0x60010000 INVOKE_FUNC FUNC_DISPATCH call=CC_STDCALL vft=12 flags=1 opt=0 -> VOID
+    param pctinfo UINT* flags=PARAMFLAG_FOUT
+  func GetTypeInfo memid=0x60010001 INVOKE_FUNC FUNC_DISPATCH call=CC_STDCALL vft=16 flags=1 opt=0 -> VOID
+    param itinfo UINT flags=PARAMFLAG_FIN
+    param lcid UI4 flags=PARAMFLAG_FIN
+    param pptinfo VOID** flags=PARAMFLAG_FOUT
+  func GetIDsOfNames memid=0x60010002 INVOKE_FUNC FUNC_DISPATCH call=CC_STDCALL vft=20 flags=1 opt=0 -> VOID
+    param riid stdole.GUID* flags=PARAMFLAG_FIN
+    param rgszNames I1** flags=PARAMFLAG_FIN
+    param cNames UINT flags=PARAMFLAG_FIN
+    param lcid UI4 flags=PARAMFLAG_FIN
+    param rgdispid I4* flags=PARAMFLAG_FOUT
+  func Invoke memid=0x60010003 INVOKE_FUNC FUNC_DISPATCH call=CC_STDCALL vft=24 flags=1 opt=0 -> VOID
+    param dispidMember I4 flags=PARAMFLAG_FIN
+    param riid stdole.GUID* flags=PARAMFLAG_FIN
+    param lcid UI4 flags=PARAMFLAG_FIN
+    param wFlags UI2 flags=PARAMFLAG_FIN
+    param pdispparams stdole.DISPPARAMS* flags=PARAMFLAG_FIN
+    param pvarResult VARIANT* flags=PARAMFLAG_FOUT
+    param pexcepinfo stdole.EXCEPINFO* flags=PARAMFLAG_FOUT
+    param puArgErr UINT* flags=PARAMFLAG_FOUT
+  func Add memid=0x00001388 INVOKE_PROPERTYGET FUNC_DISPATCH call=CC_STDCALL vft=56 flags=0 opt=0 -> BSTR
+  func Alt memid=0x0000138B INVOKE_PROPERTYGET FUNC_DISPATCH call=CC_STDCALL vft=64 flags=0 opt=0 -> BSTR
+  func ArrowDown memid=0x0000138E INVOKE_PROPERTYGET FUNC_DISPATCH call=CC_STDCALL vft=72 flags=0 opt=0 -> BSTR
+  func ArrowLeft memid=0x00001391 INVOKE_PROPERTYGET FUNC_DISPATCH call=CC_STDCALL vft=80 flags=0 opt=0 -> BSTR
+  func ArrowRight memid=0x00001394 INVOKE_PROPERTYGET FUNC_DISPATCH call=CC_STDCALL vft=88 flags=0 opt=0 -> BSTR
+  func ArrowUp memid=0x00001397 INVOKE_PROPERTYGET FUNC_DISPATCH call=CC_STDCALL vft=96 flags=0 opt=0 -> BSTR
+  func Backspace memid=0x0000139A INVOKE_PROPERTYGET FUNC_DISPATCH call=CC_STDCALL vft=104 flags=0 opt=0 -> BSTR
+  func Cancel memid=0x0000139D INVOKE_PROPERTYGET FUNC_DISPATCH call=CC_STDCALL vft=112 flags=0 opt=0 -> BSTR
+  func clear memid=0x000013A0 INVOKE_PROPERTYGET FUNC_DISPATCH call=CC_STDCALL vft=120 flags=0 opt=0 -> BSTR
+  func Command memid=0x000013A3 INVOKE_PROPERTYGET FUNC_DISPATCH call=CC_STDCALL vft=128 flags=0 opt=0 -> BSTR
+  func Control memid=0x000013A6 INVOKE_PROPERTYGET FUNC_DISPATCH call=CC_STDCALL vft=136 flags=0 opt=0 -> BSTR
+  func Decimal memid=0x000013A9 INVOKE_PROPERTYGET FUNC_DISPATCH call=CC_STDCALL vft=144 flags=0 opt=0 -> BSTR
+  func Delete memid=0x000013AC INVOKE_PROPERTYGET FUNC_DISPATCH call=CC_STDCALL vft=152 flags=0 opt=0 -> BSTR
+  func Divide memid=0x000013AF INVOKE_PROPERTYGET FUNC_DISPATCH call=CC_STDCALL vft=160 flags=0 opt=0 -> BSTR
+  func Down memid=0x000013B2 INVOKE_PROPERTYGET FUNC_DISPATCH call=CC_STDCALL vft=168 flags=0 opt=0 -> BSTR
+  func End memid=0x000013B5 INVOKE_PROPERTYGET FUNC_DISPATCH call=CC_STDCALL vft=176 flags=0 opt=0 -> BSTR
+  func Enter memid=0x000013B8 INVOKE_PROPERTYGET FUNC_DISPATCH call=CC_STDCALL vft=184 flags=0 opt=0 -> BSTR
+  func Equal memid=0x000013BB INVOKE_PROPERTYGET FUNC_DISPATCH call=CC_STDCALL vft=192 flags=0 opt=0 -> BSTR
+  func Escape memid=0x000013BE INVOKE_PROPERTYGET FUNC_DISPATCH call=CC_STDCALL vft=200 flags=0 opt=0 -> BSTR
+  func F1 memid=0x000013C1 INVOKE_PROPERTYGET FUNC_DISPATCH call=CC_STDCALL vft=208 flags=0 opt=0 -> BSTR
+  func F10 memid=0x000013C4 INVOKE_PROPERTYGET FUNC_DISPATCH call=CC_STDCALL vft=216 flags=0 opt=0 -> BSTR
+  func F11 memid=0x000013C7 INVOKE_PROPERTYGET FUNC_DISPATCH call=CC_STDCALL vft=224 flags=0 opt=0 -> BSTR
+  func F12 memid=0x000013CA INVOKE_PROPERTYGET FUNC_DISPATCH call=CC_STDCALL vft=232 flags=0 opt=0 -> BSTR
+  func F2 memid=0x000013CD INVOKE_PROPERTYGET FUNC_DISPATCH call=CC_STDCALL vft=240 flags=0 opt=0 -> BSTR
+  func F3 memid=0x000013D0 INVOKE_PROPERTYGET FUNC_DISPATCH call=CC_STDCALL vft=248 flags=0 opt=0 -> BSTR
+  func F4 memid=0x000013D3 INVOKE_PROPERTYGET FUNC_DISPATCH call=CC_STDCALL vft=256 flags=0 opt=0 -> BSTR
+  func F5 memid=0x000013D6 INVOKE_PROPERTYGET FUNC_DISPATCH call=CC_STDCALL vft=264 flags=0 opt=0 -> BSTR
+  func F6 memid=0x000013D9 INVOKE_PROPERTYGET FUNC_DISPATCH call=CC_STDCALL vft=272 flags=0 opt=0 -> BSTR
+  func F7 memid=0x000013DC INVOKE_PROPERTYGET FUNC_DISPATCH call=CC_STDCALL vft=280 flags=0 opt=0 -> BSTR
+  func F8 memid=0x000013DF INVOKE_PROPERTYGET FUNC_DISPATCH call=CC_STDCALL vft=288 flags=0 opt=0 -> BSTR
+  func F9 memid=0x000013E2 INVOKE_PROPERTYGET FUNC_DISPATCH call=CC_STDCALL vft=296 flags=0 opt=0 -> BSTR
+  func Help memid=0x000013E5 INVOKE_PROPERTYGET FUNC_DISPATCH call=CC_STDCALL vft=304 flags=0 opt=0 -> BSTR
+  func Home memid=0x000013E8 INVOKE_PROPERTYGET FUNC_DISPATCH call=CC_STDCALL vft=312 flags=0 opt=0 -> BSTR
+  func Insert memid=0x000013EB INVOKE_PROPERTYGET FUNC_DISPATCH call=CC_STDCALL vft=320 flags=0 opt=0 -> BSTR
+  func Left memid=0x000013EE INVOKE_PROPERTYGET FUNC_DISPATCH call=CC_STDCALL vft=328 flags=0 opt=0 -> BSTR
+  func LeftAlt memid=0x000013F1 INVOKE_PROPERTYGET FUNC_DISPATCH call=CC_STDCALL vft=336 flags=0 opt=0 -> BSTR
+  func LeftControl memid=0x000013F4 INVOKE_PROPERTYGET FUNC_DISPATCH call=CC_STDCALL vft=344 flags=0 opt=0 -> BSTR
+  func LeftShift memid=0x000013F7 INVOKE_PROPERTYGET FUNC_DISPATCH call=CC_STDCALL vft=352 flags=0 opt=0 -> BSTR
+  func Meta memid=0x000013FA INVOKE_PROPERTYGET FUNC_DISPATCH call=CC_STDCALL vft=360 flags=0 opt=0 -> BSTR
+  func Multiply memid=0x000013FD INVOKE_PROPERTYGET FUNC_DISPATCH call=CC_STDCALL vft=368 flags=0 opt=0 -> BSTR
+  func Null memid=0x00001400 INVOKE_PROPERTYGET FUNC_DISPATCH call=CC_STDCALL vft=376 flags=0 opt=0 -> BSTR
+  func NumPad0 memid=0x00001403 INVOKE_PROPERTYGET FUNC_DISPATCH call=CC_STDCALL vft=384 flags=0 opt=0 -> BSTR
+  func NumPad1 memid=0x00001406 INVOKE_PROPERTYGET FUNC_DISPATCH call=CC_STDCALL vft=392 flags=0 opt=0 -> BSTR
+  func NumPad2 memid=0x00001409 INVOKE_PROPERTYGET FUNC_DISPATCH call=CC_STDCALL vft=400 flags=0 opt=0 -> BSTR
+  func NumPad3 memid=0x0000140C INVOKE_PROPERTYGET FUNC_DISPATCH call=CC_STDCALL vft=408 flags=0 opt=0 -> BSTR
+  func NumPad4 memid=0x0000140F INVOKE_PROPERTYGET FUNC_DISPATCH call=CC_STDCALL vft=416 flags=0 opt=0 -> BSTR
+  func NumPad5 memid=0x00001412 INVOKE_PROPERTYGET FUNC_DISPATCH call=CC_STDCALL vft=424 flags=0 opt=0 -> BSTR
+  func NumPad6 memid=0x00001415 INVOKE_PROPERTYGET FUNC_DISPATCH call=CC_STDCALL vft=432 flags=0 opt=0 -> BSTR
+  func NumPad7 memid=0x00001418 INVOKE_PROPERTYGET FUNC_DISPATCH call=CC_STDCALL vft=440 flags=0 opt=0 -> BSTR
+  func NumPad8 memid=0x0000141B INVOKE_PROPERTYGET FUNC_DISPATCH call=CC_STDCALL vft=448 flags=0 opt=0 -> BSTR
+  func NumPad9 memid=0x0000141E INVOKE_PROPERTYGET FUNC_DISPATCH call=CC_STDCALL vft=456 flags=0 opt=0 -> BSTR
+  func PageDown memid=0x00001421 INVOKE_PROPERTYGET FUNC_DISPATCH call=CC_STDCALL vft=464 flags=0 opt=0 -> BSTR
+  func PageUp memid=0x00001424 INVOKE_PROPERTYGET FUNC_DISPATCH call=CC_STDCALL vft=472 flags=0 opt=0 -> BSTR
+  func Pause memid=0x00001427 INVOKE_PROPERTYGET FUNC_DISPATCH call=CC_STDCALL vft=480 flags=0 opt=0 -> BSTR
+  func Return memid=0x0000142A INVOKE_PROPERTYGET FUNC_DISPATCH call=CC_STDCALL vft=488 flags=0 opt=0 -> BSTR
+  func Right memid=0x0000142D INVOKE_PROPERTYGET FUNC_DISPATCH call=CC_STDCALL vft=496 flags=0 opt=0 -> BSTR
+  func Semicolon memid=0x00001430 INVOKE_PROPERTYGET FUNC_DISPATCH call=CC_STDCALL vft=504 flags=0 opt=0 -> BSTR
+  func Separator memid=0x00001433 INVOKE_PROPERTYGET FUNC_DISPATCH call=CC_STDCALL vft=512 flags=0 opt=0 -> BSTR
+  func Shift memid=0x00001436 INVOKE_PROPERTYGET FUNC_DISPATCH call=CC_STDCALL vft=520 flags=0 opt=0 -> BSTR
+  func Space memid=0x00001439 INVOKE_PROPERTYGET FUNC_DISPATCH call=CC_STDCALL vft=528 flags=0 opt=0 -> BSTR
+  func Subtract memid=0x0000143C INVOKE_PROPERTYGET FUNC_DISPATCH call=CC_STDCALL vft=536 flags=0 opt=0 -> BSTR
+  func Tab memid=0x0000143F INVOKE_PROPERTYGET FUNC_DISPATCH call=CC_STDCALL vft=544 flags=0 opt=0 -> BSTR
+  func Up memid=0x00001442 INVOKE_PROPERTYGET FUNC_DISPATCH call=CC_STDCALL vft=552 flags=0 opt=0 -> BSTR
+  | TKIND_INTERFACE _Keys {0277FC34-FD1B-4616-BB19-637431245D48} flags=TYPEFLAG_FDUAL, TYPEFLAG_FOLEAUTOMATION, TYPEFLAG_FDISPATCHABLE cbVft=560 cbSize=8 align=4
+  | implements IDispatch flags=0
+  | func Add memid=0x00001388 INVOKE_PROPERTYGET FUNC_PUREVIRTUAL call=CC_STDCALL vft=56 flags=0 opt=0 -> HRESULT
+  | param pRetVal BSTR* flags=PARAMFLAG_FOUT, PARAMFLAG_FRETVAL
+  | func Alt memid=0x0000138B INVOKE_PROPERTYGET FUNC_PUREVIRTUAL call=CC_STDCALL vft=64 flags=0 opt=0 -> HRESULT
+  | param pRetVal BSTR* flags=PARAMFLAG_FOUT, PARAMFLAG_FRETVAL
+  | func ArrowDown memid=0x0000138E INVOKE_PROPERTYGET FUNC_PUREVIRTUAL call=CC_STDCALL vft=72 flags=0 opt=0 -> HRESULT
+  | param pRetVal BSTR* flags=PARAMFLAG_FOUT, PARAMFLAG_FRETVAL
+  | func ArrowLeft memid=0x00001391 INVOKE_PROPERTYGET FUNC_PUREVIRTUAL call=CC_STDCALL vft=80 flags=0 opt=0 -> HRESULT
+  | param pRetVal BSTR* flags=PARAMFLAG_FOUT, PARAMFLAG_FRETVAL
+  | func ArrowRight memid=0x00001394 INVOKE_PROPERTYGET FUNC_PUREVIRTUAL call=CC_STDCALL vft=88 flags=0 opt=0 -> HRESULT
+  | param pRetVal BSTR* flags=PARAMFLAG_FOUT, PARAMFLAG_FRETVAL
+  | func ArrowUp memid=0x00001397 INVOKE_PROPERTYGET FUNC_PUREVIRTUAL call=CC_STDCALL vft=96 flags=0 opt=0 -> HRESULT
+  | param pRetVal BSTR* flags=PARAMFLAG_FOUT, PARAMFLAG_FRETVAL
+  | func Backspace memid=0x0000139A INVOKE_PROPERTYGET FUNC_PUREVIRTUAL call=CC_STDCALL vft=104 flags=0 opt=0 -> HRESULT
+  | param pRetVal BSTR* flags=PARAMFLAG_FOUT, PARAMFLAG_FRETVAL
+  | func Cancel memid=0x0000139D INVOKE_PROPERTYGET FUNC_PUREVIRTUAL call=CC_STDCALL vft=112 flags=0 opt=0 -> HRESULT
+  | param pRetVal BSTR* flags=PARAMFLAG_FOUT, PARAMFLAG_FRETVAL
+  | func clear memid=0x000013A0 INVOKE_PROPERTYGET FUNC_PUREVIRTUAL call=CC_STDCALL vft=120 flags=0 opt=0 -> HRESULT
+  | param pRetVal BSTR* flags=PARAMFLAG_FOUT, PARAMFLAG_FRETVAL
+  | func Command memid=0x000013A3 INVOKE_PROPERTYGET FUNC_PUREVIRTUAL call=CC_STDCALL vft=128 flags=0 opt=0 -> HRESULT
+  | param pRetVal BSTR* flags=PARAMFLAG_FOUT, PARAMFLAG_FRETVAL
+  | func Control memid=0x000013A6 INVOKE_PROPERTYGET FUNC_PUREVIRTUAL call=CC_STDCALL vft=136 flags=0 opt=0 -> HRESULT
+  | param pRetVal BSTR* flags=PARAMFLAG_FOUT, PARAMFLAG_FRETVAL
+  | func Decimal memid=0x000013A9 INVOKE_PROPERTYGET FUNC_PUREVIRTUAL call=CC_STDCALL vft=144 flags=0 opt=0 -> HRESULT
+  | param pRetVal BSTR* flags=PARAMFLAG_FOUT, PARAMFLAG_FRETVAL
+  | func Delete memid=0x000013AC INVOKE_PROPERTYGET FUNC_PUREVIRTUAL call=CC_STDCALL vft=152 flags=0 opt=0 -> HRESULT
+  | param pRetVal BSTR* flags=PARAMFLAG_FOUT, PARAMFLAG_FRETVAL
+  | func Divide memid=0x000013AF INVOKE_PROPERTYGET FUNC_PUREVIRTUAL call=CC_STDCALL vft=160 flags=0 opt=0 -> HRESULT
+  | param pRetVal BSTR* flags=PARAMFLAG_FOUT, PARAMFLAG_FRETVAL
+  | func Down memid=0x000013B2 INVOKE_PROPERTYGET FUNC_PUREVIRTUAL call=CC_STDCALL vft=168 flags=0 opt=0 -> HRESULT
+  | param pRetVal BSTR* flags=PARAMFLAG_FOUT, PARAMFLAG_FRETVAL
+  | func End memid=0x000013B5 INVOKE_PROPERTYGET FUNC_PUREVIRTUAL call=CC_STDCALL vft=176 flags=0 opt=0 -> HRESULT
+  | param pRetVal BSTR* flags=PARAMFLAG_FOUT, PARAMFLAG_FRETVAL
+  | func Enter memid=0x000013B8 INVOKE_PROPERTYGET FUNC_PUREVIRTUAL call=CC_STDCALL vft=184 flags=0 opt=0 -> HRESULT
+  | param pRetVal BSTR* flags=PARAMFLAG_FOUT, PARAMFLAG_FRETVAL
+  | func Equal memid=0x000013BB INVOKE_PROPERTYGET FUNC_PUREVIRTUAL call=CC_STDCALL vft=192 flags=0 opt=0 -> HRESULT
+  | param pRetVal BSTR* flags=PARAMFLAG_FOUT, PARAMFLAG_FRETVAL
+  | func Escape memid=0x000013BE INVOKE_PROPERTYGET FUNC_PUREVIRTUAL call=CC_STDCALL vft=200 flags=0 opt=0 -> HRESULT
+  | param pRetVal BSTR* flags=PARAMFLAG_FOUT, PARAMFLAG_FRETVAL
+  | func F1 memid=0x000013C1 INVOKE_PROPERTYGET FUNC_PUREVIRTUAL call=CC_STDCALL vft=208 flags=0 opt=0 -> HRESULT
+  | param pRetVal BSTR* flags=PARAMFLAG_FOUT, PARAMFLAG_FRETVAL
+  | func F10 memid=0x000013C4 INVOKE_PROPERTYGET FUNC_PUREVIRTUAL call=CC_STDCALL vft=216 flags=0 opt=0 -> HRESULT
+  | param pRetVal BSTR* flags=PARAMFLAG_FOUT, PARAMFLAG_FRETVAL
+  | func F11 memid=0x000013C7 INVOKE_PROPERTYGET FUNC_PUREVIRTUAL call=CC_STDCALL vft=224 flags=0 opt=0 -> HRESULT
+  | param pRetVal BSTR* flags=PARAMFLAG_FOUT, PARAMFLAG_FRETVAL
+  | func F12 memid=0x000013CA INVOKE_PROPERTYGET FUNC_PUREVIRTUAL call=CC_STDCALL vft=232 flags=0 opt=0 -> HRESULT
+  | param pRetVal BSTR* flags=PARAMFLAG_FOUT, PARAMFLAG_FRETVAL
+  | func F2 memid=0x000013CD INVOKE_PROPERTYGET FUNC_PUREVIRTUAL call=CC_STDCALL vft=240 flags=0 opt=0 -> HRESULT
+  | param pRetVal BSTR* flags=PARAMFLAG_FOUT, PARAMFLAG_FRETVAL
+  | func F3 memid=0x000013D0 INVOKE_PROPERTYGET FUNC_PUREVIRTUAL call=CC_STDCALL vft=248 flags=0 opt=0 -> HRESULT
+  | param pRetVal BSTR* flags=PARAMFLAG_FOUT, PARAMFLAG_FRETVAL
+  | func F4 memid=0x000013D3 INVOKE_PROPERTYGET FUNC_PUREVIRTUAL call=CC_STDCALL vft=256 flags=0 opt=0 -> HRESULT
+  | param pRetVal BSTR* flags=PARAMFLAG_FOUT, PARAMFLAG_FRETVAL
+  | func F5 memid=0x000013D6 INVOKE_PROPERTYGET FUNC_PUREVIRTUAL call=CC_STDCALL vft=264 flags=0 opt=0 -> HRESULT
+  | param pRetVal BSTR* flags=PARAMFLAG_FOUT, PARAMFLAG_FRETVAL
+  | func F6 memid=0x000013D9 INVOKE_PROPERTYGET FUNC_PUREVIRTUAL call=CC_STDCALL vft=272 flags=0 opt=0 -> HRESULT
+  | param pRetVal BSTR* flags=PARAMFLAG_FOUT, PARAMFLAG_FRETVAL
+  | func F7 memid=0x000013DC INVOKE_PROPERTYGET FUNC_PUREVIRTUAL call=CC_STDCALL vft=280 flags=0 opt=0 -> HRESULT
+  | param pRetVal BSTR* flags=PARAMFLAG_FOUT, PARAMFLAG_FRETVAL
+  | func F8 memid=0x000013DF INVOKE_PROPERTYGET FUNC_PUREVIRTUAL call=CC_STDCALL vft=288 flags=0 opt=0 -> HRESULT
+  | param pRetVal BSTR* flags=PARAMFLAG_FOUT, PARAMFLAG_FRETVAL
+  | func F9 memid=0x000013E2 INVOKE_PROPERTYGET FUNC_PUREVIRTUAL call=CC_STDCALL vft=296 flags=0 opt=0 -> HRESULT
+  | param pRetVal BSTR* flags=PARAMFLAG_FOUT, PARAMFLAG_FRETVAL
+  | func Help memid=0x000013E5 INVOKE_PROPERTYGET FUNC_PUREVIRTUAL call=CC_STDCALL vft=304 flags=0 opt=0 -> HRESULT
+  | param pRetVal BSTR* flags=PARAMFLAG_FOUT, PARAMFLAG_FRETVAL
+  | func Home memid=0x000013E8 INVOKE_PROPERTYGET FUNC_PUREVIRTUAL call=CC_STDCALL vft=312 flags=0 opt=0 -> HRESULT
+  | param pRetVal BSTR* flags=PARAMFLAG_FOUT, PARAMFLAG_FRETVAL
+  | func Insert memid=0x000013EB INVOKE_PROPERTYGET FUNC_PUREVIRTUAL call=CC_STDCALL vft=320 flags=0 opt=0 -> HRESULT
+  | param pRetVal BSTR* flags=PARAMFLAG_FOUT, PARAMFLAG_FRETVAL
+  | func Left memid=0x000013EE INVOKE_PROPERTYGET FUNC_PUREVIRTUAL call=CC_STDCALL vft=328 flags=0 opt=0 -> HRESULT
+  | param pRetVal BSTR* flags=PARAMFLAG_FOUT, PARAMFLAG_FRETVAL
+  | func LeftAlt memid=0x000013F1 INVOKE_PROPERTYGET FUNC_PUREVIRTUAL call=CC_STDCALL vft=336 flags=0 opt=0 -> HRESULT
+  | param pRetVal BSTR* flags=PARAMFLAG_FOUT, PARAMFLAG_FRETVAL
+  | func LeftControl memid=0x000013F4 INVOKE_PROPERTYGET FUNC_PUREVIRTUAL call=CC_STDCALL vft=344 flags=0 opt=0 -> HRESULT
+  | param pRetVal BSTR* flags=PARAMFLAG_FOUT, PARAMFLAG_FRETVAL
+  | func LeftShift memid=0x000013F7 INVOKE_PROPERTYGET FUNC_PUREVIRTUAL call=CC_STDCALL vft=352 flags=0 opt=0 -> HRESULT
+  | param pRetVal BSTR* flags=PARAMFLAG_FOUT, PARAMFLAG_FRETVAL
+  | func Meta memid=0x000013FA INVOKE_PROPERTYGET FUNC_PUREVIRTUAL call=CC_STDCALL vft=360 flags=0 opt=0 -> HRESULT
+  | param pRetVal BSTR* flags=PARAMFLAG_FOUT, PARAMFLAG_FRETVAL
+  | func Multiply memid=0x000013FD INVOKE_PROPERTYGET FUNC_PUREVIRTUAL call=CC_STDCALL vft=368 flags=0 opt=0 -> HRESULT
+  | param pRetVal BSTR* flags=PARAMFLAG_FOUT, PARAMFLAG_FRETVAL
+  | func Null memid=0x00001400 INVOKE_PROPERTYGET FUNC_PUREVIRTUAL call=CC_STDCALL vft=376 flags=0 opt=0 -> HRESULT
+  | param pRetVal BSTR* flags=PARAMFLAG_FOUT, PARAMFLAG_FRETVAL
+  | func NumPad0 memid=0x00001403 INVOKE_PROPERTYGET FUNC_PUREVIRTUAL call=CC_STDCALL vft=384 flags=0 opt=0 -> HRESULT
+  | param pRetVal BSTR* flags=PARAMFLAG_FOUT, PARAMFLAG_FRETVAL
+  | func NumPad1 memid=0x00001406 INVOKE_PROPERTYGET FUNC_PUREVIRTUAL call=CC_STDCALL vft=392 flags=0 opt=0 -> HRESULT
+  | param pRetVal BSTR* flags=PARAMFLAG_FOUT, PARAMFLAG_FRETVAL
+  | func NumPad2 memid=0x00001409 INVOKE_PROPERTYGET FUNC_PUREVIRTUAL call=CC_STDCALL vft=400 flags=0 opt=0 -> HRESULT
+  | param pRetVal BSTR* flags=PARAMFLAG_FOUT, PARAMFLAG_FRETVAL
+  | func NumPad3 memid=0x0000140C INVOKE_PROPERTYGET FUNC_PUREVIRTUAL call=CC_STDCALL vft=408 flags=0 opt=0 -> HRESULT
+  | param pRetVal BSTR* flags=PARAMFLAG_FOUT, PARAMFLAG_FRETVAL
+  | func NumPad4 memid=0x0000140F INVOKE_PROPERTYGET FUNC_PUREVIRTUAL call=CC_STDCALL vft=416 flags=0 opt=0 -> HRESULT
+  | param pRetVal BSTR* flags=PARAMFLAG_FOUT, PARAMFLAG_FRETVAL
+  | func NumPad5 memid=0x00001412 INVOKE_PROPERTYGET FUNC_PUREVIRTUAL call=CC_STDCALL vft=424 flags=0 opt=0 -> HRESULT
+  | param pRetVal BSTR* flags=PARAMFLAG_FOUT, PARAMFLAG_FRETVAL
+  | func NumPad6 memid=0x00001415 INVOKE_PROPERTYGET FUNC_PUREVIRTUAL call=CC_STDCALL vft=432 flags=0 opt=0 -> HRESULT
+  | param pRetVal BSTR* flags=PARAMFLAG_FOUT, PARAMFLAG_FRETVAL
+  | func NumPad7 memid=0x00001418 INVOKE_PROPERTYGET FUNC_PUREVIRTUAL call=CC_STDCALL vft=440 flags=0 opt=0 -> HRESULT
+  | param pRetVal BSTR* flags=PARAMFLAG_FOUT, PARAMFLAG_FRETVAL
+  | func NumPad8 memid=0x0000141B INVOKE_PROPERTYGET FUNC_PUREVIRTUAL call=CC_STDCALL vft=448 flags=0 opt=0 -> HRESULT
+  | param pRetVal BSTR* flags=PARAMFLAG_FOUT, PARAMFLAG_FRETVAL
+  | func NumPad9 memid=0x0000141E INVOKE_PROPERTYGET FUNC_PUREVIRTUAL call=CC_STDCALL vft=456 flags=0 opt=0 -> HRESULT
+  | param pRetVal BSTR* flags=PARAMFLAG_FOUT, PARAMFLAG_FRETVAL
+  | func PageDown memid=0x00001421 INVOKE_PROPERTYGET FUNC_PUREVIRTUAL call=CC_STDCALL vft=464 flags=0 opt=0 -> HRESULT
+  | param pRetVal BSTR* flags=PARAMFLAG_FOUT, PARAMFLAG_FRETVAL
+  | func PageUp memid=0x00001424 INVOKE_PROPERTYGET FUNC_PUREVIRTUAL call=CC_STDCALL vft=472 flags=0 opt=0 -> HRESULT
+  | param pRetVal BSTR* flags=PARAMFLAG_FOUT, PARAMFLAG_FRETVAL
+  | func Pause memid=0x00001427 INVOKE_PROPERTYGET FUNC_PUREVIRTUAL call=CC_STDCALL vft=480 flags=0 opt=0 -> HRESULT
+  | param pRetVal BSTR* flags=PARAMFLAG_FOUT, PARAMFLAG_FRETVAL
+  | func Return memid=0x0000142A INVOKE_PROPERTYGET FUNC_PUREVIRTUAL call=CC_STDCALL vft=488 flags=0 opt=0 -> HRESULT
+  | param pRetVal BSTR* flags=PARAMFLAG_FOUT, PARAMFLAG_FRETVAL
+  | func Right memid=0x0000142D INVOKE_PROPERTYGET FUNC_PUREVIRTUAL call=CC_STDCALL vft=496 flags=0 opt=0 -> HRESULT
+  | param pRetVal BSTR* flags=PARAMFLAG_FOUT, PARAMFLAG_FRETVAL
+  | func Semicolon memid=0x00001430 INVOKE_PROPERTYGET FUNC_PUREVIRTUAL call=CC_STDCALL vft=504 flags=0 opt=0 -> HRESULT
+  | param pRetVal BSTR* flags=PARAMFLAG_FOUT, PARAMFLAG_FRETVAL
+  | func Separator memid=0x00001433 INVOKE_PROPERTYGET FUNC_PUREVIRTUAL call=CC_STDCALL vft=512 flags=0 opt=0 -> HRESULT
+  | param pRetVal BSTR* flags=PARAMFLAG_FOUT, PARAMFLAG_FRETVAL
+  | func Shift memid=0x00001436 INVOKE_PROPERTYGET FUNC_PUREVIRTUAL call=CC_STDCALL vft=520 flags=0 opt=0 -> HRESULT
+  | param pRetVal BSTR* flags=PARAMFLAG_FOUT, PARAMFLAG_FRETVAL
+  | func Space memid=0x00001439 INVOKE_PROPERTYGET FUNC_PUREVIRTUAL call=CC_STDCALL vft=528 flags=0 opt=0 -> HRESULT
+  | param pRetVal BSTR* flags=PARAMFLAG_FOUT, PARAMFLAG_FRETVAL
+  | func Subtract memid=0x0000143C INVOKE_PROPERTYGET FUNC_PUREVIRTUAL call=CC_STDCALL vft=536 flags=0 opt=0 -> HRESULT
+  | param pRetVal BSTR* flags=PARAMFLAG_FOUT, PARAMFLAG_FRETVAL
+  | func Tab memid=0x0000143F INVOKE_PROPERTYGET FUNC_PUREVIRTUAL call=CC_STDCALL vft=544 flags=0 opt=0 -> HRESULT
+  | param pRetVal BSTR* flags=PARAMFLAG_FOUT, PARAMFLAG_FRETVAL
+  | func Up memid=0x00001442 INVOKE_PROPERTYGET FUNC_PUREVIRTUAL call=CC_STDCALL vft=552 flags=0 opt=0 -> HRESULT
+  | param pRetVal BSTR* flags=PARAMFLAG_FOUT, PARAMFLAG_FRETVAL
+
+TKIND_DISPATCH _List {0277FC34-FD1B-4616-BB19-C539CB44B63F} flags=TYPEFLAG_FDUAL, TYPEFLAG_FDISPATCHABLE cbVft=56 cbSize=8 align=4
+  implements IDispatch flags=0
+  func QueryInterface memid=0x60000000 INVOKE_FUNC FUNC_DISPATCH call=CC_STDCALL vft=0 flags=1 opt=0 -> VOID
+    param riid stdole.GUID* flags=PARAMFLAG_FIN
+    param ppvObj VOID** flags=PARAMFLAG_FOUT
+  func AddRef memid=0x60000001 INVOKE_FUNC FUNC_DISPATCH call=CC_STDCALL vft=4 flags=1 opt=0 -> UI4
+  func Release memid=0x60000002 INVOKE_FUNC FUNC_DISPATCH call=CC_STDCALL vft=8 flags=1 opt=0 -> UI4
+  func GetTypeInfoCount memid=0x60010000 INVOKE_FUNC FUNC_DISPATCH call=CC_STDCALL vft=12 flags=1 opt=0 -> VOID
+    param pctinfo UINT* flags=PARAMFLAG_FOUT
+  func GetTypeInfo memid=0x60010001 INVOKE_FUNC FUNC_DISPATCH call=CC_STDCALL vft=16 flags=1 opt=0 -> VOID
+    param itinfo UINT flags=PARAMFLAG_FIN
+    param lcid UI4 flags=PARAMFLAG_FIN
+    param pptinfo VOID** flags=PARAMFLAG_FOUT
+  func GetIDsOfNames memid=0x60010002 INVOKE_FUNC FUNC_DISPATCH call=CC_STDCALL vft=20 flags=1 opt=0 -> VOID
+    param riid stdole.GUID* flags=PARAMFLAG_FIN
+    param rgszNames I1** flags=PARAMFLAG_FIN
+    param cNames UINT flags=PARAMFLAG_FIN
+    param lcid UI4 flags=PARAMFLAG_FIN
+    param rgdispid I4* flags=PARAMFLAG_FOUT
+  func Invoke memid=0x60010003 INVOKE_FUNC FUNC_DISPATCH call=CC_STDCALL vft=24 flags=1 opt=0 -> VOID
+    param dispidMember I4 flags=PARAMFLAG_FIN
+    param riid stdole.GUID* flags=PARAMFLAG_FIN
+    param lcid UI4 flags=PARAMFLAG_FIN
+    param wFlags UI2 flags=PARAMFLAG_FIN
+    param pdispparams stdole.DISPPARAMS* flags=PARAMFLAG_FIN
+    param pvarResult VARIANT* flags=PARAMFLAG_FOUT
+    param pexcepinfo stdole.EXCEPINFO* flags=PARAMFLAG_FOUT
+    param puArgErr UINT* flags=PARAMFLAG_FOUT
+  func Item memid=0x00000000 INVOKE_PROPERTYGET FUNC_DISPATCH call=CC_STDCALL vft=56 flags=0 opt=0 -> VARIANT
+    param index I4 flags=PARAMFLAG_FIN
+  func Item memid=0x00000000 INVOKE_PROPERTYPUTREF FUNC_DISPATCH call=CC_STDCALL vft=64 flags=0 opt=0 -> VOID
+    param index I4 flags=PARAMFLAG_FIN
+    param ? VARIANT flags=PARAMFLAG_FIN
+  func Set memid=0x00000001 INVOKE_FUNC FUNC_DISPATCH call=CC_STDCALL vft=72 flags=0 opt=0 -> VOID
+    param index I4 flags=PARAMFLAG_FIN
+    param value VARIANT flags=PARAMFLAG_FIN
+  func Get memid=0x00000002 INVOKE_FUNC FUNC_DISPATCH call=CC_STDCALL vft=80 flags=0 opt=0 -> VARIANT
+    param index I4 flags=PARAMFLAG_FIN
+  func Count memid=0x00000076 INVOKE_PROPERTYGET FUNC_DISPATCH call=CC_STDCALL vft=88 flags=0 opt=0 -> I4
+  func First memid=0x00000159 INVOKE_FUNC FUNC_DISPATCH call=CC_STDCALL vft=96 flags=0 opt=0 -> VARIANT
+  func Last memid=0x0000016F INVOKE_FUNC FUNC_DISPATCH call=CC_STDCALL vft=104 flags=0 opt=0 -> VARIANT
+  func Add memid=0x000001DE INVOKE_FUNC FUNC_DISPATCH call=CC_STDCALL vft=112 flags=0 opt=0 -> I4
+    param value VARIANT flags=PARAMFLAG_FIN
+  func AddRange memid=0x000001E5 INVOKE_FUNC FUNC_DISPATCH call=CC_STDCALL vft=120 flags=0 opt=0 -> VOID
+    param value SAFEARRAY(VARIANT) flags=PARAMFLAG_FIN
+  func RemoveAt memid=0x000001E7 INVOKE_FUNC FUNC_DISPATCH call=CC_STDCALL vft=128 flags=0 opt=0 -> VOID
+    param index I4 flags=PARAMFLAG_FIN
+  func Insert memid=0x000001EA INVOKE_FUNC FUNC_DISPATCH call=CC_STDCALL vft=136 flags=0 opt=0 -> VOID
+    param index I4 flags=PARAMFLAG_FIN
+    param value VARIANT flags=PARAMFLAG_FIN
+  func Contains memid=0x000001EC INVOKE_FUNC FUNC_DISPATCH call=CC_STDCALL vft=144 flags=0 opt=0 -> BOOL
+    param value VARIANT flags=PARAMFLAG_FIN
+  func Values memid=0x000001F0 INVOKE_FUNC FUNC_DISPATCH call=CC_STDCALL vft=152 flags=0 opt=0 -> SAFEARRAY(VARIANT)
+  func ToExcel memid=0x00000226 INVOKE_FUNC FUNC_DISPATCH call=CC_STDCALL vft=160 flags=0 opt=0 -> Excel.Range*
+    param target VARIANT flags=PARAMFLAG_FIN, PARAMFLAG_FOPT, PARAMFLAG_FHASDEFAULT = UNKNOWN:null
+    param Title BSTR flags=PARAMFLAG_FIN, PARAMFLAG_FOPT, PARAMFLAG_FHASDEFAULT = BSTR:null
+    param clear BOOL flags=PARAMFLAG_FIN, PARAMFLAG_FOPT, PARAMFLAG_FHASDEFAULT = BOOL:False
+  func Sort memid=0x00000258 INVOKE_FUNC FUNC_DISPATCH call=CC_STDCALL vft=168 flags=0 opt=0 -> Selenium._List*
+  func Distinct memid=0x00000260 INVOKE_FUNC FUNC_DISPATCH call=CC_STDCALL vft=176 flags=0 opt=0 -> Selenium._List*
+    param ignoreCase BOOL flags=PARAMFLAG_FIN, PARAMFLAG_FOPT, PARAMFLAG_FHASDEFAULT = BOOL:False
+  func _NewEnum memid=0xFFFFFFFC INVOKE_FUNC FUNC_DISPATCH call=CC_STDCALL vft=184 flags=0 opt=0 -> stdole.IEnumVARIANT*
+  | TKIND_INTERFACE _List {0277FC34-FD1B-4616-BB19-C539CB44B63F} flags=TYPEFLAG_FDUAL, TYPEFLAG_FOLEAUTOMATION, TYPEFLAG_FDISPATCHABLE cbVft=192 cbSize=8 align=4
+  | implements IDispatch flags=0
+  | func Item memid=0x00000000 INVOKE_PROPERTYGET FUNC_PUREVIRTUAL call=CC_STDCALL vft=56 flags=0 opt=0 -> HRESULT
+  | param index I4 flags=PARAMFLAG_FIN
+  | param pRetVal VARIANT* flags=PARAMFLAG_FOUT, PARAMFLAG_FRETVAL
+  | func Item memid=0x00000000 INVOKE_PROPERTYPUTREF FUNC_PUREVIRTUAL call=CC_STDCALL vft=64 flags=0 opt=0 -> HRESULT
+  | param index I4 flags=PARAMFLAG_FIN
+  | param pRetVal VARIANT flags=PARAMFLAG_FIN
+  | func Set memid=0x00000001 INVOKE_FUNC FUNC_PUREVIRTUAL call=CC_STDCALL vft=72 flags=0 opt=0 -> HRESULT
+  | param index I4 flags=PARAMFLAG_FIN
+  | param value VARIANT flags=PARAMFLAG_FIN
+  | func Get memid=0x00000002 INVOKE_FUNC FUNC_PUREVIRTUAL call=CC_STDCALL vft=80 flags=0 opt=0 -> HRESULT
+  | param index I4 flags=PARAMFLAG_FIN
+  | param pRetVal VARIANT* flags=PARAMFLAG_FOUT, PARAMFLAG_FRETVAL
+  | func Count memid=0x00000076 INVOKE_PROPERTYGET FUNC_PUREVIRTUAL call=CC_STDCALL vft=88 flags=0 opt=0 -> HRESULT
+  | param pRetVal I4* flags=PARAMFLAG_FOUT, PARAMFLAG_FRETVAL
+  | func First memid=0x00000159 INVOKE_FUNC FUNC_PUREVIRTUAL call=CC_STDCALL vft=96 flags=0 opt=0 -> HRESULT
+  | param pRetVal VARIANT* flags=PARAMFLAG_FOUT, PARAMFLAG_FRETVAL
+  | func Last memid=0x0000016F INVOKE_FUNC FUNC_PUREVIRTUAL call=CC_STDCALL vft=104 flags=0 opt=0 -> HRESULT
+  | param pRetVal VARIANT* flags=PARAMFLAG_FOUT, PARAMFLAG_FRETVAL
+  | func Add memid=0x000001DE INVOKE_FUNC FUNC_PUREVIRTUAL call=CC_STDCALL vft=112 flags=0 opt=0 -> HRESULT
+  | param value VARIANT flags=PARAMFLAG_FIN
+  | param pRetVal I4* flags=PARAMFLAG_FOUT, PARAMFLAG_FRETVAL
+  | func AddRange memid=0x000001E5 INVOKE_FUNC FUNC_PUREVIRTUAL call=CC_STDCALL vft=120 flags=0 opt=0 -> HRESULT
+  | param value SAFEARRAY(VARIANT) flags=PARAMFLAG_FIN
+  | func RemoveAt memid=0x000001E7 INVOKE_FUNC FUNC_PUREVIRTUAL call=CC_STDCALL vft=128 flags=0 opt=0 -> HRESULT
+  | param index I4 flags=PARAMFLAG_FIN
+  | func Insert memid=0x000001EA INVOKE_FUNC FUNC_PUREVIRTUAL call=CC_STDCALL vft=136 flags=0 opt=0 -> HRESULT
+  | param index I4 flags=PARAMFLAG_FIN
+  | param value VARIANT flags=PARAMFLAG_FIN
+  | func Contains memid=0x000001EC INVOKE_FUNC FUNC_PUREVIRTUAL call=CC_STDCALL vft=144 flags=0 opt=0 -> HRESULT
+  | param value VARIANT flags=PARAMFLAG_FIN
+  | param pRetVal BOOL* flags=PARAMFLAG_FOUT, PARAMFLAG_FRETVAL
+  | func Values memid=0x000001F0 INVOKE_FUNC FUNC_PUREVIRTUAL call=CC_STDCALL vft=152 flags=0 opt=0 -> HRESULT
+  | param pRetVal SAFEARRAY(VARIANT)* flags=PARAMFLAG_FOUT, PARAMFLAG_FRETVAL
+  | func ToExcel memid=0x00000226 INVOKE_FUNC FUNC_PUREVIRTUAL call=CC_STDCALL vft=160 flags=0 opt=0 -> HRESULT
+  | param target VARIANT flags=PARAMFLAG_FIN, PARAMFLAG_FOPT, PARAMFLAG_FHASDEFAULT = UNKNOWN:null
+  | param Title BSTR flags=PARAMFLAG_FIN, PARAMFLAG_FOPT, PARAMFLAG_FHASDEFAULT = BSTR:null
+  | param clear BOOL flags=PARAMFLAG_FIN, PARAMFLAG_FOPT, PARAMFLAG_FHASDEFAULT = BOOL:False
+  | param pRetVal Excel.Range** flags=PARAMFLAG_FOUT, PARAMFLAG_FRETVAL
+  | func Sort memid=0x00000258 INVOKE_FUNC FUNC_PUREVIRTUAL call=CC_STDCALL vft=168 flags=0 opt=0 -> HRESULT
+  | param pRetVal Selenium._List** flags=PARAMFLAG_FOUT, PARAMFLAG_FRETVAL
+  | func Distinct memid=0x00000260 INVOKE_FUNC FUNC_PUREVIRTUAL call=CC_STDCALL vft=176 flags=0 opt=0 -> HRESULT
+  | param ignoreCase BOOL flags=PARAMFLAG_FIN, PARAMFLAG_FOPT, PARAMFLAG_FHASDEFAULT = BOOL:False
+  | param pRetVal Selenium._List** flags=PARAMFLAG_FOUT, PARAMFLAG_FRETVAL
+  | func _NewEnum memid=0xFFFFFFFC INVOKE_FUNC FUNC_PUREVIRTUAL call=CC_STDCALL vft=184 flags=0 opt=0 -> HRESULT
+  | param pRetVal stdole.IEnumVARIANT** flags=PARAMFLAG_FOUT, PARAMFLAG_FRETVAL
+
+TKIND_DISPATCH _Manage {0277FC34-FD1B-4616-BB19-11660D7615B7} flags=TYPEFLAG_FDISPATCHABLE cbVft=56 cbSize=8 align=4
+  implements IDispatch flags=0
+  func StorageLocal memid=0x0000002B INVOKE_PROPERTYGET FUNC_DISPATCH call=CC_STDCALL vft=0 flags=0 opt=0 -> Selenium._Storage*
+  func StorageSession memid=0x0000002C INVOKE_PROPERTYGET FUNC_DISPATCH call=CC_STDCALL vft=0 flags=0 opt=0 -> Selenium._Storage*
+  func Location memid=0x00000037 INVOKE_FUNC FUNC_DISPATCH call=CC_STDCALL vft=0 flags=0 opt=0 -> Selenium._Dictionary*
+  func SetLocation memid=0x00000038 INVOKE_FUNC FUNC_DISPATCH call=CC_STDCALL vft=0 flags=0 opt=0 -> VOID
+    param latitude R8 flags=PARAMFLAG_FIN
+    param longitude R8 flags=PARAMFLAG_FIN
+    param altitude R8 flags=PARAMFLAG_FIN
+  func Cookies memid=0x00000045 INVOKE_PROPERTYGET FUNC_DISPATCH call=CC_STDCALL vft=0 flags=0 opt=0 -> Selenium._Cookies*
+  func AddCookie memid=0x00000048 INVOKE_FUNC FUNC_DISPATCH call=CC_STDCALL vft=0 flags=0 opt=0 -> VOID
+    param name BSTR flags=PARAMFLAG_FIN
+    param value BSTR flags=PARAMFLAG_FIN
+    param Domain BSTR flags=PARAMFLAG_FIN, PARAMFLAG_FOPT, PARAMFLAG_FHASDEFAULT = BSTR:null
+    param path BSTR flags=PARAMFLAG_FIN, PARAMFLAG_FOPT, PARAMFLAG_FHASDEFAULT = BSTR:null
+    param Expiry BSTR flags=PARAMFLAG_FIN, PARAMFLAG_FOPT, PARAMFLAG_FHASDEFAULT = BSTR:null
+    param Secure BOOL flags=PARAMFLAG_FIN, PARAMFLAG_FOPT, PARAMFLAG_FHASDEFAULT = BOOL:False
+    param httpOnly BOOL flags=PARAMFLAG_FIN, PARAMFLAG_FOPT, PARAMFLAG_FHASDEFAULT = BOOL:False
+  func DeleteAllCookies memid=0x0000004B INVOKE_FUNC FUNC_DISPATCH call=CC_STDCALL vft=0 flags=0 opt=0 -> VOID
+  func DeleteCookieByName memid=0x0000004F INVOKE_FUNC FUNC_DISPATCH call=CC_STDCALL vft=0 flags=0 opt=0 -> VOID
+    param name BSTR flags=PARAMFLAG_FIN
+  func FindCookieByName memid=0x00000052 INVOKE_FUNC FUNC_DISPATCH call=CC_STDCALL vft=0 flags=0 opt=0 -> Selenium._Cookie*
+    param name BSTR flags=PARAMFLAG_FIN
+  func Capabilities memid=0x00000065 INVOKE_PROPERTYGET FUNC_DISPATCH call=CC_STDCALL vft=0 flags=0 opt=0 -> Selenium._Dictionary*
+
+TKIND_DISPATCH _Mouse {0277FC34-FD1B-4616-BB19-63F894CA99E9} flags=TYPEFLAG_FDISPATCHABLE cbVft=56 cbSize=8 align=4
+  implements IDispatch flags=0
+  func Click memid=0x000000E7 INVOKE_FUNC FUNC_DISPATCH call=CC_STDCALL vft=0 flags=0 opt=0 -> Selenium._Mouse*
+    param button I2 flags=PARAMFLAG_FIN, PARAMFLAG_FOPT, PARAMFLAG_FHASDEFAULT = I2:0
+  func ClickDouble memid=0x000000EA INVOKE_FUNC FUNC_DISPATCH call=CC_STDCALL vft=0 flags=0 opt=0 -> Selenium._Mouse*
+  func ClickAndHold memid=0x000000ED INVOKE_FUNC FUNC_DISPATCH call=CC_STDCALL vft=0 flags=0 opt=0 -> Selenium._Mouse*
+    param button I2 flags=PARAMFLAG_FIN, PARAMFLAG_FOPT, PARAMFLAG_FHASDEFAULT = I2:0
+  func Release memid=0x000000EF INVOKE_FUNC FUNC_DISPATCH call=CC_STDCALL vft=0 flags=0 opt=0 -> Selenium._Mouse*
+    param button I2 flags=PARAMFLAG_FIN, PARAMFLAG_FOPT, PARAMFLAG_FHASDEFAULT = I2:0
+  func MoveTo memid=0x000000F3 INVOKE_FUNC FUNC_DISPATCH call=CC_STDCALL vft=0 flags=0 opt=0 -> Selenium._Mouse*
+    param element Selenium._WebElement* flags=PARAMFLAG_FIN
+    param xoffset I4 flags=PARAMFLAG_FIN, PARAMFLAG_FOPT, PARAMFLAG_FHASDEFAULT = I4:0
+    param yoffset I4 flags=PARAMFLAG_FIN, PARAMFLAG_FOPT, PARAMFLAG_FHASDEFAULT = I4:0
+
+TKIND_DISPATCH _PdfFile {0277FC34-FD1B-4616-BB19-F2A56C3A68D4} flags=TYPEFLAG_FDISPATCHABLE cbVft=56 cbSize=8 align=4
+  implements IDispatch flags=0
+  func AddImage memid=0x00000197 INVOKE_FUNC FUNC_DISPATCH call=CC_STDCALL vft=0 flags=0 opt=0 -> VOID
+    param Image Selenium._Image* flags=PARAMFLAG_FIN
+    param autoDispose BOOL flags=PARAMFLAG_FIN, PARAMFLAG_FOPT, PARAMFLAG_FHASDEFAULT = BOOL:True
+  func AddPage memid=0x0000019C INVOKE_FUNC FUNC_DISPATCH call=CC_STDCALL vft=0 flags=0 opt=0 -> VOID
+  func AddBookmark memid=0x000001A0 INVOKE_FUNC FUNC_DISPATCH call=CC_STDCALL vft=0 flags=0 opt=0 -> VOID
+    param name BSTR flags=PARAMFLAG_FIN
+  func AddSpace memid=0x000001A4 INVOKE_FUNC FUNC_DISPATCH call=CC_STDCALL vft=0 flags=0 opt=0 -> VOID
+    param Size I4 flags=PARAMFLAG_FIN
+  func AddLink memid=0x000001B0 INVOKE_FUNC FUNC_DISPATCH call=CC_STDCALL vft=0 flags=0 opt=0 -> VOID
+    param link BSTR flags=PARAMFLAG_FIN
+    param text BSTR flags=PARAMFLAG_FIN, PARAMFLAG_FOPT, PARAMFLAG_FHASDEFAULT = BSTR:null
+    param Size I4 flags=PARAMFLAG_FIN, PARAMFLAG_FOPT, PARAMFLAG_FHASDEFAULT = I4:10
+  func AddText memid=0x000001B5 INVOKE_FUNC FUNC_DISPATCH call=CC_STDCALL vft=0 flags=0 opt=0 -> VOID
+    param text BSTR flags=PARAMFLAG_FIN
+    param Size I2 flags=PARAMFLAG_FIN, PARAMFLAG_FOPT, PARAMFLAG_FHASDEFAULT = I2:10
+    param bold BOOL flags=PARAMFLAG_FIN, PARAMFLAG_FOPT, PARAMFLAG_FHASDEFAULT = BOOL:False
+    param italic BOOL flags=PARAMFLAG_FIN, PARAMFLAG_FOPT, PARAMFLAG_FHASDEFAULT = BOOL:False
+    param color BSTR flags=PARAMFLAG_FIN, PARAMFLAG_FOPT, PARAMFLAG_FHASDEFAULT = BSTR:null
+  func AddTextCenter memid=0x000001B8 INVOKE_FUNC FUNC_DISPATCH call=CC_STDCALL vft=0 flags=0 opt=0 -> VOID
+    param text BSTR flags=PARAMFLAG_FIN
+    param Size I2 flags=PARAMFLAG_FIN, PARAMFLAG_FOPT, PARAMFLAG_FHASDEFAULT = I2:10
+    param bold BOOL flags=PARAMFLAG_FIN, PARAMFLAG_FOPT, PARAMFLAG_FHASDEFAULT = BOOL:False
+    param italic BOOL flags=PARAMFLAG_FIN, PARAMFLAG_FOPT, PARAMFLAG_FHASDEFAULT = BOOL:False
+    param color BSTR flags=PARAMFLAG_FIN, PARAMFLAG_FOPT, PARAMFLAG_FHASDEFAULT = BSTR:null
+  func AddTitle memid=0x000001CC INVOKE_FUNC FUNC_DISPATCH call=CC_STDCALL vft=0 flags=0 opt=0 -> VOID
+    param text BSTR flags=PARAMFLAG_FIN
+    param Size I2 flags=PARAMFLAG_FIN, PARAMFLAG_FOPT, PARAMFLAG_FHASDEFAULT = I2:11
+    param bold BOOL flags=PARAMFLAG_FIN, PARAMFLAG_FOPT, PARAMFLAG_FHASDEFAULT = BOOL:True
+    param italic BOOL flags=PARAMFLAG_FIN, PARAMFLAG_FOPT, PARAMFLAG_FHASDEFAULT = BOOL:False
+  func SaveAs memid=0x000001D1 INVOKE_FUNC FUNC_DISPATCH call=CC_STDCALL vft=0 flags=0 opt=0 -> VOID
+    param filePath BSTR flags=PARAMFLAG_FIN
+  func SetMargins memid=0x000001D6 INVOKE_FUNC FUNC_DISPATCH call=CC_STDCALL vft=0 flags=0 opt=0 -> VOID
+    param Left I4 flags=PARAMFLAG_FIN
+    param Right I4 flags=PARAMFLAG_FIN
+    param top I4 flags=PARAMFLAG_FIN
+    param bottom I4 flags=PARAMFLAG_FIN
+    param metric BSTR flags=PARAMFLAG_FIN, PARAMFLAG_FOPT, PARAMFLAG_FHASDEFAULT = BSTR:"in"
+  func SetPageSize memid=0x000001DE INVOKE_FUNC FUNC_DISPATCH call=CC_STDCALL vft=0 flags=0 opt=0 -> VOID
+    param Width I4 flags=PARAMFLAG_FIN
+    param heigth I4 flags=PARAMFLAG_FIN
+    param metric BSTR flags=PARAMFLAG_FIN, PARAMFLAG_FOPT, PARAMFLAG_FHASDEFAULT = BSTR:"in"
+  func Dispose memid=0x0000270F INVOKE_FUNC FUNC_DISPATCH call=CC_STDCALL vft=0 flags=0 opt=0 -> VOID
+
+TKIND_DISPATCH _Point {0277FC34-FD1B-4616-BB19-ACE280CD7780} flags=TYPEFLAG_FDISPATCHABLE cbVft=56 cbSize=8 align=4
+  implements IDispatch flags=0
+  func X memid=0x0000002B INVOKE_PROPERTYGET FUNC_DISPATCH call=CC_STDCALL vft=0 flags=0 opt=0 -> I4
+  func Y memid=0x0000002D INVOKE_PROPERTYGET FUNC_DISPATCH call=CC_STDCALL vft=0 flags=0 opt=0 -> I4
+
+TKIND_DISPATCH _Proxy {0277FC34-FD1B-4616-BB19-D0E30A5D0697} flags=TYPEFLAG_FDISPATCHABLE cbVft=56 cbSize=8 align=4
+  implements IDispatch flags=0
+  func SetAutoConfigure memid=0x00000267 INVOKE_FUNC FUNC_DISPATCH call=CC_STDCALL vft=0 flags=0 opt=0 -> VOID
+    param url BSTR flags=PARAMFLAG_FIN
+  func SetAutodetect memid=0x00000269 INVOKE_FUNC FUNC_DISPATCH call=CC_STDCALL vft=0 flags=0 opt=0 -> VOID
+  func SetFTPProxy memid=0x0000026C INVOKE_FUNC FUNC_DISPATCH call=CC_STDCALL vft=0 flags=0 opt=0 -> VOID
+    param value BSTR flags=PARAMFLAG_FIN
+  func SetHttpProxy memid=0x0000026E INVOKE_FUNC FUNC_DISPATCH call=CC_STDCALL vft=0 flags=0 opt=0 -> VOID
+    param value BSTR flags=PARAMFLAG_FIN
+  func SetSocksProxy memid=0x00000271 INVOKE_FUNC FUNC_DISPATCH call=CC_STDCALL vft=0 flags=0 opt=0 -> VOID
+    param value BSTR flags=PARAMFLAG_FIN
+    param username BSTR flags=PARAMFLAG_FIN, PARAMFLAG_FOPT, PARAMFLAG_FHASDEFAULT = BSTR:null
+    param password BSTR flags=PARAMFLAG_FIN, PARAMFLAG_FOPT, PARAMFLAG_FHASDEFAULT = BSTR:null
+  func SetSSLProxy memid=0x00000274 INVOKE_FUNC FUNC_DISPATCH call=CC_STDCALL vft=0 flags=0 opt=0 -> VOID
+    param value BSTR flags=PARAMFLAG_FIN
+  func _NewEnum memid=0xFFFFFFFC INVOKE_FUNC FUNC_DISPATCH call=CC_STDCALL vft=0 flags=0 opt=0 -> stdole.IEnumVARIANT*
+
+TKIND_DISPATCH _SelectElement {0277FC34-FD1B-4616-BB19-4CE442A16502} flags=TYPEFLAG_FDISPATCHABLE cbVft=56 cbSize=8 align=4
+  implements IDispatch flags=0
+  func IsMultiple memid=0x00000191 INVOKE_PROPERTYGET FUNC_DISPATCH call=CC_STDCALL vft=0 flags=0 opt=0 -> BOOL
+  func Options memid=0x00000194 INVOKE_PROPERTYGET FUNC_DISPATCH call=CC_STDCALL vft=0 flags=0 opt=0 -> Selenium._WebElements*
+  func SelectedOption memid=0x00000198 INVOKE_PROPERTYGET FUNC_DISPATCH call=CC_STDCALL vft=0 flags=0 opt=0 -> Selenium._WebElement*
+  func AllSelectedOptions memid=0x0000019B INVOKE_PROPERTYGET FUNC_DISPATCH call=CC_STDCALL vft=0 flags=0 opt=0 -> Selenium._WebElements*
+  func SelectByIndex memid=0x0000019D INVOKE_FUNC FUNC_DISPATCH call=CC_STDCALL vft=0 flags=0 opt=0 -> VOID
+    param index I4 flags=PARAMFLAG_FIN
+  func SelectByText memid=0x000001A0 INVOKE_FUNC FUNC_DISPATCH call=CC_STDCALL vft=0 flags=0 opt=0 -> VOID
+    param text BSTR flags=PARAMFLAG_FIN
+  func SelectByValue memid=0x000001A2 INVOKE_FUNC FUNC_DISPATCH call=CC_STDCALL vft=0 flags=0 opt=0 -> VOID
+    param value BSTR flags=PARAMFLAG_FIN
+  func DeselectAll memid=0x000001A5 INVOKE_FUNC FUNC_DISPATCH call=CC_STDCALL vft=0 flags=0 opt=0 -> VOID
+  func DeselectByIndex memid=0x000001A7 INVOKE_FUNC FUNC_DISPATCH call=CC_STDCALL vft=0 flags=0 opt=0 -> VOID
+    param index I4 flags=PARAMFLAG_FIN
+  func DeselectByText memid=0x000001A9 INVOKE_FUNC FUNC_DISPATCH call=CC_STDCALL vft=0 flags=0 opt=0 -> VOID
+    param text BSTR flags=PARAMFLAG_FIN
+  func DeselectByValue memid=0x000001AB INVOKE_FUNC FUNC_DISPATCH call=CC_STDCALL vft=0 flags=0 opt=0 -> VOID
+    param value BSTR flags=PARAMFLAG_FIN
+
+TKIND_DISPATCH _Size {0277FC34-FD1B-4616-BB19-7E2EBB6C82E9} flags=TYPEFLAG_FDISPATCHABLE cbVft=56 cbSize=8 align=4
+  implements IDispatch flags=0
+  func Width memid=0x0000002B INVOKE_PROPERTYGET FUNC_DISPATCH call=CC_STDCALL vft=0 flags=0 opt=0 -> I4
+  func Height memid=0x0000002D INVOKE_PROPERTYGET FUNC_DISPATCH call=CC_STDCALL vft=0 flags=0 opt=0 -> I4
+
+TKIND_DISPATCH _Storage {0277FC34-FD1B-4616-BB19-C6F450B6EE52} flags=TYPEFLAG_FDISPATCHABLE cbVft=56 cbSize=8 align=4
+  implements IDispatch flags=0
+  func Item memid=0x00000000 INVOKE_PROPERTYGET FUNC_DISPATCH call=CC_STDCALL vft=0 flags=0 opt=0 -> BSTR
+    param key BSTR flags=PARAMFLAG_FIN
+  func Item memid=0x00000000 INVOKE_PROPERTYPUT FUNC_DISPATCH call=CC_STDCALL vft=0 flags=0 opt=0 -> VOID
+    param key BSTR flags=PARAMFLAG_FIN
+    param ? BSTR flags=PARAMFLAG_FIN
+  func Count memid=0x00000080 INVOKE_FUNC FUNC_DISPATCH call=CC_STDCALL vft=0 flags=0 opt=0 -> I4
+  func Keys memid=0x000002C1 INVOKE_FUNC FUNC_DISPATCH call=CC_STDCALL vft=0 flags=0 opt=0 -> Selenium._List*
+  func clear memid=0x000002C5 INVOKE_FUNC FUNC_DISPATCH call=CC_STDCALL vft=0 flags=0 opt=0 -> VOID
+  func Remove memid=0x000002C9 INVOKE_FUNC FUNC_DISPATCH call=CC_STDCALL vft=0 flags=0 opt=0 -> VOID
+    param key BSTR flags=PARAMFLAG_FIN
+
+TKIND_DISPATCH _Table {0277FC34-FD1B-4616-BB19-B825A6BF9610} flags=TYPEFLAG_FDUAL, TYPEFLAG_FDISPATCHABLE cbVft=56 cbSize=8 align=4
+  implements IDispatch flags=0
+  func QueryInterface memid=0x60000000 INVOKE_FUNC FUNC_DISPATCH call=CC_STDCALL vft=0 flags=1 opt=0 -> VOID
+    param riid stdole.GUID* flags=PARAMFLAG_FIN
+    param ppvObj VOID** flags=PARAMFLAG_FOUT
+  func AddRef memid=0x60000001 INVOKE_FUNC FUNC_DISPATCH call=CC_STDCALL vft=4 flags=1 opt=0 -> UI4
+  func Release memid=0x60000002 INVOKE_FUNC FUNC_DISPATCH call=CC_STDCALL vft=8 flags=1 opt=0 -> UI4
+  func GetTypeInfoCount memid=0x60010000 INVOKE_FUNC FUNC_DISPATCH call=CC_STDCALL vft=12 flags=1 opt=0 -> VOID
+    param pctinfo UINT* flags=PARAMFLAG_FOUT
+  func GetTypeInfo memid=0x60010001 INVOKE_FUNC FUNC_DISPATCH call=CC_STDCALL vft=16 flags=1 opt=0 -> VOID
+    param itinfo UINT flags=PARAMFLAG_FIN
+    param lcid UI4 flags=PARAMFLAG_FIN
+    param pptinfo VOID** flags=PARAMFLAG_FOUT
+  func GetIDsOfNames memid=0x60010002 INVOKE_FUNC FUNC_DISPATCH call=CC_STDCALL vft=20 flags=1 opt=0 -> VOID
+    param riid stdole.GUID* flags=PARAMFLAG_FIN
+    param rgszNames I1** flags=PARAMFLAG_FIN
+    param cNames UINT flags=PARAMFLAG_FIN
+    param lcid UI4 flags=PARAMFLAG_FIN
+    param rgdispid I4* flags=PARAMFLAG_FOUT
+  func Invoke memid=0x60010003 INVOKE_FUNC FUNC_DISPATCH call=CC_STDCALL vft=24 flags=1 opt=0 -> VOID
+    param dispidMember I4 flags=PARAMFLAG_FIN
+    param riid stdole.GUID* flags=PARAMFLAG_FIN
+    param lcid UI4 flags=PARAMFLAG_FIN
+    param wFlags UI2 flags=PARAMFLAG_FIN
+    param pdispparams stdole.DISPPARAMS* flags=PARAMFLAG_FIN
+    param pvarResult VARIANT* flags=PARAMFLAG_FOUT
+    param pexcepinfo stdole.EXCEPINFO* flags=PARAMFLAG_FOUT
+    param puArgErr UINT* flags=PARAMFLAG_FOUT
+  func Item memid=0x00000000 INVOKE_PROPERTYGET FUNC_DISPATCH call=CC_STDCALL vft=56 flags=0 opt=0 -> VARIANT
+    param index I4 flags=PARAMFLAG_FIN
+  func Count memid=0x00000080 INVOKE_PROPERTYGET FUNC_DISPATCH call=CC_STDCALL vft=64 flags=0 opt=0 -> I4
+  func From memid=0x0000203D INVOKE_FUNC FUNC_DISPATCH call=CC_STDCALL vft=72 flags=0 opt=0 -> Selenium._Table*
+    param sourceExcel VARIANT flags=PARAMFLAG_FIN
+    param hasHeaders BOOL flags=PARAMFLAG_FIN, PARAMFLAG_FOPT, PARAMFLAG_FHASDEFAULT = BOOL:True
+  func Where memid=0x0000209A INVOKE_FUNC FUNC_DISPATCH call=CC_STDCALL vft=80 flags=0 opt=0 -> Selenium._Table*
+    param expression BSTR flags=PARAMFLAG_FIN
+    param sortBy BSTR flags=PARAMFLAG_FIN, PARAMFLAG_FOPT, PARAMFLAG_FHASDEFAULT = BSTR:null
+  func Values memid=0x00002374 INVOKE_FUNC FUNC_DISPATCH call=CC_STDCALL vft=88 flags=0 opt=0 -> SAFEARRAY(VARIANT)
+  func ToExcel memid=0x00000226 INVOKE_FUNC FUNC_DISPATCH call=CC_STDCALL vft=96 flags=0 opt=0 -> VOID
+    param target VARIANT flags=PARAMFLAG_FIN, PARAMFLAG_FOPT, PARAMFLAG_FHASDEFAULT = UNKNOWN:null
+    param clear BOOL flags=PARAMFLAG_FIN, PARAMFLAG_FOPT, PARAMFLAG_FHASDEFAULT = BOOL:False
+  func Dispose memid=0x0000270F INVOKE_FUNC FUNC_DISPATCH call=CC_STDCALL vft=104 flags=0 opt=0 -> VOID
+  func _NewEnum memid=0xFFFFFFFC INVOKE_FUNC FUNC_DISPATCH call=CC_STDCALL vft=112 flags=0 opt=0 -> stdole.IEnumVARIANT*
+  | TKIND_INTERFACE _Table {0277FC34-FD1B-4616-BB19-B825A6BF9610} flags=TYPEFLAG_FDUAL, TYPEFLAG_FOLEAUTOMATION, TYPEFLAG_FDISPATCHABLE cbVft=120 cbSize=8 align=4
+  | implements IDispatch flags=0
+  | func Item memid=0x00000000 INVOKE_PROPERTYGET FUNC_PUREVIRTUAL call=CC_STDCALL vft=56 flags=0 opt=0 -> HRESULT
+  | param index I4 flags=PARAMFLAG_FIN
+  | param pRetVal VARIANT* flags=PARAMFLAG_FOUT, PARAMFLAG_FRETVAL
+  | func Count memid=0x00000080 INVOKE_PROPERTYGET FUNC_PUREVIRTUAL call=CC_STDCALL vft=64 flags=0 opt=0 -> HRESULT
+  | param pRetVal I4* flags=PARAMFLAG_FOUT, PARAMFLAG_FRETVAL
+  | func From memid=0x0000203D INVOKE_FUNC FUNC_PUREVIRTUAL call=CC_STDCALL vft=72 flags=0 opt=0 -> HRESULT
+  | param sourceExcel VARIANT flags=PARAMFLAG_FIN
+  | param hasHeaders BOOL flags=PARAMFLAG_FIN, PARAMFLAG_FOPT, PARAMFLAG_FHASDEFAULT = BOOL:True
+  | param pRetVal Selenium._Table** flags=PARAMFLAG_FOUT, PARAMFLAG_FRETVAL
+  | func Where memid=0x0000209A INVOKE_FUNC FUNC_PUREVIRTUAL call=CC_STDCALL vft=80 flags=0 opt=0 -> HRESULT
+  | param expression BSTR flags=PARAMFLAG_FIN
+  | param sortBy BSTR flags=PARAMFLAG_FIN, PARAMFLAG_FOPT, PARAMFLAG_FHASDEFAULT = BSTR:null
+  | param pRetVal Selenium._Table** flags=PARAMFLAG_FOUT, PARAMFLAG_FRETVAL
+  | func Values memid=0x00002374 INVOKE_FUNC FUNC_PUREVIRTUAL call=CC_STDCALL vft=88 flags=0 opt=0 -> HRESULT
+  | param pRetVal SAFEARRAY(VARIANT)* flags=PARAMFLAG_FOUT, PARAMFLAG_FRETVAL
+  | func ToExcel memid=0x00000226 INVOKE_FUNC FUNC_PUREVIRTUAL call=CC_STDCALL vft=96 flags=0 opt=0 -> HRESULT
+  | param target VARIANT flags=PARAMFLAG_FIN, PARAMFLAG_FOPT, PARAMFLAG_FHASDEFAULT = UNKNOWN:null
+  | param clear BOOL flags=PARAMFLAG_FIN, PARAMFLAG_FOPT, PARAMFLAG_FHASDEFAULT = BOOL:False
+  | func Dispose memid=0x0000270F INVOKE_FUNC FUNC_PUREVIRTUAL call=CC_STDCALL vft=104 flags=0 opt=0 -> HRESULT
+  | func _NewEnum memid=0xFFFFFFFC INVOKE_FUNC FUNC_PUREVIRTUAL call=CC_STDCALL vft=112 flags=0 opt=0 -> HRESULT
+  | param pRetVal stdole.IEnumVARIANT** flags=PARAMFLAG_FOUT, PARAMFLAG_FRETVAL
+
+TKIND_DISPATCH _TableElement {0277FC34-FD1B-4616-BB19-BE15C121F199} flags=TYPEFLAG_FDISPATCHABLE cbVft=56 cbSize=8 align=4
+  implements IDispatch flags=0
+  func Data memid=0x0000032A INVOKE_FUNC FUNC_DISPATCH call=CC_STDCALL vft=0 flags=0 opt=0 -> SAFEARRAY(VARIANT)
+    param firstRowsToSkip I4 flags=PARAMFLAG_FIN, PARAMFLAG_FOPT, PARAMFLAG_FHASDEFAULT = I4:0
+    param lastRowsToSkip I4 flags=PARAMFLAG_FIN, PARAMFLAG_FOPT, PARAMFLAG_FHASDEFAULT = I4:0
+    param map BSTR flags=PARAMFLAG_FIN, PARAMFLAG_FOPT, PARAMFLAG_FHASDEFAULT = BSTR:null
+  func ToExcel memid=0x0000032C INVOKE_FUNC FUNC_DISPATCH call=CC_STDCALL vft=0 flags=0 opt=0 -> VOID
+    param target VARIANT flags=PARAMFLAG_FIN, PARAMFLAG_FOPT, PARAMFLAG_FHASDEFAULT = UNKNOWN:null
+    param clear BOOL flags=PARAMFLAG_FIN, PARAMFLAG_FOPT, PARAMFLAG_FHASDEFAULT = BOOL:False
+    param firstRowsToSkip I4 flags=PARAMFLAG_FIN, PARAMFLAG_FOPT, PARAMFLAG_FHASDEFAULT = I4:0
+    param lastRowsToSkip I4 flags=PARAMFLAG_FIN, PARAMFLAG_FOPT, PARAMFLAG_FHASDEFAULT = I4:0
+    param map BSTR flags=PARAMFLAG_FIN, PARAMFLAG_FOPT, PARAMFLAG_FHASDEFAULT = BSTR:null
+
+TKIND_DISPATCH _TableRow {0277FC34-FD1B-4616-BB19-0B61E370369D} flags=TYPEFLAG_FDUAL, TYPEFLAG_FDISPATCHABLE cbVft=56 cbSize=8 align=4
+  implements IDispatch flags=0
+  func QueryInterface memid=0x60000000 INVOKE_FUNC FUNC_DISPATCH call=CC_STDCALL vft=0 flags=1 opt=0 -> VOID
+    param riid stdole.GUID* flags=PARAMFLAG_FIN
+    param ppvObj VOID** flags=PARAMFLAG_FOUT
+  func AddRef memid=0x60000001 INVOKE_FUNC FUNC_DISPATCH call=CC_STDCALL vft=4 flags=1 opt=0 -> UI4
+  func Release memid=0x60000002 INVOKE_FUNC FUNC_DISPATCH call=CC_STDCALL vft=8 flags=1 opt=0 -> UI4
+  func GetTypeInfoCount memid=0x60010000 INVOKE_FUNC FUNC_DISPATCH call=CC_STDCALL vft=12 flags=1 opt=0 -> VOID
+    param pctinfo UINT* flags=PARAMFLAG_FOUT
+  func GetTypeInfo memid=0x60010001 INVOKE_FUNC FUNC_DISPATCH call=CC_STDCALL vft=16 flags=1 opt=0 -> VOID
+    param itinfo UINT flags=PARAMFLAG_FIN
+    param lcid UI4 flags=PARAMFLAG_FIN
+    param pptinfo VOID** flags=PARAMFLAG_FOUT
+  func GetIDsOfNames memid=0x60010002 INVOKE_FUNC FUNC_DISPATCH call=CC_STDCALL vft=20 flags=1 opt=0 -> VOID
+    param riid stdole.GUID* flags=PARAMFLAG_FIN
+    param rgszNames I1** flags=PARAMFLAG_FIN
+    param cNames UINT flags=PARAMFLAG_FIN
+    param lcid UI4 flags=PARAMFLAG_FIN
+    param rgdispid I4* flags=PARAMFLAG_FOUT
+  func Invoke memid=0x60010003 INVOKE_FUNC FUNC_DISPATCH call=CC_STDCALL vft=24 flags=1 opt=0 -> VOID
+    param dispidMember I4 flags=PARAMFLAG_FIN
+    param riid stdole.GUID* flags=PARAMFLAG_FIN
+    param lcid UI4 flags=PARAMFLAG_FIN
+    param wFlags UI2 flags=PARAMFLAG_FIN
+    param pdispparams stdole.DISPPARAMS* flags=PARAMFLAG_FIN
+    param pvarResult VARIANT* flags=PARAMFLAG_FOUT
+    param pexcepinfo stdole.EXCEPINFO* flags=PARAMFLAG_FOUT
+    param puArgErr UINT* flags=PARAMFLAG_FOUT
+  func Column memid=0x00000000 INVOKE_PROPERTYGET FUNC_DISPATCH call=CC_STDCALL vft=56 flags=0 opt=0 -> VARIANT
+    param identifier VARIANT flags=PARAMFLAG_FIN
+  func Column memid=0x00000000 INVOKE_PROPERTYPUTREF FUNC_DISPATCH call=CC_STDCALL vft=64 flags=0 opt=0 -> VOID
+    param identifier VARIANT flags=PARAMFLAG_FIN
+    param ? VARIANT flags=PARAMFLAG_FIN
+  func Get memid=0x00000001 INVOKE_FUNC FUNC_DISPATCH call=CC_STDCALL vft=72 flags=0 opt=0 -> VARIANT
+    param identifier VARIANT flags=PARAMFLAG_FIN
+  func Set memid=0x00000002 INVOKE_FUNC FUNC_DISPATCH call=CC_STDCALL vft=80 flags=0 opt=0 -> VOID
+    param identifier VARIANT flags=PARAMFLAG_FIN
+    param value VARIANT flags=PARAMFLAG_FIN
+  func Cell memid=0x0000015A INVOKE_FUNC FUNC_DISPATCH call=CC_STDCALL vft=88 flags=0 opt=0 -> VARIANT
+    param identifier VARIANT flags=PARAMFLAG_FIN
+  func Values memid=0x0000017A INVOKE_PROPERTYGET FUNC_DISPATCH call=CC_STDCALL vft=96 flags=0 opt=0 -> VARIANT
+  | TKIND_INTERFACE _TableRow {0277FC34-FD1B-4616-BB19-0B61E370369D} flags=TYPEFLAG_FDUAL, TYPEFLAG_FOLEAUTOMATION, TYPEFLAG_FDISPATCHABLE cbVft=104 cbSize=8 align=4
+  | implements IDispatch flags=0
+  | func Column memid=0x00000000 INVOKE_PROPERTYGET FUNC_PUREVIRTUAL call=CC_STDCALL vft=56 flags=0 opt=0 -> HRESULT
+  | param identifier VARIANT flags=PARAMFLAG_FIN
+  | param pRetVal VARIANT* flags=PARAMFLAG_FOUT, PARAMFLAG_FRETVAL
+  | func Column memid=0x00000000 INVOKE_PROPERTYPUTREF FUNC_PUREVIRTUAL call=CC_STDCALL vft=64 flags=0 opt=0 -> HRESULT
+  | param identifier VARIANT flags=PARAMFLAG_FIN
+  | param pRetVal VARIANT flags=PARAMFLAG_FIN
+  | func Get memid=0x00000001 INVOKE_FUNC FUNC_PUREVIRTUAL call=CC_STDCALL vft=72 flags=0 opt=0 -> HRESULT
+  | param identifier VARIANT flags=PARAMFLAG_FIN
+  | param pRetVal VARIANT* flags=PARAMFLAG_FOUT, PARAMFLAG_FRETVAL
+  | func Set memid=0x00000002 INVOKE_FUNC FUNC_PUREVIRTUAL call=CC_STDCALL vft=80 flags=0 opt=0 -> HRESULT
+  | param identifier VARIANT flags=PARAMFLAG_FIN
+  | param value VARIANT flags=PARAMFLAG_FIN
+  | func Cell memid=0x0000015A INVOKE_FUNC FUNC_PUREVIRTUAL call=CC_STDCALL vft=88 flags=0 opt=0 -> HRESULT
+  | param identifier VARIANT flags=PARAMFLAG_FIN
+  | param pRetVal VARIANT* flags=PARAMFLAG_FOUT, PARAMFLAG_FRETVAL
+  | func Values memid=0x0000017A INVOKE_PROPERTYGET FUNC_PUREVIRTUAL call=CC_STDCALL vft=96 flags=0 opt=0 -> HRESULT
+  | param pRetVal VARIANT* flags=PARAMFLAG_FOUT, PARAMFLAG_FRETVAL
+
+TKIND_DISPATCH _Timeouts {0277FC34-FD1B-4616-BB19-74F5D5680428} flags=TYPEFLAG_FDISPATCHABLE cbVft=56 cbSize=8 align=4
+  implements IDispatch flags=0
+  func ImplicitWait memid=0x000001DC INVOKE_PROPERTYGET FUNC_DISPATCH call=CC_STDCALL vft=0 flags=0 opt=0 -> I4
+  func ImplicitWait memid=0x000001DC INVOKE_PROPERTYPUT FUNC_DISPATCH call=CC_STDCALL vft=0 flags=0 opt=0 -> VOID
+    param ? I4 flags=PARAMFLAG_FIN
+  func PageLoad memid=0x000001CB INVOKE_PROPERTYGET FUNC_DISPATCH call=CC_STDCALL vft=0 flags=0 opt=0 -> I4
+  func PageLoad memid=0x000001CB INVOKE_PROPERTYPUT FUNC_DISPATCH call=CC_STDCALL vft=0 flags=0 opt=0 -> VOID
+    param ? I4 flags=PARAMFLAG_FIN
+  func script memid=0x000001D1 INVOKE_PROPERTYGET FUNC_DISPATCH call=CC_STDCALL vft=0 flags=0 opt=0 -> I4
+  func script memid=0x000001D1 INVOKE_PROPERTYPUT FUNC_DISPATCH call=CC_STDCALL vft=0 flags=0 opt=0 -> VOID
+    param ? I4 flags=PARAMFLAG_FIN
+  func Server memid=0x000001E9 INVOKE_PROPERTYGET FUNC_DISPATCH call=CC_STDCALL vft=0 flags=0 opt=0 -> I4
+  func Server memid=0x000001E9 INVOKE_PROPERTYPUT FUNC_DISPATCH call=CC_STDCALL vft=0 flags=0 opt=0 -> VOID
+    param ? I4 flags=PARAMFLAG_FIN
+
+TKIND_DISPATCH _TouchActions {0277FC34-FD1B-4616-BB19-D5DE929CF018} flags=TYPEFLAG_FDISPATCHABLE cbVft=56 cbSize=8 align=4
+  implements IDispatch flags=0
+  func Wait memid=0x000017E0 INVOKE_FUNC FUNC_DISPATCH call=CC_STDCALL vft=0 flags=0 opt=0 -> Selenium._TouchActions*
+    param timems I4 flags=PARAMFLAG_FIN
+  func Tap memid=0x000017E5 INVOKE_FUNC FUNC_DISPATCH call=CC_STDCALL vft=0 flags=0 opt=0 -> Selenium._TouchActions*
+    param element Selenium._WebElement* flags=PARAMFLAG_FIN
+  func TapDouble memid=0x000017E9 INVOKE_FUNC FUNC_DISPATCH call=CC_STDCALL vft=0 flags=0 opt=0 -> Selenium._TouchActions*
+    param element Selenium._WebElement* flags=PARAMFLAG_FIN
+  func PressHold memid=0x000017ED INVOKE_FUNC FUNC_DISPATCH call=CC_STDCALL vft=0 flags=0 opt=0 -> Selenium._TouchActions*
+    param locationX I4 flags=PARAMFLAG_FIN
+    param locationY I4 flags=PARAMFLAG_FIN
+  func PressRelease memid=0x000017F1 INVOKE_FUNC FUNC_DISPATCH call=CC_STDCALL vft=0 flags=0 opt=0 -> Selenium._TouchActions*
+    param locationX I4 flags=PARAMFLAG_FIN
+    param locationY I4 flags=PARAMFLAG_FIN
+  func TapLong memid=0x000017F3 INVOKE_FUNC FUNC_DISPATCH call=CC_STDCALL vft=0 flags=0 opt=0 -> Selenium._TouchActions*
+    param element Selenium._WebElement* flags=PARAMFLAG_FIN
+  func Flick memid=0x000017F9 INVOKE_FUNC FUNC_DISPATCH call=CC_STDCALL vft=0 flags=0 opt=0 -> Selenium._TouchActions*
+    param speedX I4 flags=PARAMFLAG_FIN
+    param speedY I4 flags=PARAMFLAG_FIN
+  func FlickFrom memid=0x000017FF INVOKE_FUNC FUNC_DISPATCH call=CC_STDCALL vft=0 flags=0 opt=0 -> Selenium._TouchActions*
+    param element Selenium._WebElement* flags=PARAMFLAG_FIN
+    param offsetX I4 flags=PARAMFLAG_FIN
+    param offsetY I4 flags=PARAMFLAG_FIN
+    param speed I4 flags=PARAMFLAG_FIN
+  func Move memid=0x00001804 INVOKE_FUNC FUNC_DISPATCH call=CC_STDCALL vft=0 flags=0 opt=0 -> Selenium._TouchActions*
+    param locationX I4 flags=PARAMFLAG_FIN
+    param locationY I4 flags=PARAMFLAG_FIN
+  func Scroll memid=0x00001809 INVOKE_FUNC FUNC_DISPATCH call=CC_STDCALL vft=0 flags=0 opt=0 -> Selenium._TouchActions*
+    param offsetX I4 flags=PARAMFLAG_FIN
+    param offsetY I4 flags=PARAMFLAG_FIN
+  func ScrollFrom memid=0x0000180F INVOKE_FUNC FUNC_DISPATCH call=CC_STDCALL vft=0 flags=0 opt=0 -> Selenium._TouchActions*
+    param element Selenium._WebElement* flags=PARAMFLAG_FIN
+    param offsetX I4 flags=PARAMFLAG_FIN
+    param offsetY I4 flags=PARAMFLAG_FIN
+  func Perform memid=0x00001815 INVOKE_FUNC FUNC_DISPATCH call=CC_STDCALL vft=0 flags=0 opt=0 -> VOID
+
+TKIND_DISPATCH _TouchScreen {0277FC34-FD1B-4616-BB19-FFD6FAEF290A} flags=TYPEFLAG_FDISPATCHABLE cbVft=56 cbSize=8 align=4
+  implements IDispatch flags=0
+  func IsPortrait memid=0x00000D5F INVOKE_FUNC FUNC_DISPATCH call=CC_STDCALL vft=0 flags=0 opt=0 -> BOOL
+  func ToLandscape memid=0x00000D63 INVOKE_FUNC FUNC_DISPATCH call=CC_STDCALL vft=0 flags=0 opt=0 -> VOID
+  func ToPortrait memid=0x00000D65 INVOKE_FUNC FUNC_DISPATCH call=CC_STDCALL vft=0 flags=0 opt=0 -> VOID
+  func FlickFrom memid=0x00000D68 INVOKE_FUNC FUNC_DISPATCH call=CC_STDCALL vft=0 flags=0 opt=0 -> Selenium._TouchScreen*
+    param element Selenium._WebElement* flags=PARAMFLAG_FIN
+    param xoffset I4 flags=PARAMFLAG_FIN
+    param yoffset I4 flags=PARAMFLAG_FIN
+    param speed I4 flags=PARAMFLAG_FIN
+  func Flick memid=0x00000D6B INVOKE_FUNC FUNC_DISPATCH call=CC_STDCALL vft=0 flags=0 opt=0 -> Selenium._TouchScreen*
+    param xspeed I4 flags=PARAMFLAG_FIN
+    param yspeed I4 flags=PARAMFLAG_FIN
+  func Move memid=0x00000D6E INVOKE_FUNC FUNC_DISPATCH call=CC_STDCALL vft=0 flags=0 opt=0 -> Selenium._TouchScreen*
+    param X I4 flags=PARAMFLAG_FIN
+    param Y I4 flags=PARAMFLAG_FIN
+  func PressHold memid=0x00000D72 INVOKE_FUNC FUNC_DISPATCH call=CC_STDCALL vft=0 flags=0 opt=0 -> Selenium._TouchScreen*
+    param X I4 flags=PARAMFLAG_FIN
+    param Y I4 flags=PARAMFLAG_FIN
+  func PressRelease memid=0x00000D75 INVOKE_FUNC FUNC_DISPATCH call=CC_STDCALL vft=0 flags=0 opt=0 -> Selenium._TouchScreen*
+    param X I4 flags=PARAMFLAG_FIN
+    param Y I4 flags=PARAMFLAG_FIN
+  func ScrollFrom memid=0x00000D77 INVOKE_FUNC FUNC_DISPATCH call=CC_STDCALL vft=0 flags=0 opt=0 -> Selenium._TouchScreen*
+    param element Selenium._WebElement* flags=PARAMFLAG_FIN
+    param xoffset I4 flags=PARAMFLAG_FIN
+    param yoffset I4 flags=PARAMFLAG_FIN
+  func Scroll memid=0x00000D79 INVOKE_FUNC FUNC_DISPATCH call=CC_STDCALL vft=0 flags=0 opt=0 -> Selenium._TouchScreen*
+    param xoffset I4 flags=PARAMFLAG_FIN
+    param yoffset I4 flags=PARAMFLAG_FIN
+  func Tap memid=0x00000D7D INVOKE_FUNC FUNC_DISPATCH call=CC_STDCALL vft=0 flags=0 opt=0 -> Selenium._TouchScreen*
+    param element Selenium._WebElement* flags=PARAMFLAG_FIN
+  func TapDouble memid=0x00000D83 INVOKE_FUNC FUNC_DISPATCH call=CC_STDCALL vft=0 flags=0 opt=0 -> Selenium._TouchScreen*
+    param element Selenium._WebElement* flags=PARAMFLAG_FIN
+  func TapLong memid=0x00000D89 INVOKE_FUNC FUNC_DISPATCH call=CC_STDCALL vft=0 flags=0 opt=0 -> Selenium._TouchScreen*
+    param element Selenium._WebElement* flags=PARAMFLAG_FIN
+
+TKIND_DISPATCH _Utils {0277FC34-FD1B-4616-BB19-01D514FE0B1A} flags=TYPEFLAG_FDISPATCHABLE cbVft=56 cbSize=8 align=4
+  implements IDispatch flags=0
+  func TakeScreenshot memid=0x00000109 INVOKE_FUNC FUNC_DISPATCH call=CC_STDCALL vft=0 flags=0 opt=0 -> Selenium._Image*
+  func SendKeysNat memid=0x00000193 INVOKE_FUNC FUNC_DISPATCH call=CC_STDCALL vft=0 flags=0 opt=0 -> VOID
+    param Keys BSTR flags=PARAMFLAG_FIN
+  func IsMatch memid=0x00000197 INVOKE_FUNC FUNC_DISPATCH call=CC_STDCALL vft=0 flags=0 opt=0 -> BOOL
+    param input BSTR flags=PARAMFLAG_FIN
+    param pattern BSTR flags=PARAMFLAG_FIN
+  func Match memid=0x0000019A INVOKE_FUNC FUNC_DISPATCH call=CC_STDCALL vft=0 flags=0 opt=0 -> BSTR
+    param input BSTR flags=PARAMFLAG_FIN
+    param pattern BSTR flags=PARAMFLAG_FIN
+    param group I2 flags=PARAMFLAG_FIN, PARAMFLAG_FOPT, PARAMFLAG_FHASDEFAULT = I2:0
+  func Matches memid=0x0000019D INVOKE_FUNC FUNC_DISPATCH call=CC_STDCALL vft=0 flags=0 opt=0 -> Selenium._List*
+    param input BSTR flags=PARAMFLAG_FIN
+    param pattern BSTR flags=PARAMFLAG_FIN
+    param group I2 flags=PARAMFLAG_FIN, PARAMFLAG_FOPT, PARAMFLAG_FHASDEFAULT = I2:0
+  func Replace memid=0x000001A7 INVOKE_FUNC FUNC_DISPATCH call=CC_STDCALL vft=0 flags=0 opt=0 -> BSTR
+    param input BSTR flags=PARAMFLAG_FIN
+    param pattern BSTR flags=PARAMFLAG_FIN
+    param replacement BSTR flags=PARAMFLAG_FIN
+
+TKIND_DISPATCH _Verify {0277FC34-FD1B-4616-BB19-495CC9DBFB96} flags=TYPEFLAG_FDISPATCHABLE cbVft=56 cbSize=8 align=4
+  implements IDispatch flags=0
+  func True memid=0x00000234 INVOKE_FUNC FUNC_DISPATCH call=CC_STDCALL vft=0 flags=0 opt=0 -> BSTR
+    param value BOOL flags=PARAMFLAG_FIN
+    param failmessage BSTR flags=PARAMFLAG_FIN, PARAMFLAG_FOPT, PARAMFLAG_FHASDEFAULT = BSTR:null
+  func False memid=0x00000237 INVOKE_FUNC FUNC_DISPATCH call=CC_STDCALL vft=0 flags=0 opt=0 -> BSTR
+    param value BOOL flags=PARAMFLAG_FIN
+    param failmessage BSTR flags=PARAMFLAG_FIN, PARAMFLAG_FOPT, PARAMFLAG_FHASDEFAULT = BSTR:null
+  func Equals memid=0x0000023E INVOKE_FUNC FUNC_DISPATCH call=CC_STDCALL vft=0 flags=0 opt=0 -> BSTR
+    param expected VARIANT flags=PARAMFLAG_FIN
+    param input VARIANT flags=PARAMFLAG_FIN
+    param failmessage BSTR flags=PARAMFLAG_FIN, PARAMFLAG_FOPT, PARAMFLAG_FHASDEFAULT = BSTR:null
+  func NotEquals memid=0x00000243 INVOKE_FUNC FUNC_DISPATCH call=CC_STDCALL vft=0 flags=0 opt=0 -> BSTR
+    param expected VARIANT flags=PARAMFLAG_FIN
+    param input VARIANT flags=PARAMFLAG_FIN
+    param failmessage BSTR flags=PARAMFLAG_FIN, PARAMFLAG_FOPT, PARAMFLAG_FHASDEFAULT = BSTR:null
+  func Matches memid=0x00000247 INVOKE_FUNC FUNC_DISPATCH call=CC_STDCALL vft=0 flags=0 opt=0 -> BSTR
+    param pattern BSTR flags=PARAMFLAG_FIN
+    param input BSTR flags=PARAMFLAG_FIN
+    param failmessage BSTR flags=PARAMFLAG_FIN, PARAMFLAG_FOPT, PARAMFLAG_FHASDEFAULT = BSTR:null
+  func NotMatches memid=0x0000024B INVOKE_FUNC FUNC_DISPATCH call=CC_STDCALL vft=0 flags=0 opt=0 -> BSTR
+    param pattern BSTR flags=PARAMFLAG_FIN
+    param input BSTR flags=PARAMFLAG_FIN
+    param failmessage BSTR flags=PARAMFLAG_FIN, PARAMFLAG_FOPT, PARAMFLAG_FHASDEFAULT = BSTR:null
+  func Contains memid=0x0000024D INVOKE_FUNC FUNC_DISPATCH call=CC_STDCALL vft=0 flags=0 opt=0 -> BSTR
+    param value BSTR flags=PARAMFLAG_FIN
+    param input BSTR flags=PARAMFLAG_FIN
+    param failmessage BSTR flags=PARAMFLAG_FIN, PARAMFLAG_FOPT, PARAMFLAG_FHASDEFAULT = BSTR:null
+
+TKIND_DISPATCH _Waiter {0277FC34-FD1B-4616-BB19-384C7E50EFA8} flags=TYPEFLAG_FDISPATCHABLE cbVft=56 cbSize=8 align=4
+  implements IDispatch flags=0
+  func Not memid=0x00000237 INVOKE_FUNC FUNC_DISPATCH call=CC_STDCALL vft=0 flags=0 opt=0 -> BOOL
+    param result VARIANT flags=PARAMFLAG_FIN
+    param timeout I4 flags=PARAMFLAG_FIN, PARAMFLAG_FOPT, PARAMFLAG_FHASDEFAULT = I4:-1
+    param timeoutMessage BSTR flags=PARAMFLAG_FIN, PARAMFLAG_FOPT, PARAMFLAG_FHASDEFAULT = BSTR:null
+  func timeout memid=0x00000315 INVOKE_PROPERTYGET FUNC_DISPATCH call=CC_STDCALL vft=0 flags=0 opt=0 -> I4
+  func timeout memid=0x00000315 INVOKE_PROPERTYPUT FUNC_DISPATCH call=CC_STDCALL vft=0 flags=0 opt=0 -> VOID
+    param ? I4 flags=PARAMFLAG_FIN
+  func Wait memid=0x0000031E INVOKE_FUNC FUNC_DISPATCH call=CC_STDCALL vft=0 flags=0 opt=0 -> VOID
+    param timems I4 flags=PARAMFLAG_FIN
+  func Until memid=0x0000033E INVOKE_FUNC FUNC_DISPATCH call=CC_STDCALL vft=0 flags=0 opt=0 -> VARIANT
+    param function VARIANT flags=PARAMFLAG_FIN
+    param argument VARIANT flags=PARAMFLAG_FIN, PARAMFLAG_FOPT, PARAMFLAG_FHASDEFAULT = UNKNOWN:null
+    param timeout I4 flags=PARAMFLAG_FIN, PARAMFLAG_FOPT, PARAMFLAG_FHASDEFAULT = I4:-1
+    param timeoutMessage BSTR flags=PARAMFLAG_FIN, PARAMFLAG_FOPT, PARAMFLAG_FHASDEFAULT = BSTR:null
+  func WaitForFile memid=0x0000036C INVOKE_FUNC FUNC_DISPATCH call=CC_STDCALL vft=0 flags=0 opt=0 -> VOID
+    param path BSTR flags=PARAMFLAG_FIN
+    param timeout I4 flags=PARAMFLAG_FIN, PARAMFLAG_FOPT, PARAMFLAG_FHASDEFAULT = I4:-1
+
+TKIND_DISPATCH _WebDriver {0277FC34-FD1B-4616-BB19-CC6284398AA5} flags=TYPEFLAG_FDISPATCHABLE cbVft=56 cbSize=8 align=4
+  implements IDispatch flags=0
+  func AddArgument memid=0x000000C8 INVOKE_FUNC FUNC_DISPATCH call=CC_STDCALL vft=0 flags=0 opt=0 -> VOID
+    param argument BSTR flags=PARAMFLAG_FIN
+  func AddExtension memid=0x000000CA INVOKE_FUNC FUNC_DISPATCH call=CC_STDCALL vft=0 flags=0 opt=0 -> VOID
+    param extensionPath BSTR flags=PARAMFLAG_FIN
+  func SetCapability memid=0x000000CD INVOKE_FUNC FUNC_DISPATCH call=CC_STDCALL vft=0 flags=0 opt=0 -> VOID
+    param key BSTR flags=PARAMFLAG_FIN
+    param value VARIANT flags=PARAMFLAG_FIN
+  func SetPreference memid=0x000000D1 INVOKE_FUNC FUNC_DISPATCH call=CC_STDCALL vft=0 flags=0 opt=0 -> VOID
+    param key BSTR flags=PARAMFLAG_FIN
+    param value VARIANT flags=PARAMFLAG_FIN
+  func SetProfile memid=0x0000012F INVOKE_FUNC FUNC_DISPATCH call=CC_STDCALL vft=0 flags=0 opt=0 -> VOID
+    param nameOrDirectory BSTR flags=PARAMFLAG_FIN
+    param persistant BOOL flags=PARAMFLAG_FIN, PARAMFLAG_FOPT, PARAMFLAG_FHASDEFAULT = BOOL:False
+  func Proxy memid=0x00000134 INVOKE_PROPERTYGET FUNC_DISPATCH call=CC_STDCALL vft=0 flags=0 opt=0 -> Selenium._Proxy*
+  func SetBinary memid=0x00000136 INVOKE_FUNC FUNC_DISPATCH call=CC_STDCALL vft=0 flags=0 opt=0 -> VOID
+    param path BSTR flags=PARAMFLAG_FIN
+  func Start memid=0x0000000C INVOKE_FUNC FUNC_DISPATCH call=CC_STDCALL vft=0 flags=0 opt=0 -> VOID
+    param browser BSTR flags=PARAMFLAG_FIN, PARAMFLAG_FOPT, PARAMFLAG_FHASDEFAULT = BSTR:null
+    param baseUrl BSTR flags=PARAMFLAG_FIN, PARAMFLAG_FOPT, PARAMFLAG_FHASDEFAULT = BSTR:null
+  func StartRemotely memid=0x0000000F INVOKE_FUNC FUNC_DISPATCH call=CC_STDCALL vft=0 flags=0 opt=0 -> VOID
+    param executorUri BSTR flags=PARAMFLAG_FIN
+    param browser BSTR flags=PARAMFLAG_FIN, PARAMFLAG_FOPT, PARAMFLAG_FHASDEFAULT = BSTR:null
+    param version BSTR flags=PARAMFLAG_FIN, PARAMFLAG_FOPT, PARAMFLAG_FHASDEFAULT = BSTR:null
+    param platform BSTR flags=PARAMFLAG_FIN, PARAMFLAG_FOPT, PARAMFLAG_FHASDEFAULT = BSTR:null
+  func Quit memid=0x00000014 INVOKE_FUNC FUNC_DISPATCH call=CC_STDCALL vft=0 flags=0 opt=0 -> VOID
+  func Send memid=0x0000001F INVOKE_FUNC FUNC_DISPATCH call=CC_STDCALL vft=0 flags=0 opt=0 -> VARIANT
+    param method BSTR flags=PARAMFLAG_FIN
+    param relativeUri BSTR flags=PARAMFLAG_FIN
+    param param1 BSTR flags=PARAMFLAG_FIN, PARAMFLAG_FOPT, PARAMFLAG_FHASDEFAULT = BSTR:null
+    param value1 VARIANT flags=PARAMFLAG_FIN, PARAMFLAG_FOPT, PARAMFLAG_FHASDEFAULT = UNKNOWN:null
+    param param2 BSTR flags=PARAMFLAG_FIN, PARAMFLAG_FOPT, PARAMFLAG_FHASDEFAULT = BSTR:null
+    param value2 VARIANT flags=PARAMFLAG_FIN, PARAMFLAG_FOPT, PARAMFLAG_FHASDEFAULT = UNKNOWN:null
+    param param3 BSTR flags=PARAMFLAG_FIN, PARAMFLAG_FOPT, PARAMFLAG_FHASDEFAULT = BSTR:null
+    param value3 VARIANT flags=PARAMFLAG_FIN, PARAMFLAG_FOPT, PARAMFLAG_FHASDEFAULT = UNKNOWN:null
+    param param4 BSTR flags=PARAMFLAG_FIN, PARAMFLAG_FOPT, PARAMFLAG_FHASDEFAULT = BSTR:null
+    param value4 VARIANT flags=PARAMFLAG_FIN, PARAMFLAG_FOPT, PARAMFLAG_FHASDEFAULT = UNKNOWN:null
+  func Timeouts memid=0x0000004E INVOKE_PROPERTYGET FUNC_DISPATCH call=CC_STDCALL vft=0 flags=0 opt=0 -> Selenium._Timeouts*
+  func Manage memid=0x00000050 INVOKE_PROPERTYGET FUNC_DISPATCH call=CC_STDCALL vft=0 flags=0 opt=0 -> Selenium._Manage*
+  func Actions memid=0x00000052 INVOKE_PROPERTYGET FUNC_DISPATCH call=CC_STDCALL vft=0 flags=0 opt=0 -> Selenium._Actions*
+  func TouchActions memid=0x00000056 INVOKE_PROPERTYGET FUNC_DISPATCH call=CC_STDCALL vft=0 flags=0 opt=0 -> Selenium._TouchActions*
+  func Keyboard memid=0x00000069 INVOKE_PROPERTYGET FUNC_DISPATCH call=CC_STDCALL vft=0 flags=0 opt=0 -> Selenium._Keyboard*
+  func Keys memid=0x0000006A INVOKE_PROPERTYGET FUNC_DISPATCH call=CC_STDCALL vft=0 flags=0 opt=0 -> Selenium._Keys*
+  func Mouse memid=0x0000006E INVOKE_PROPERTYGET FUNC_DISPATCH call=CC_STDCALL vft=0 flags=0 opt=0 -> Selenium._Mouse*
+  func TouchScreen memid=0x00000073 INVOKE_PROPERTYGET FUNC_DISPATCH call=CC_STDCALL vft=0 flags=0 opt=0 -> Selenium._TouchScreen*
+  func baseUrl memid=0x0000001E INVOKE_PROPERTYGET FUNC_DISPATCH call=CC_STDCALL vft=0 flags=0 opt=0 -> BSTR
+  func baseUrl memid=0x0000001E INVOKE_PROPERTYPUT FUNC_DISPATCH call=CC_STDCALL vft=0 flags=0 opt=0 -> VOID
+    param ? BSTR flags=PARAMFLAG_FIN
+  func Get memid=0x00000020 INVOKE_FUNC FUNC_DISPATCH call=CC_STDCALL vft=0 flags=0 opt=0 -> BOOL
+    param url BSTR flags=PARAMFLAG_FIN
+    param timeout I4 flags=PARAMFLAG_FIN, PARAMFLAG_FOPT, PARAMFLAG_FHASDEFAULT = I4:-1
+    param raise BOOL flags=PARAMFLAG_FIN, PARAMFLAG_FOPT, PARAMFLAG_FHASDEFAULT = BOOL:True
+  func url memid=0x0000005F INVOKE_PROPERTYGET FUNC_DISPATCH call=CC_STDCALL vft=0 flags=0 opt=0 -> BSTR
+  func Title memid=0x00000060 INVOKE_PROPERTYGET FUNC_DISPATCH call=CC_STDCALL vft=0 flags=0 opt=0 -> BSTR
+  func GoBack memid=0x00000062 INVOKE_FUNC FUNC_DISPATCH call=CC_STDCALL vft=0 flags=0 opt=0 -> VOID
+  func GoForward memid=0x00000066 INVOKE_FUNC FUNC_DISPATCH call=CC_STDCALL vft=0 flags=0 opt=0 -> VOID
+  func Refresh memid=0x0000006B INVOKE_FUNC FUNC_DISPATCH call=CC_STDCALL vft=0 flags=0 opt=0 -> VOID
+  func Window memid=0x0000009F INVOKE_PROPERTYGET FUNC_DISPATCH call=CC_STDCALL vft=0 flags=0 opt=0 -> Selenium._Window*
+  func Windows memid=0x000000A3 INVOKE_PROPERTYGET FUNC_DISPATCH call=CC_STDCALL vft=0 flags=0 opt=0 -> Selenium._List*
+  func Close memid=0x0000002B INVOKE_FUNC FUNC_DISPATCH call=CC_STDCALL vft=0 flags=0 opt=0 -> VOID
+  func SendKeys memid=0x00000194 INVOKE_FUNC FUNC_DISPATCH call=CC_STDCALL vft=0 flags=0 opt=0 -> VOID
+    param keysOrModifier BSTR flags=PARAMFLAG_FIN
+    param Keys BSTR flags=PARAMFLAG_FIN, PARAMFLAG_FOPT, PARAMFLAG_FHASDEFAULT = BSTR:null
+  func TakeScreenshot memid=0x000001F7 INVOKE_FUNC FUNC_DISPATCH call=CC_STDCALL vft=0 flags=0 opt=0 -> Selenium._Image*
+    param delayms I4 flags=PARAMFLAG_FIN, PARAMFLAG_FOPT, PARAMFLAG_FHASDEFAULT = I4:100
+  func ExecuteScript memid=0x00000259 INVOKE_FUNC FUNC_DISPATCH call=CC_STDCALL vft=0 flags=0 opt=0 -> VARIANT
+    param script BSTR flags=PARAMFLAG_FIN
+    param arguments VARIANT flags=PARAMFLAG_FIN, PARAMFLAG_FOPT, PARAMFLAG_FHASDEFAULT = UNKNOWN:null
+  func ExecuteAsyncScript memid=0x0000025A INVOKE_FUNC FUNC_DISPATCH call=CC_STDCALL vft=0 flags=0 opt=0 -> VARIANT
+    param script BSTR flags=PARAMFLAG_FIN
+    param arguments VARIANT flags=PARAMFLAG_FIN, PARAMFLAG_FOPT, PARAMFLAG_FHASDEFAULT = UNKNOWN:null
+    param timeout I4 flags=PARAMFLAG_FIN, PARAMFLAG_FOPT, PARAMFLAG_FHASDEFAULT = I4:-1
+  func WaitForScript memid=0x0000025D INVOKE_FUNC FUNC_DISPATCH call=CC_STDCALL vft=0 flags=0 opt=0 -> VARIANT
+    param script BSTR flags=PARAMFLAG_FIN
+    param arguments VARIANT flags=PARAMFLAG_FIN, PARAMFLAG_FOPT, PARAMFLAG_FHASDEFAULT = UNKNOWN:null
+    param timeout I4 flags=PARAMFLAG_FIN, PARAMFLAG_FOPT, PARAMFLAG_FHASDEFAULT = I4:-1
+  func ActiveElement memid=0x00000492 INVOKE_FUNC FUNC_DISPATCH call=CC_STDCALL vft=0 flags=0 opt=0 -> Selenium._WebElement*
+  func FindElement memid=0x00000498 INVOKE_FUNC FUNC_DISPATCH call=CC_STDCALL vft=0 flags=0 opt=0 -> Selenium._WebElement*
+    param By Selenium._By* flags=PARAMFLAG_FIN
+    param timeout I4 flags=PARAMFLAG_FIN, PARAMFLAG_FOPT, PARAMFLAG_FHASDEFAULT = I4:-1
+    param raise BOOL flags=PARAMFLAG_FIN, PARAMFLAG_FOPT, PARAMFLAG_FHASDEFAULT = BOOL:True
+  func FindElementBy memid=0x00000495 INVOKE_FUNC FUNC_DISPATCH call=CC_STDCALL vft=0 flags=0 opt=0 -> Selenium._WebElement*
+    param Strategy I2 flags=PARAMFLAG_FIN
+    param value BSTR flags=PARAMFLAG_FIN
+    param timeout I4 flags=PARAMFLAG_FIN, PARAMFLAG_FOPT, PARAMFLAG_FHASDEFAULT = I4:-1
+    param raise BOOL flags=PARAMFLAG_FIN, PARAMFLAG_FOPT, PARAMFLAG_FHASDEFAULT = BOOL:True
+  func FindElementByClass memid=0x0000049A INVOKE_FUNC FUNC_DISPATCH call=CC_STDCALL vft=0 flags=0 opt=0 -> Selenium._WebElement*
+    param classname BSTR flags=PARAMFLAG_FIN
+    param timeout I4 flags=PARAMFLAG_FIN, PARAMFLAG_FOPT, PARAMFLAG_FHASDEFAULT = I4:-1
+    param raise BOOL flags=PARAMFLAG_FIN, PARAMFLAG_FOPT, PARAMFLAG_FHASDEFAULT = BOOL:True
+  func FindElementByCss memid=0x0000049C INVOKE_FUNC FUNC_DISPATCH call=CC_STDCALL vft=0 flags=0 opt=0 -> Selenium._WebElement*
+    param cssselector BSTR flags=PARAMFLAG_FIN
+    param timeout I4 flags=PARAMFLAG_FIN, PARAMFLAG_FOPT, PARAMFLAG_FHASDEFAULT = I4:-1
+    param raise BOOL flags=PARAMFLAG_FIN, PARAMFLAG_FOPT, PARAMFLAG_FHASDEFAULT = BOOL:True
+  func FindElementById memid=0x0000049F INVOKE_FUNC FUNC_DISPATCH call=CC_STDCALL vft=0 flags=0 opt=0 -> Selenium._WebElement*
+    param id BSTR flags=PARAMFLAG_FIN
+    param timeout I4 flags=PARAMFLAG_FIN, PARAMFLAG_FOPT, PARAMFLAG_FHASDEFAULT = I4:-1
+    param raise BOOL flags=PARAMFLAG_FIN, PARAMFLAG_FOPT, PARAMFLAG_FHASDEFAULT = BOOL:True
+  func FindElementByLinkText memid=0x000004A1 INVOKE_FUNC FUNC_DISPATCH call=CC_STDCALL vft=0 flags=0 opt=0 -> Selenium._WebElement*
+    param linktext BSTR flags=PARAMFLAG_FIN
+    param timeout I4 flags=PARAMFLAG_FIN, PARAMFLAG_FOPT, PARAMFLAG_FHASDEFAULT = I4:-1
+    param raise BOOL flags=PARAMFLAG_FIN, PARAMFLAG_FOPT, PARAMFLAG_FHASDEFAULT = BOOL:True
+  func FindElementByName memid=0x000004A3 INVOKE_FUNC FUNC_DISPATCH call=CC_STDCALL vft=0 flags=0 opt=0 -> Selenium._WebElement*
+    param name BSTR flags=PARAMFLAG_FIN
+    param timeout I4 flags=PARAMFLAG_FIN, PARAMFLAG_FOPT, PARAMFLAG_FHASDEFAULT = I4:-1
+    param raise BOOL flags=PARAMFLAG_FIN, PARAMFLAG_FOPT, PARAMFLAG_FHASDEFAULT = BOOL:True
+  func FindElementByPartialLinkText memid=0x000004A5 INVOKE_FUNC FUNC_DISPATCH call=CC_STDCALL vft=0 flags=0 opt=0 -> Selenium._WebElement*
+    param partiallinktext BSTR flags=PARAMFLAG_FIN
+    param timeout I4 flags=PARAMFLAG_FIN, PARAMFLAG_FOPT, PARAMFLAG_FHASDEFAULT = I4:-1
+    param raise BOOL flags=PARAMFLAG_FIN, PARAMFLAG_FOPT, PARAMFLAG_FHASDEFAULT = BOOL:True
+  func FindElementByTag memid=0x000004A7 INVOKE_FUNC FUNC_DISPATCH call=CC_STDCALL vft=0 flags=0 opt=0 -> Selenium._WebElement*
+    param tagname BSTR flags=PARAMFLAG_FIN
+    param timeout I4 flags=PARAMFLAG_FIN, PARAMFLAG_FOPT, PARAMFLAG_FHASDEFAULT = I4:-1
+    param raise BOOL flags=PARAMFLAG_FIN, PARAMFLAG_FOPT, PARAMFLAG_FHASDEFAULT = BOOL:True
+  func FindElementByXPath memid=0x000004A9 INVOKE_FUNC FUNC_DISPATCH call=CC_STDCALL vft=0 flags=0 opt=0 -> Selenium._WebElement*
+    param xpath BSTR flags=PARAMFLAG_FIN
+    param timeout I4 flags=PARAMFLAG_FIN, PARAMFLAG_FOPT, PARAMFLAG_FHASDEFAULT = I4:-1
+    param raise BOOL flags=PARAMFLAG_FIN, PARAMFLAG_FOPT, PARAMFLAG_FHASDEFAULT = BOOL:True
+  func FindElements memid=0x000004B0 INVOKE_FUNC FUNC_DISPATCH call=CC_STDCALL vft=0 flags=0 opt=0 -> Selenium._WebElements*
+    param By Selenium._By* flags=PARAMFLAG_FIN
+    param minimum I4 flags=PARAMFLAG_FIN, PARAMFLAG_FOPT, PARAMFLAG_FHASDEFAULT = I4:0
+    param timeout I4 flags=PARAMFLAG_FIN, PARAMFLAG_FOPT, PARAMFLAG_FHASDEFAULT = I4:0
+  func FindElementsBy memid=0x000004BA INVOKE_FUNC FUNC_DISPATCH call=CC_STDCALL vft=0 flags=0 opt=0 -> Selenium._WebElements*
+    param Strategy I2 flags=PARAMFLAG_FIN
+    param value BSTR flags=PARAMFLAG_FIN
+    param minimum I4 flags=PARAMFLAG_FIN, PARAMFLAG_FOPT, PARAMFLAG_FHASDEFAULT = I4:0
+    param timeout I4 flags=PARAMFLAG_FIN, PARAMFLAG_FOPT, PARAMFLAG_FHASDEFAULT = I4:0
+  func FindElementsByClass memid=0x000004C4 INVOKE_FUNC FUNC_DISPATCH call=CC_STDCALL vft=0 flags=0 opt=0 -> Selenium._WebElements*
+    param classname BSTR flags=PARAMFLAG_FIN
+    param minimum I4 flags=PARAMFLAG_FIN, PARAMFLAG_FOPT, PARAMFLAG_FHASDEFAULT = I4:0
+    param timeout I4 flags=PARAMFLAG_FIN, PARAMFLAG_FOPT, PARAMFLAG_FHASDEFAULT = I4:0
+  func FindElementsByCss memid=0x000004C5 INVOKE_FUNC FUNC_DISPATCH call=CC_STDCALL vft=0 flags=0 opt=0 -> Selenium._WebElements*
+    param cssselector BSTR flags=PARAMFLAG_FIN
+    param minimum I4 flags=PARAMFLAG_FIN, PARAMFLAG_FOPT, PARAMFLAG_FHASDEFAULT = I4:0
+    param timeout I4 flags=PARAMFLAG_FIN, PARAMFLAG_FOPT, PARAMFLAG_FHASDEFAULT = I4:0
+  func FindElementsById memid=0x000004C7 INVOKE_FUNC FUNC_DISPATCH call=CC_STDCALL vft=0 flags=0 opt=0 -> Selenium._WebElements*
+    param id BSTR flags=PARAMFLAG_FIN
+    param minimum I4 flags=PARAMFLAG_FIN, PARAMFLAG_FOPT, PARAMFLAG_FHASDEFAULT = I4:0
+    param timeout I4 flags=PARAMFLAG_FIN, PARAMFLAG_FOPT, PARAMFLAG_FHASDEFAULT = I4:0
+  func FindElementsByLinkText memid=0x000004C9 INVOKE_FUNC FUNC_DISPATCH call=CC_STDCALL vft=0 flags=0 opt=0 -> Selenium._WebElements*
+    param linktext BSTR flags=PARAMFLAG_FIN
+    param minimum I4 flags=PARAMFLAG_FIN, PARAMFLAG_FOPT, PARAMFLAG_FHASDEFAULT = I4:0
+    param timeout I4 flags=PARAMFLAG_FIN, PARAMFLAG_FOPT, PARAMFLAG_FHASDEFAULT = I4:0
+  func FindElementsByName memid=0x000004CB INVOKE_FUNC FUNC_DISPATCH call=CC_STDCALL vft=0 flags=0 opt=0 -> Selenium._WebElements*
+    param name BSTR flags=PARAMFLAG_FIN
+    param minimum I4 flags=PARAMFLAG_FIN, PARAMFLAG_FOPT, PARAMFLAG_FHASDEFAULT = I4:0
+    param timeout I4 flags=PARAMFLAG_FIN, PARAMFLAG_FOPT, PARAMFLAG_FHASDEFAULT = I4:0
+  func FindElementsByPartialLinkText memid=0x000004CD INVOKE_FUNC FUNC_DISPATCH call=CC_STDCALL vft=0 flags=0 opt=0 -> Selenium._WebElements*
+    param partiallinktext BSTR flags=PARAMFLAG_FIN
+    param minimum I4 flags=PARAMFLAG_FIN, PARAMFLAG_FOPT, PARAMFLAG_FHASDEFAULT = I4:0
+    param timeout I4 flags=PARAMFLAG_FIN, PARAMFLAG_FOPT, PARAMFLAG_FHASDEFAULT = I4:0
+  func FindElementsByTag memid=0x000004D3 INVOKE_FUNC FUNC_DISPATCH call=CC_STDCALL vft=0 flags=0 opt=0 -> Selenium._WebElements*
+    param tagname BSTR flags=PARAMFLAG_FIN
+    param minimum I4 flags=PARAMFLAG_FIN, PARAMFLAG_FOPT, PARAMFLAG_FHASDEFAULT = I4:0
+    param timeout I4 flags=PARAMFLAG_FIN, PARAMFLAG_FOPT, PARAMFLAG_FHASDEFAULT = I4:0
+  func FindElementsByXPath memid=0x000004D7 INVOKE_FUNC FUNC_DISPATCH call=CC_STDCALL vft=0 flags=0 opt=0 -> Selenium._WebElements*
+    param xpath BSTR flags=PARAMFLAG_FIN
+    param minimum I4 flags=PARAMFLAG_FIN, PARAMFLAG_FOPT, PARAMFLAG_FHASDEFAULT = I4:0
+    param timeout I4 flags=PARAMFLAG_FIN, PARAMFLAG_FOPT, PARAMFLAG_FHASDEFAULT = I4:0
+  func IsElementPresent memid=0x000004E2 INVOKE_FUNC FUNC_DISPATCH call=CC_STDCALL vft=0 flags=0 opt=0 -> BOOL
+    param By Selenium._By* flags=PARAMFLAG_FIN
+    param timeout I4 flags=PARAMFLAG_FIN, PARAMFLAG_FOPT, PARAMFLAG_FHASDEFAULT = I4:0
+  func WaitNotElement memid=0x000004EC INVOKE_FUNC FUNC_DISPATCH call=CC_STDCALL vft=0 flags=0 opt=0 -> VOID
+    param By Selenium._By* flags=PARAMFLAG_FIN
+    param timeout I4 flags=PARAMFLAG_FIN, PARAMFLAG_FOPT, PARAMFLAG_FHASDEFAULT = I4:-1
+  func PageSource memid=0x00000516 INVOKE_FUNC FUNC_DISPATCH call=CC_STDCALL vft=0 flags=0 opt=0 -> BSTR
+  func PageSourceMatch memid=0x0000051B INVOKE_FUNC FUNC_DISPATCH call=CC_STDCALL vft=0 flags=0 opt=0 -> BSTR
+    param pattern BSTR flags=PARAMFLAG_FIN
+    param group I2 flags=PARAMFLAG_FIN, PARAMFLAG_FOPT, PARAMFLAG_FHASDEFAULT = I2:0
+  func PageSourceMatches memid=0x0000051D INVOKE_FUNC FUNC_DISPATCH call=CC_STDCALL vft=0 flags=0 opt=0 -> Selenium._List*
+    param pattern BSTR flags=PARAMFLAG_FIN
+    param group I2 flags=PARAMFLAG_FIN, PARAMFLAG_FOPT, PARAMFLAG_FHASDEFAULT = I2:0
+  func SwitchToDefaultContent memid=0x00000644 INVOKE_FUNC FUNC_DISPATCH call=CC_STDCALL vft=0 flags=0 opt=0 -> VOID
+  func SwitchToFrame memid=0x00000649 INVOKE_FUNC FUNC_DISPATCH call=CC_STDCALL vft=0 flags=0 opt=0 -> BOOL
+    param identifier VARIANT flags=PARAMFLAG_FIN
+    param timeout I4 flags=PARAMFLAG_FIN, PARAMFLAG_FOPT, PARAMFLAG_FHASDEFAULT = I4:-1
+    param raise BOOL flags=PARAMFLAG_FIN, PARAMFLAG_FOPT, PARAMFLAG_FHASDEFAULT = BOOL:True
+  func SwitchToWindowByName memid=0x0000064B INVOKE_FUNC FUNC_DISPATCH call=CC_STDCALL vft=0 flags=0 opt=0 -> Selenium._Window*
+    param name BSTR flags=PARAMFLAG_FIN
+    param timeout I4 flags=PARAMFLAG_FIN, PARAMFLAG_FOPT, PARAMFLAG_FHASDEFAULT = I4:-1
+    param raise BOOL flags=PARAMFLAG_FIN, PARAMFLAG_FOPT, PARAMFLAG_FHASDEFAULT = BOOL:True
+  func SwitchToWindowByTitle memid=0x0000064C INVOKE_FUNC FUNC_DISPATCH call=CC_STDCALL vft=0 flags=0 opt=0 -> Selenium._Window*
+    param Title BSTR flags=PARAMFLAG_FIN
+    param timeout I4 flags=PARAMFLAG_FIN, PARAMFLAG_FOPT, PARAMFLAG_FHASDEFAULT = I4:-1
+    param raise BOOL flags=PARAMFLAG_FIN, PARAMFLAG_FOPT, PARAMFLAG_FHASDEFAULT = BOOL:True
+  func SwitchToNextWindow memid=0x0000064E INVOKE_FUNC FUNC_DISPATCH call=CC_STDCALL vft=0 flags=0 opt=0 -> Selenium._Window*
+    param timeout I4 flags=PARAMFLAG_FIN, PARAMFLAG_FOPT, PARAMFLAG_FHASDEFAULT = I4:-1
+    param raise BOOL flags=PARAMFLAG_FIN, PARAMFLAG_FOPT, PARAMFLAG_FHASDEFAULT = BOOL:True
+  func SwitchToPreviousWindow memid=0x00000651 INVOKE_FUNC FUNC_DISPATCH call=CC_STDCALL vft=0 flags=0 opt=0 -> Selenium._Window*
+  func SwitchToParentFrame memid=0x00000653 INVOKE_FUNC FUNC_DISPATCH call=CC_STDCALL vft=0 flags=0 opt=0 -> VOID
+  func SwitchToAlert memid=0x00000657 INVOKE_FUNC FUNC_DISPATCH call=CC_STDCALL vft=0 flags=0 opt=0 -> Selenium._Alert*
+    param timeout I4 flags=PARAMFLAG_FIN, PARAMFLAG_FOPT, PARAMFLAG_FHASDEFAULT = I4:-1
+    param raise BOOL flags=PARAMFLAG_FIN, PARAMFLAG_FOPT, PARAMFLAG_FHASDEFAULT = BOOL:True
+  func Wait memid=0x000007F5 INVOKE_FUNC FUNC_DISPATCH call=CC_STDCALL vft=0 flags=0 opt=0 -> VOID
+    param timems I4 flags=PARAMFLAG_FIN
+  func Until memid=0x000007F7 INVOKE_FUNC FUNC_DISPATCH call=CC_STDCALL vft=0 flags=0 opt=0 -> VARIANT
+    param procedure VARIANT flags=PARAMFLAG_FIN
+    param argument VARIANT flags=PARAMFLAG_FIN, PARAMFLAG_FOPT, PARAMFLAG_FHASDEFAULT = UNKNOWN:null
+    param timeout I4 flags=PARAMFLAG_FIN, PARAMFLAG_FOPT, PARAMFLAG_FHASDEFAULT = I4:-1
+  func CacheStatus memid=0x00000D80 INVOKE_FUNC FUNC_DISPATCH call=CC_STDCALL vft=0 flags=0 opt=0 -> Selenium.CacheState
+  func SetClipBoard memid=0x00000164 INVOKE_FUNC FUNC_DISPATCH call=CC_STDCALL vft=0 flags=0 opt=0 -> VOID
+    param text BSTR flags=PARAMFLAG_FIN
+  func GetClipBoard memid=0x0000017A INVOKE_FUNC FUNC_DISPATCH call=CC_STDCALL vft=0 flags=0 opt=0 -> BSTR
+
+TKIND_DISPATCH _WebElement {0277FC34-FD1B-4616-BB19-8B145197B76C} flags=TYPEFLAG_FDISPATCHABLE cbVft=56 cbSize=8 align=4
+  implements IDispatch flags=0
+  func IsDisplayed memid=0x00000385 INVOKE_PROPERTYGET FUNC_DISPATCH call=CC_STDCALL vft=0 flags=0 opt=0 -> BOOL
+  func IsSelected memid=0x00000387 INVOKE_PROPERTYGET FUNC_DISPATCH call=CC_STDCALL vft=0 flags=0 opt=0 -> BOOL
+  func Attribute memid=0x00000389 INVOKE_FUNC FUNC_DISPATCH call=CC_STDCALL vft=0 flags=0 opt=0 -> VARIANT
+    param attributeName BSTR flags=PARAMFLAG_FIN
+  func CssValue memid=0x0000038B INVOKE_FUNC FUNC_DISPATCH call=CC_STDCALL vft=0 flags=0 opt=0 -> VARIANT
+    param propertyName BSTR flags=PARAMFLAG_FIN
+  func text memid=0x0000038D INVOKE_FUNC FUNC_DISPATCH call=CC_STDCALL vft=0 flags=0 opt=0 -> BSTR
+  func tagname memid=0x00000390 INVOKE_PROPERTYGET FUNC_DISPATCH call=CC_STDCALL vft=0 flags=0 opt=0 -> BSTR
+  func IsEnabled memid=0x000003A9 INVOKE_PROPERTYGET FUNC_DISPATCH call=CC_STDCALL vft=0 flags=0 opt=0 -> BOOL
+  func Location memid=0x000003AF INVOKE_FUNC FUNC_DISPATCH call=CC_STDCALL vft=0 flags=0 opt=0 -> Selenium._Point*
+  func LocationInView memid=0x000003B0 INVOKE_FUNC FUNC_DISPATCH call=CC_STDCALL vft=0 flags=0 opt=0 -> Selenium._Point*
+  func Size memid=0x000003B3 INVOKE_FUNC FUNC_DISPATCH call=CC_STDCALL vft=0 flags=0 opt=0 -> Selenium._Size*
+  func IsPresent memid=0x000003BD INVOKE_PROPERTYGET FUNC_DISPATCH call=CC_STDCALL vft=0 flags=0 opt=0 -> BOOL
+  func value memid=0x000003C5 INVOKE_FUNC FUNC_DISPATCH call=CC_STDCALL vft=0 flags=0 opt=0 -> VARIANT
+  func clear memid=0x000003A0 INVOKE_FUNC FUNC_DISPATCH call=CC_STDCALL vft=0 flags=0 opt=0 -> Selenium._WebElement*
+  func DragAndDropToOffset memid=0x000003A4 INVOKE_FUNC FUNC_DISPATCH call=CC_STDCALL vft=0 flags=0 opt=0 -> VOID
+    param offsetX I4 flags=PARAMFLAG_FIN
+    param offsetY I4 flags=PARAMFLAG_FIN
+  func DragAndDropToWebElement memid=0x000003A6 INVOKE_FUNC FUNC_DISPATCH call=CC_STDCALL vft=0 flags=0 opt=0 -> VOID
+    param WebElement Selenium._WebElement* flags=PARAMFLAG_FIN
+  func Click memid=0x00000397 INVOKE_FUNC FUNC_DISPATCH call=CC_STDCALL vft=0 flags=0 opt=0 -> VOID
+    param modifierKeys BSTR flags=PARAMFLAG_FIN, PARAMFLAG_FOPT, PARAMFLAG_FHASDEFAULT = BSTR:null
+  func ClickByOffset memid=0x00000399 INVOKE_FUNC FUNC_DISPATCH call=CC_STDCALL vft=0 flags=0 opt=0 -> VOID
+    param offset_x I4 flags=PARAMFLAG_FIN
+    param offset_y I4 flags=PARAMFLAG_FIN
+  func ClickAndHold memid=0x0000039B INVOKE_FUNC FUNC_DISPATCH call=CC_STDCALL vft=0 flags=0 opt=0 -> VOID
+  func ReleaseMouse memid=0x0000039D INVOKE_FUNC FUNC_DISPATCH call=CC_STDCALL vft=0 flags=0 opt=0 -> VOID
+  func ClickContext memid=0x0000039F INVOKE_FUNC FUNC_DISPATCH call=CC_STDCALL vft=0 flags=0 opt=0 -> VOID
+  func ClickDouble memid=0x000003A1 INVOKE_FUNC FUNC_DISPATCH call=CC_STDCALL vft=0 flags=0 opt=0 -> VOID
+  func HoldKeys memid=0x000003AB INVOKE_FUNC FUNC_DISPATCH call=CC_STDCALL vft=0 flags=0 opt=0 -> VOID
+    param modifierKeys BSTR flags=PARAMFLAG_FIN
+  func ReleaseKeys memid=0x000003AD INVOKE_FUNC FUNC_DISPATCH call=CC_STDCALL vft=0 flags=0 opt=0 -> VOID
+    param modifierKeys BSTR flags=PARAMFLAG_FIN
+  func SendKeys memid=0x000003B1 INVOKE_FUNC FUNC_DISPATCH call=CC_STDCALL vft=0 flags=0 opt=0 -> Selenium._WebElement*
+    param keysOrModifier BSTR flags=PARAMFLAG_FIN
+    param Keys BSTR flags=PARAMFLAG_FIN, PARAMFLAG_FOPT, PARAMFLAG_FHASDEFAULT = BSTR:null
+  func Submit memid=0x000003B5 INVOKE_FUNC FUNC_DISPATCH call=CC_STDCALL vft=0 flags=0 opt=0 -> VOID
+  func ScrollIntoView memid=0x000003B7 INVOKE_FUNC FUNC_DISPATCH call=CC_STDCALL vft=0 flags=0 opt=0 -> Selenium._WebElement*
+    param alignTop BOOL flags=PARAMFLAG_FIN, PARAMFLAG_FOPT, PARAMFLAG_FHASDEFAULT = BOOL:False
+  func TakeScreenshot memid=0x000003B9 INVOKE_FUNC FUNC_DISPATCH call=CC_STDCALL vft=0 flags=0 opt=0 -> Selenium._Image*
+    param delayms I4 flags=PARAMFLAG_FIN, PARAMFLAG_FOPT, PARAMFLAG_FHASDEFAULT = I4:0
+  func TextMatch memid=0x000003C4 INVOKE_FUNC FUNC_DISPATCH call=CC_STDCALL vft=0 flags=0 opt=0 -> BSTR
+    param pattern BSTR flags=PARAMFLAG_FIN
+  func TextMatches memid=0x000003C6 INVOKE_FUNC FUNC_DISPATCH call=CC_STDCALL vft=0 flags=0 opt=0 -> Selenium._List*
+    param pattern BSTR flags=PARAMFLAG_FIN
+  func TextAsNumber memid=0x000003CB INVOKE_FUNC FUNC_DISPATCH call=CC_STDCALL vft=0 flags=0 opt=0 -> VARIANT
+    param decimalCharacter BSTR flags=PARAMFLAG_FIN, PARAMFLAG_FOPT, PARAMFLAG_FHASDEFAULT = BSTR:"."
+    param errorValue VARIANT flags=PARAMFLAG_FIN, PARAMFLAG_FOPT, PARAMFLAG_FHASDEFAULT = UNKNOWN:null
+  func FindElement memid=0x00000498 INVOKE_FUNC FUNC_DISPATCH call=CC_STDCALL vft=0 flags=0 opt=0 -> Selenium._WebElement*
+    param By Selenium._By* flags=PARAMFLAG_FIN
+    param timeout I4 flags=PARAMFLAG_FIN, PARAMFLAG_FOPT, PARAMFLAG_FHASDEFAULT = I4:-1
+    param raise BOOL flags=PARAMFLAG_FIN, PARAMFLAG_FOPT, PARAMFLAG_FHASDEFAULT = BOOL:True
+  func FindElementBy memid=0x00000495 INVOKE_FUNC FUNC_DISPATCH call=CC_STDCALL vft=0 flags=0 opt=0 -> Selenium._WebElement*
+    param Strategy I2 flags=PARAMFLAG_FIN
+    param value BSTR flags=PARAMFLAG_FIN
+    param timeout I4 flags=PARAMFLAG_FIN, PARAMFLAG_FOPT, PARAMFLAG_FHASDEFAULT = I4:-1
+    param raise BOOL flags=PARAMFLAG_FIN, PARAMFLAG_FOPT, PARAMFLAG_FHASDEFAULT = BOOL:True
+  func FindElementByClass memid=0x0000049A INVOKE_FUNC FUNC_DISPATCH call=CC_STDCALL vft=0 flags=0 opt=0 -> Selenium._WebElement*
+    param classname BSTR flags=PARAMFLAG_FIN
+    param timeout I4 flags=PARAMFLAG_FIN, PARAMFLAG_FOPT, PARAMFLAG_FHASDEFAULT = I4:-1
+    param raise BOOL flags=PARAMFLAG_FIN, PARAMFLAG_FOPT, PARAMFLAG_FHASDEFAULT = BOOL:True
+  func FindElementByCss memid=0x0000049C INVOKE_FUNC FUNC_DISPATCH call=CC_STDCALL vft=0 flags=0 opt=0 -> Selenium._WebElement*
+    param cssselector BSTR flags=PARAMFLAG_FIN
+    param timeout I4 flags=PARAMFLAG_FIN, PARAMFLAG_FOPT, PARAMFLAG_FHASDEFAULT = I4:-1
+    param raise BOOL flags=PARAMFLAG_FIN, PARAMFLAG_FOPT, PARAMFLAG_FHASDEFAULT = BOOL:True
+  func FindElementById memid=0x0000049F INVOKE_FUNC FUNC_DISPATCH call=CC_STDCALL vft=0 flags=0 opt=0 -> Selenium._WebElement*
+    param id BSTR flags=PARAMFLAG_FIN
+    param timeout I4 flags=PARAMFLAG_FIN, PARAMFLAG_FOPT, PARAMFLAG_FHASDEFAULT = I4:-1
+    param raise BOOL flags=PARAMFLAG_FIN, PARAMFLAG_FOPT, PARAMFLAG_FHASDEFAULT = BOOL:True
+  func FindElementByLinkText memid=0x000004A1 INVOKE_FUNC FUNC_DISPATCH call=CC_STDCALL vft=0 flags=0 opt=0 -> Selenium._WebElement*
+    param linktext BSTR flags=PARAMFLAG_FIN
+    param timeout I4 flags=PARAMFLAG_FIN, PARAMFLAG_FOPT, PARAMFLAG_FHASDEFAULT = I4:-1
+    param raise BOOL flags=PARAMFLAG_FIN, PARAMFLAG_FOPT, PARAMFLAG_FHASDEFAULT = BOOL:True
+  func FindElementByName memid=0x000004A3 INVOKE_FUNC FUNC_DISPATCH call=CC_STDCALL vft=0 flags=0 opt=0 -> Selenium._WebElement*
+    param name BSTR flags=PARAMFLAG_FIN
+    param timeout I4 flags=PARAMFLAG_FIN, PARAMFLAG_FOPT, PARAMFLAG_FHASDEFAULT = I4:-1
+    param raise BOOL flags=PARAMFLAG_FIN, PARAMFLAG_FOPT, PARAMFLAG_FHASDEFAULT = BOOL:True
+  func FindElementByPartialLinkText memid=0x000004A5 INVOKE_FUNC FUNC_DISPATCH call=CC_STDCALL vft=0 flags=0 opt=0 -> Selenium._WebElement*
+    param partiallinktext BSTR flags=PARAMFLAG_FIN
+    param timeout I4 flags=PARAMFLAG_FIN, PARAMFLAG_FOPT, PARAMFLAG_FHASDEFAULT = I4:-1
+    param raise BOOL flags=PARAMFLAG_FIN, PARAMFLAG_FOPT, PARAMFLAG_FHASDEFAULT = BOOL:True
+  func FindElementByTag memid=0x000004A7 INVOKE_FUNC FUNC_DISPATCH call=CC_STDCALL vft=0 flags=0 opt=0 -> Selenium._WebElement*
+    param tagname BSTR flags=PARAMFLAG_FIN
+    param timeout I4 flags=PARAMFLAG_FIN, PARAMFLAG_FOPT, PARAMFLAG_FHASDEFAULT = I4:-1
+    param raise BOOL flags=PARAMFLAG_FIN, PARAMFLAG_FOPT, PARAMFLAG_FHASDEFAULT = BOOL:True
+  func FindElementByXPath memid=0x000004A9 INVOKE_FUNC FUNC_DISPATCH call=CC_STDCALL vft=0 flags=0 opt=0 -> Selenium._WebElement*
+    param xpath BSTR flags=PARAMFLAG_FIN
+    param timeout I4 flags=PARAMFLAG_FIN, PARAMFLAG_FOPT, PARAMFLAG_FHASDEFAULT = I4:-1
+    param raise BOOL flags=PARAMFLAG_FIN, PARAMFLAG_FOPT, PARAMFLAG_FHASDEFAULT = BOOL:True
+  func FindElements memid=0x000004B0 INVOKE_FUNC FUNC_DISPATCH call=CC_STDCALL vft=0 flags=0 opt=0 -> Selenium._WebElements*
+    param By Selenium._By* flags=PARAMFLAG_FIN
+    param minimum I4 flags=PARAMFLAG_FIN, PARAMFLAG_FOPT, PARAMFLAG_FHASDEFAULT = I4:0
+    param timeout I4 flags=PARAMFLAG_FIN, PARAMFLAG_FOPT, PARAMFLAG_FHASDEFAULT = I4:0
+  func FindElementsBy memid=0x000004BA INVOKE_FUNC FUNC_DISPATCH call=CC_STDCALL vft=0 flags=0 opt=0 -> Selenium._WebElements*
+    param Strategy I2 flags=PARAMFLAG_FIN
+    param value BSTR flags=PARAMFLAG_FIN
+    param minimum I4 flags=PARAMFLAG_FIN, PARAMFLAG_FOPT, PARAMFLAG_FHASDEFAULT = I4:0
+    param timeout I4 flags=PARAMFLAG_FIN, PARAMFLAG_FOPT, PARAMFLAG_FHASDEFAULT = I4:0
+  func FindElementsByClass memid=0x000004C4 INVOKE_FUNC FUNC_DISPATCH call=CC_STDCALL vft=0 flags=0 opt=0 -> Selenium._WebElements*
+    param classname BSTR flags=PARAMFLAG_FIN
+    param minimum I4 flags=PARAMFLAG_FIN, PARAMFLAG_FOPT, PARAMFLAG_FHASDEFAULT = I4:0
+    param timeout I4 flags=PARAMFLAG_FIN, PARAMFLAG_FOPT, PARAMFLAG_FHASDEFAULT = I4:0
+  func FindElementsByCss memid=0x000004C5 INVOKE_FUNC FUNC_DISPATCH call=CC_STDCALL vft=0 flags=0 opt=0 -> Selenium._WebElements*
+    param cssselector BSTR flags=PARAMFLAG_FIN
+    param minimum I4 flags=PARAMFLAG_FIN, PARAMFLAG_FOPT, PARAMFLAG_FHASDEFAULT = I4:0
+    param timeout I4 flags=PARAMFLAG_FIN, PARAMFLAG_FOPT, PARAMFLAG_FHASDEFAULT = I4:0
+  func FindElementsById memid=0x000004C7 INVOKE_FUNC FUNC_DISPATCH call=CC_STDCALL vft=0 flags=0 opt=0 -> Selenium._WebElements*
+    param id BSTR flags=PARAMFLAG_FIN
+    param minimum I4 flags=PARAMFLAG_FIN, PARAMFLAG_FOPT, PARAMFLAG_FHASDEFAULT = I4:0
+    param timeout I4 flags=PARAMFLAG_FIN, PARAMFLAG_FOPT, PARAMFLAG_FHASDEFAULT = I4:0
+  func FindElementsByLinkText memid=0x000004C9 INVOKE_FUNC FUNC_DISPATCH call=CC_STDCALL vft=0 flags=0 opt=0 -> Selenium._WebElements*
+    param linktext BSTR flags=PARAMFLAG_FIN
+    param minimum I4 flags=PARAMFLAG_FIN, PARAMFLAG_FOPT, PARAMFLAG_FHASDEFAULT = I4:0
+    param timeout I4 flags=PARAMFLAG_FIN, PARAMFLAG_FOPT, PARAMFLAG_FHASDEFAULT = I4:0
+  func FindElementsByName memid=0x000004CB INVOKE_FUNC FUNC_DISPATCH call=CC_STDCALL vft=0 flags=0 opt=0 -> Selenium._WebElements*
+    param name BSTR flags=PARAMFLAG_FIN
+    param minimum I4 flags=PARAMFLAG_FIN, PARAMFLAG_FOPT, PARAMFLAG_FHASDEFAULT = I4:0
+    param timeout I4 flags=PARAMFLAG_FIN, PARAMFLAG_FOPT, PARAMFLAG_FHASDEFAULT = I4:0
+  func FindElementsByPartialLinkText memid=0x000004CD INVOKE_FUNC FUNC_DISPATCH call=CC_STDCALL vft=0 flags=0 opt=0 -> Selenium._WebElements*
+    param partiallinktext BSTR flags=PARAMFLAG_FIN
+    param minimum I4 flags=PARAMFLAG_FIN, PARAMFLAG_FOPT, PARAMFLAG_FHASDEFAULT = I4:0
+    param timeout I4 flags=PARAMFLAG_FIN, PARAMFLAG_FOPT, PARAMFLAG_FHASDEFAULT = I4:0
+  func FindElementsByTag memid=0x000004D3 INVOKE_FUNC FUNC_DISPATCH call=CC_STDCALL vft=0 flags=0 opt=0 -> Selenium._WebElements*
+    param tagname BSTR flags=PARAMFLAG_FIN
+    param minimum I4 flags=PARAMFLAG_FIN, PARAMFLAG_FOPT, PARAMFLAG_FHASDEFAULT = I4:0
+    param timeout I4 flags=PARAMFLAG_FIN, PARAMFLAG_FOPT, PARAMFLAG_FHASDEFAULT = I4:0
+  func FindElementsByXPath memid=0x000004D7 INVOKE_FUNC FUNC_DISPATCH call=CC_STDCALL vft=0 flags=0 opt=0 -> Selenium._WebElements*
+    param xpath BSTR flags=PARAMFLAG_FIN
+    param minimum I4 flags=PARAMFLAG_FIN, PARAMFLAG_FOPT, PARAMFLAG_FHASDEFAULT = I4:0
+    param timeout I4 flags=PARAMFLAG_FIN, PARAMFLAG_FOPT, PARAMFLAG_FHASDEFAULT = I4:0
+  func IsElementPresent memid=0x000004E2 INVOKE_FUNC FUNC_DISPATCH call=CC_STDCALL vft=0 flags=0 opt=0 -> BOOL
+    param By Selenium._By* flags=PARAMFLAG_FIN
+    param timeout I4 flags=PARAMFLAG_FIN, PARAMFLAG_FOPT, PARAMFLAG_FHASDEFAULT = I4:0
+  func WaitNotElement memid=0x000004EC INVOKE_FUNC FUNC_DISPATCH call=CC_STDCALL vft=0 flags=0 opt=0 -> VOID
+    param By Selenium._By* flags=PARAMFLAG_FIN
+    param timeout I4 flags=PARAMFLAG_FIN, PARAMFLAG_FOPT, PARAMFLAG_FHASDEFAULT = I4:-1
+  func Until memid=0x00000410 INVOKE_FUNC FUNC_DISPATCH call=CC_STDCALL vft=0 flags=0 opt=0 -> VARIANT
+    param procedure VARIANT flags=PARAMFLAG_FIN
+    param argument VARIANT flags=PARAMFLAG_FIN, PARAMFLAG_FOPT, PARAMFLAG_FHASDEFAULT = UNKNOWN:null
+    param timeout I4 flags=PARAMFLAG_FIN, PARAMFLAG_FOPT, PARAMFLAG_FHASDEFAULT = I4:-1
+  func WaitAttribute memid=0x00000412 INVOKE_FUNC FUNC_DISPATCH call=CC_STDCALL vft=0 flags=0 opt=0 -> Selenium._WebElement*
+    param Attribute BSTR flags=PARAMFLAG_FIN
+    param pattern BSTR flags=PARAMFLAG_FIN
+    param timeout I4 flags=PARAMFLAG_FIN, PARAMFLAG_FOPT, PARAMFLAG_FHASDEFAULT = I4:-1
+  func WaitCssValue memid=0x00000413 INVOKE_FUNC FUNC_DISPATCH call=CC_STDCALL vft=0 flags=0 opt=0 -> Selenium._WebElement*
+    param property BSTR flags=PARAMFLAG_FIN
+    param value BSTR flags=PARAMFLAG_FIN
+    param timeout I4 flags=PARAMFLAG_FIN, PARAMFLAG_FOPT, PARAMFLAG_FHASDEFAULT = I4:-1
+  func WaitDisplayed memid=0x00000417 INVOKE_FUNC FUNC_DISPATCH call=CC_STDCALL vft=0 flags=0 opt=0 -> Selenium._WebElement*
+    param displayed BOOL flags=PARAMFLAG_FIN, PARAMFLAG_FOPT, PARAMFLAG_FHASDEFAULT = BOOL:True
+    param timeout I4 flags=PARAMFLAG_FIN, PARAMFLAG_FOPT, PARAMFLAG_FHASDEFAULT = I4:-1
+  func WaitEnabled memid=0x0000041A INVOKE_FUNC FUNC_DISPATCH call=CC_STDCALL vft=0 flags=0 opt=0 -> Selenium._WebElement*
+    param enabled BOOL flags=PARAMFLAG_FIN, PARAMFLAG_FOPT, PARAMFLAG_FHASDEFAULT = BOOL:True
+    param timeout I4 flags=PARAMFLAG_FIN, PARAMFLAG_FOPT, PARAMFLAG_FHASDEFAULT = I4:-1
+  func WaitNotAttribute memid=0x0000041D INVOKE_FUNC FUNC_DISPATCH call=CC_STDCALL vft=0 flags=0 opt=0 -> Selenium._WebElement*
+    param Attribute BSTR flags=PARAMFLAG_FIN
+    param pattern BSTR flags=PARAMFLAG_FIN
+    param timeout I4 flags=PARAMFLAG_FIN, PARAMFLAG_FOPT, PARAMFLAG_FHASDEFAULT = I4:-1
+  func WaitNotCssValue memid=0x0000041F INVOKE_FUNC FUNC_DISPATCH call=CC_STDCALL vft=0 flags=0 opt=0 -> Selenium._WebElement*
+    param propertyName BSTR flags=PARAMFLAG_FIN
+    param value BSTR flags=PARAMFLAG_FIN
+    param timeout I4 flags=PARAMFLAG_FIN, PARAMFLAG_FOPT, PARAMFLAG_FHASDEFAULT = I4:-1
+  func WaitNotText memid=0x00000421 INVOKE_FUNC FUNC_DISPATCH call=CC_STDCALL vft=0 flags=0 opt=0 -> Selenium._WebElement*
+    param pattern BSTR flags=PARAMFLAG_FIN
+    param timeout I4 flags=PARAMFLAG_FIN, PARAMFLAG_FOPT, PARAMFLAG_FHASDEFAULT = I4:-1
+  func WaitSelection memid=0x00000423 INVOKE_FUNC FUNC_DISPATCH call=CC_STDCALL vft=0 flags=0 opt=0 -> Selenium._WebElement*
+    param selected BOOL flags=PARAMFLAG_FIN, PARAMFLAG_FOPT, PARAMFLAG_FHASDEFAULT = BOOL:True
+    param timeout I4 flags=PARAMFLAG_FIN, PARAMFLAG_FOPT, PARAMFLAG_FHASDEFAULT = I4:-1
+  func WaitText memid=0x00000424 INVOKE_FUNC FUNC_DISPATCH call=CC_STDCALL vft=0 flags=0 opt=0 -> Selenium._WebElement*
+    param pattern BSTR flags=PARAMFLAG_FIN
+    param timeout I4 flags=PARAMFLAG_FIN, PARAMFLAG_FOPT, PARAMFLAG_FHASDEFAULT = I4:-1
+  func WaitRemoval memid=0x00000429 INVOKE_FUNC FUNC_DISPATCH call=CC_STDCALL vft=0 flags=0 opt=0 -> VOID
+    param timeout I4 flags=PARAMFLAG_FIN, PARAMFLAG_FOPT, PARAMFLAG_FHASDEFAULT = I4:-1
+  func AsSelect memid=0x0000206C INVOKE_FUNC FUNC_DISPATCH call=CC_STDCALL vft=0 flags=0 opt=0 -> Selenium._SelectElement*
+  func AsTable memid=0x000020D0 INVOKE_FUNC FUNC_DISPATCH call=CC_STDCALL vft=0 flags=0 opt=0 -> Selenium._TableElement*
+  func ExecuteScript memid=0x00000259 INVOKE_FUNC FUNC_DISPATCH call=CC_STDCALL vft=0 flags=0 opt=0 -> VARIANT
+    param script BSTR flags=PARAMFLAG_FIN
+    param arguments VARIANT flags=PARAMFLAG_FIN, PARAMFLAG_FOPT, PARAMFLAG_FHASDEFAULT = UNKNOWN:null
+  func ExecuteAsyncScript memid=0x0000025A INVOKE_FUNC FUNC_DISPATCH call=CC_STDCALL vft=0 flags=0 opt=0 -> VARIANT
+    param script BSTR flags=PARAMFLAG_FIN
+    param arguments VARIANT flags=PARAMFLAG_FIN, PARAMFLAG_FOPT, PARAMFLAG_FHASDEFAULT = UNKNOWN:null
+    param timeout I4 flags=PARAMFLAG_FIN, PARAMFLAG_FOPT, PARAMFLAG_FHASDEFAULT = I4:-1
+  func WaitForScript memid=0x0000025D INVOKE_FUNC FUNC_DISPATCH call=CC_STDCALL vft=0 flags=0 opt=0 -> VARIANT
+    param script BSTR flags=PARAMFLAG_FIN
+    param arguments VARIANT flags=PARAMFLAG_FIN, PARAMFLAG_FOPT, PARAMFLAG_FHASDEFAULT = UNKNOWN:null
+    param timeout I4 flags=PARAMFLAG_FIN, PARAMFLAG_FOPT, PARAMFLAG_FHASDEFAULT = I4:-1
+  func Equals memid=0x00000383 INVOKE_FUNC FUNC_DISPATCH call=CC_STDCALL vft=0 flags=0 opt=0 -> BOOL
+    param obj VARIANT flags=PARAMFLAG_FIN
+
+TKIND_DISPATCH _WebElements {0277FC34-FD1B-4616-BB19-7C9763568492} flags=TYPEFLAG_FDISPATCHABLE cbVft=56 cbSize=8 align=4
+  implements IDispatch flags=0
+  func Item memid=0x00000000 INVOKE_PROPERTYGET FUNC_DISPATCH call=CC_STDCALL vft=0 flags=0 opt=0 -> Selenium._WebElement*
+    param index I4 flags=PARAMFLAG_FIN
+  func Count memid=0x00000076 INVOKE_PROPERTYGET FUNC_DISPATCH call=CC_STDCALL vft=0 flags=0 opt=0 -> I4
+  func First memid=0x00000159 INVOKE_FUNC FUNC_DISPATCH call=CC_STDCALL vft=0 flags=0 opt=0 -> Selenium._WebElement*
+  func Last memid=0x0000016F INVOKE_FUNC FUNC_DISPATCH call=CC_STDCALL vft=0 flags=0 opt=0 -> Selenium._WebElement*
+  func Attribute memid=0x00000043 INVOKE_FUNC FUNC_DISPATCH call=CC_STDCALL vft=0 flags=0 opt=0 -> Selenium._List*
+    param attributeName BSTR flags=PARAMFLAG_FIN
+    param withAttributeOnly BOOL flags=PARAMFLAG_FIN, PARAMFLAG_FOPT, PARAMFLAG_FHASDEFAULT = BOOL:True
+  func ExecuteScript memid=0x00000259 INVOKE_FUNC FUNC_DISPATCH call=CC_STDCALL vft=0 flags=0 opt=0 -> Selenium._List*
+    param script BSTR flags=PARAMFLAG_FIN
+    param includeNullResults BOOL flags=PARAMFLAG_FIN, PARAMFLAG_FOPT, PARAMFLAG_FHASDEFAULT = BOOL:False
+  func ExecuteAsyncScript memid=0x0000025A INVOKE_FUNC FUNC_DISPATCH call=CC_STDCALL vft=0 flags=0 opt=0 -> Selenium._List*
+    param script BSTR flags=PARAMFLAG_FIN
+    param timeout I4 flags=PARAMFLAG_FIN, PARAMFLAG_FOPT, PARAMFLAG_FHASDEFAULT = I4:-1
+  func text memid=0x00000056 INVOKE_FUNC FUNC_DISPATCH call=CC_STDCALL vft=0 flags=0 opt=0 -> Selenium._List*
+    param offsetStart I4 flags=PARAMFLAG_FIN, PARAMFLAG_FOPT, PARAMFLAG_FHASDEFAULT = I4:0
+    param offsetEnd I4 flags=PARAMFLAG_FIN, PARAMFLAG_FOPT, PARAMFLAG_FHASDEFAULT = I4:0
+    param trim BOOL flags=PARAMFLAG_FIN, PARAMFLAG_FOPT, PARAMFLAG_FHASDEFAULT = BOOL:True
+  func Values memid=0x0000005C INVOKE_FUNC FUNC_DISPATCH call=CC_STDCALL vft=0 flags=0 opt=0 -> Selenium._List*
+    param defaultValue VARIANT flags=PARAMFLAG_FIN, PARAMFLAG_FOPT, PARAMFLAG_FHASDEFAULT = UNKNOWN:null
+    param offsetStart I4 flags=PARAMFLAG_FIN, PARAMFLAG_FOPT, PARAMFLAG_FHASDEFAULT = I4:0
+    param offsetEnd I4 flags=PARAMFLAG_FIN, PARAMFLAG_FOPT, PARAMFLAG_FHASDEFAULT = I4:0
+  func _NewEnum memid=0xFFFFFFFC INVOKE_FUNC FUNC_DISPATCH call=CC_STDCALL vft=0 flags=0 opt=0 -> stdole.IEnumVARIANT*
+
+TKIND_DISPATCH _Window {0277FC34-FD1B-4616-BB19-FBDA3A91C82B} flags=TYPEFLAG_FDISPATCHABLE cbVft=56 cbSize=8 align=4
+  implements IDispatch flags=0
+  func Activate memid=0x000001F4 INVOKE_FUNC FUNC_DISPATCH call=CC_STDCALL vft=0 flags=0 opt=0 -> Selenium._Window*
+  func Size memid=0x00000215 INVOKE_FUNC FUNC_DISPATCH call=CC_STDCALL vft=0 flags=0 opt=0 -> Selenium._Size*
+  func SwitchToWindowByName memid=0x00000218 INVOKE_FUNC FUNC_DISPATCH call=CC_STDCALL vft=0 flags=0 opt=0 -> Selenium._Window*
+    param name BSTR flags=PARAMFLAG_FIN
+    param timeout I4 flags=PARAMFLAG_FIN, PARAMFLAG_FOPT, PARAMFLAG_FHASDEFAULT = I4:-1
+  func SwitchToWindowByTitle memid=0x00000219 INVOKE_FUNC FUNC_DISPATCH call=CC_STDCALL vft=0 flags=0 opt=0 -> Selenium._Window*
+    param Title BSTR flags=PARAMFLAG_FIN
+    param timeout I4 flags=PARAMFLAG_FIN, PARAMFLAG_FOPT, PARAMFLAG_FHASDEFAULT = I4:-1
+  func SwitchToNextWindow memid=0x0000021A INVOKE_FUNC FUNC_DISPATCH call=CC_STDCALL vft=0 flags=0 opt=0 -> Selenium._Window*
+    param timeout I4 flags=PARAMFLAG_FIN, PARAMFLAG_FOPT, PARAMFLAG_FHASDEFAULT = I4:-1
+  func SwitchToPreviousWindow memid=0x0000021C INVOKE_FUNC FUNC_DISPATCH call=CC_STDCALL vft=0 flags=0 opt=0 -> Selenium._Window*
+  func SetSize memid=0x00000220 INVOKE_FUNC FUNC_DISPATCH call=CC_STDCALL vft=0 flags=0 opt=0 -> VOID
+    param Width I4 flags=PARAMFLAG_FIN
+    param Height I4 flags=PARAMFLAG_FIN
+  func Title memid=0x00000226 INVOKE_PROPERTYGET FUNC_DISPATCH call=CC_STDCALL vft=0 flags=0 opt=0 -> BSTR
+  func Position memid=0x0000022A INVOKE_FUNC FUNC_DISPATCH call=CC_STDCALL vft=0 flags=0 opt=0 -> Selenium._Point*
+  func SetPosition memid=0x0000022D INVOKE_FUNC FUNC_DISPATCH call=CC_STDCALL vft=0 flags=0 opt=0 -> VOID
+    param X I4 flags=PARAMFLAG_FIN
+    param Y I4 flags=PARAMFLAG_FIN
+  func Maximize memid=0x00000232 INVOKE_FUNC FUNC_DISPATCH call=CC_STDCALL vft=0 flags=0 opt=0 -> VOID
+  func FullScreen memid=0x00000237 INVOKE_FUNC FUNC_DISPATCH call=CC_STDCALL vft=0 flags=0 opt=0 -> VOID
+  func Close memid=0x0000023E INVOKE_FUNC FUNC_DISPATCH call=CC_STDCALL vft=0 flags=0 opt=0 -> VOID
+  func Equals memid=0x00000383 INVOKE_FUNC FUNC_DISPATCH call=CC_STDCALL vft=0 flags=0 opt=0 -> BOOL
+    param obj VARIANT flags=PARAMFLAG_FIN
+
+TKIND_ENUM CacheState {0277FC34-FD1B-4616-BB19-C724C5135B6E} flags=0 cbVft=0 cbSize=4 align=4
+  var CacheState_UNCACHED memid=0x40000000 I4 kind=VAR_CONST flags=0 = I4:0
+  var CacheState_IDLE memid=0x40000001 I4 kind=VAR_CONST flags=0 = I4:1
+  var CacheState_CHECKING memid=0x40000002 I4 kind=VAR_CONST flags=0 = I4:2
+  var CacheState_DOWNLOADING memid=0x40000003 I4 kind=VAR_CONST flags=0 = I4:3
+  var CacheState_UPDATE_READY memid=0x40000004 I4 kind=VAR_CONST flags=0 = I4:4
+  var CacheState_OBSOLETE memid=0x40000005 I4 kind=VAR_CONST flags=0 = I4:5
+
+TKIND_ENUM MouseButton {0277FC34-FD1B-4616-BB19-B342CE81CB2A} flags=0 cbVft=0 cbSize=4 align=4
+  var MouseButton_Left memid=0x40000000 I4 kind=VAR_CONST flags=0 = I4:0
+  var MouseButton_Middle memid=0x40000001 I4 kind=VAR_CONST flags=0 = I4:1
+  var MouseButton_Right memid=0x40000002 I4 kind=VAR_CONST flags=0 = I4:2
+
+TKIND_ENUM Strategy {0277FC34-FD1B-4616-BB19-300DAA508541} flags=0 cbVft=0 cbSize=4 align=4
+  var Strategy_None memid=0x40000000 I4 kind=VAR_CONST flags=0 = I4:0
+  var Strategy_Class memid=0x40000001 I4 kind=VAR_CONST flags=0 = I4:1
+  var Strategy_Css memid=0x40000002 I4 kind=VAR_CONST flags=0 = I4:2
+  var Strategy_Id memid=0x40000003 I4 kind=VAR_CONST flags=0 = I4:3
+  var Strategy_Name memid=0x40000004 I4 kind=VAR_CONST flags=0 = I4:4
+  var Strategy_LinkText memid=0x40000005 I4 kind=VAR_CONST flags=0 = I4:5
+  var Strategy_PartialLinkText memid=0x40000006 I4 kind=VAR_CONST flags=0 = I4:6
+  var Strategy_Tag memid=0x40000007 I4 kind=VAR_CONST flags=0 = I4:7
+  var Strategy_XPath memid=0x40000008 I4 kind=VAR_CONST flags=0 = I4:8
+  var Strategy_Any memid=0x40000009 I4 kind=VAR_CONST flags=0 = I4:9

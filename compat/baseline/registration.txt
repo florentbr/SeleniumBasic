@@ -1,0 +1,23 @@
+assembly Selenium typelib={0277FC34-FD1B-4616-BB19-A9AABCAF2A70}
+class Selenium.Application progid=Selenium.Application clsid={0277FC34-FD1B-4616-BB19-E9AAFA695FFB} classinterface=None
+class Selenium.Assert progid=Selenium.Assert clsid={0277FC34-FD1B-4616-BB19-6AAF7EDD33D6} classinterface=None
+class Selenium.By progid=Selenium.By clsid={0277FC34-FD1B-4616-BB19-80B2B91F0D44} classinterface=None
+class Selenium.CacheState progid=Selenium.CacheState clsid={0277FC34-FD1B-4616-BB19-C724C5135B6E}
+class Selenium.ChromeDriver progid=Selenium.ChromeDriver clsid={0277FC34-FD1B-4616-BB19-5D556733E8C9} classinterface=None
+class Selenium.Dictionary progid=Selenium.Dictionary clsid={0277FC34-FD1B-4616-BB19-CEA7D8FD6954} classinterface=None
+class Selenium.EdgeDriver progid=Selenium.EdgeDriver clsid={0277FC34-FD1B-4616-BB19-3C406728F1A2} classinterface=None
+class Selenium.FirefoxDriver progid=Selenium.FirefoxDriver clsid={0277FC34-FD1B-4616-BB19-14DB1E4916D4} classinterface=None
+class Selenium.IEDriver progid=Selenium.IEDriver clsid={0277FC34-FD1B-4616-BB19-EED04A1E4CD1} classinterface=None
+class Selenium.Keys progid=Selenium.Keys clsid={0277FC34-FD1B-4616-BB19-BE75D14E7B41} classinterface=None
+class Selenium.List progid=Selenium.List clsid={0277FC34-FD1B-4616-BB19-5DB46A739EEA} classinterface=None
+class Selenium.MouseButton progid=Selenium.MouseButton clsid={0277FC34-FD1B-4616-BB19-B342CE81CB2A}
+class Selenium.OperaDriver progid=Selenium.OperaDriver clsid={0277FC34-FD1B-4616-BB19-9E7F9EF1D002} classinterface=None
+class Selenium.PdfFile progid=Selenium.PdfFile clsid={0277FC34-FD1B-4616-BB19-CDCD9EB97FD6} classinterface=None
+class Selenium.PhantomJSDriver progid=Selenium.PhantomJSDriver clsid={0277FC34-FD1B-4616-BB19-0809389E78C4} classinterface=None
+class Selenium.Strategy progid=Selenium.Strategy clsid={0277FC34-FD1B-4616-BB19-300DAA508541}
+class Selenium.Table progid=Selenium.Table clsid={0277FC34-FD1B-4616-BB19-B719752452AA} classinterface=None
+class Selenium.Timeouts progid=Selenium.Timeouts clsid={0277FC34-FD1B-4616-BB19-44A424DB3F50} classinterface=None
+class Selenium.Utils progid=Selenium.Utils clsid={0277FC34-FD1B-4616-BB19-A34FCBA29598} classinterface=None
+class Selenium.Verify progid=Selenium.Verify clsid={0277FC34-FD1B-4616-BB19-B0C8C528C673} classinterface=None
+class Selenium.Waiter progid=Selenium.Waiter clsid={0277FC34-FD1B-4616-BB19-7D30CBC3F6BB} classinterface=None
+class Selenium.WebDriver progid=Selenium.WebDriver clsid={0277FC34-FD1B-4616-BB19-E3CCFFAB4234} classinterface=None
